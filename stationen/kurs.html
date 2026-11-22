@@ -571,8 +571,8 @@ function bAufbau(b){
   (b.zeilen||[]).forEach(function(z){wrap.append(h('div',{class:'zeile'},h('div',{class:'lab farbe-'+(z.farbe||'pfirsich')},z.label||''),h('div',{class:'inh'},md(h('span'),z.text||''))));});
   return b.beschriftung?h('div',null,wrap,h('div',{class:'cap'},b.beschriftung)):wrap;
 }
-function bTafel(b){
-  var ae=b.aeste||[],n=ae.length||1,svgNS='http://www.w3.org/2000/svg';
+function tafelAeste(ae){
+  var n=ae.length||1,svgNS='http://www.w3.org/2000/svg';
   var svg=document.createElementNS(svgNS,'svg');svg.setAttribute('viewBox','0 0 400 42');svg.setAttribute('preserveAspectRatio','none');svg.setAttribute('aria-hidden','true');
   for(var i=0;i<n;i++){
     var x=400*(i+.5)/n,l=document.createElementNS(svgNS,'line');
@@ -581,11 +581,21 @@ function bTafel(b){
     var tr=document.createElementNS(svgNS,'polygon');
     tr.setAttribute('points',(x-5)+',28 '+(x+5)+',28 '+x+',40');tr.setAttribute('fill','#f3f1e7');svg.append(tr);
   }
-  var box=h('div',{class:'tafel',role:'img','aria-label':'Tafelbild: '+(b.titel||'')+'. '+(b.ueberschrift||'')+': '+ae.join(', ').replace(/\n/g,' ')+'. '+(b.fuss||'')});
+  return[svg,h('div',{class:'aeste'},ae.map(function(a){return h('div',null,a);}))];
+}
+function bTafel(b){
+  var ae=b.aeste||[],z=b.zweig2||null;
+  var lab='Tafelbild: '+(b.titel||'')+'. '+(b.ueberschrift||'')+': '+ae.join(', ').replace(/\n/g,' ')+'. '+(b.fuss||'');
+  if(z)lab+=' '+(z.ueberschrift||'')+': '+(z.aeste||[]).join(', ').replace(/\n/g,' ')+'.';
+  var box=h('div',{class:'tafel',role:'img','aria-label':lab});
   box.append(h('div',{class:'t1'},b.titel||''));
   if(b.ueberschrift)box.append(h('div',{class:'t2'},b.ueberschrift));
-  box.append(svg,h('div',{class:'aeste'},ae.map(function(a){return h('div',null,a);})));
+  tafelAeste(ae).forEach(function(x){box.append(x);});
   if(b.fuss)box.append(h('div',{class:'fuss'},b.fuss));
+  if(z){
+    box.append(h('div',{class:'t2',style:'margin-top:18px'},z.ueberschrift||''));
+    tafelAeste(z.aeste||[]).forEach(function(x){box.append(x);});
+  }
   var out=h('div',null,box);
   if(b.beschriftung)out.append(h('div',{class:'cap'},b.beschriftung));
   return out;

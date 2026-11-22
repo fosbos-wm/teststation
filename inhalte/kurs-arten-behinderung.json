@@ -1,9 +1,9 @@
 {
  "titel": "Arten und Folgen von Behinderung – Selbstlernkurs",
- "einleitung": "Du bearbeitest die Inhalte der Präsentation bis Folie 15 selbstständig und in deinem Tempo. Plane etwa **25 Minuten** ein. Am Ende übernimmst du das **Tafelbild** in dein Heft.",
+ "einleitung": "Du bearbeitest die gesamte Präsentation (Folie 1 bis 25) **allein** und in deinem Tempo. Du brauchst dafür keine Partnerin und keinen Partner. Plane etwa **25 Minuten** ein. Am Ende übernimmst du das **Tafelbild** in dein Heft.",
  "abschnitte": [
   {
-   "kicker": "Seite 1 · Orientieren · ca. 3 Min.",
+   "kicker": "Seite 1 · Orientieren · ca. 2 Min.",
    "titel": "Wo stehen wir im Lernbereich 13.2?",
    "bloecke": [
     {
@@ -33,12 +33,12 @@
    ]
   },
   {
-   "kicker": "Seite 2 · Orientieren · ca. 6 Min.",
+   "kicker": "Seite 2 · Orientieren · ca. 3 Min.",
    "titel": "Sammlung eigener Erfahrungen",
    "bloecke": [
     {
      "typ": "text",
-     "text": "Überlege zuerst allein, welche Erfahrungen du bislang mit Menschen mit Behinderung gemacht hast, zum Beispiel in deiner Schulzeit, im Nebenjob oder Praktikum, in der Familie oder im Freundeskreis."
+     "text": "Überlege zuerst, welche Erfahrungen du bislang mit Menschen mit Behinderung gemacht hast, zum Beispiel in deiner Schulzeit, im Nebenjob oder Praktikum, in der Familie oder im Freundeskreis."
     },
     {
      "typ": "frei",
@@ -48,12 +48,12 @@
     },
     {
      "typ": "text",
-     "text": "**Austausch zu zweit:** Wenn neben dir jemand ebenfalls an diesem Kurs arbeitet, tauscht euch jetzt kurz aus und notiert eure Ergebnisse auf einem Blatt. Arbeitest du allein, lies noch einmal deine Notizen durch."
+     "text": "**Notiere** dir deine Ergebnisse zusätzlich auf einem Blatt. Du brauchst sie später noch einmal für die Abschlussaufgabe."
     }
    ]
   },
   {
-   "kicker": "Seite 3 · Erarbeiten · ca. 6 Min.",
+   "kicker": "Seite 3 · Erarbeiten · ca. 4 Min.",
    "titel": "Arten von Behinderung: Schädigung und Funktionsausfall",
    "bloecke": [
     {
@@ -114,7 +114,7 @@
    ]
   },
   {
-   "kicker": "Seite 4 · Sichern · ca. 4 Min.",
+   "kicker": "Seite 4 · Sichern · ca. 3 Min.",
    "titel": "Übersicht und Folgen einer Schädigung",
    "bloecke": [
     {
@@ -219,7 +219,7 @@
    ]
   },
   {
-   "kicker": "Seite 5 · Anwenden · ca. 3 Min.",
+   "kicker": "Seite 5 · Anwenden · ca. 2 Min.",
    "titel": "Beispiele den Arten von Behinderung zuordnen",
    "bloecke": [
     {
@@ -264,7 +264,156 @@
    ]
   },
   {
-   "kicker": "Seite 6 · Abschluss · ca. 3 Min.",
+   "kicker": "Seite 6 · Folgen von Behinderung · ca. 2 Min.",
+   "titel": "Folgen von Behinderung: Zitat 1",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Eine Behinderung hat nicht nur eine **Art** (Seite 3), sondern auch **Folgen** für den Menschen und sein Umfeld. Du lernst vier Folgen anhand von vier Zitaten kennen. Lies jedes Zitat und entscheide, welche Folge daraus ersichtlich wird."
+    },
+    {
+     "typ": "situation",
+     "label": "Arbeitsauftrag",
+     "text": "Stellen Sie dar, welche Folgen der Behinderung aus dem Zitat ersichtlich werden."
+    },
+    {
+     "typ": "zitat",
+     "text": "„Beim Einkaufen muss ich regelmäßig jemanden bitten, wenn ich etwas aus den oberen Regalen oder schon aus den mittleren, die ziemlich weit zurückliegen, haben möchte. Das ist dann einfach oft so, dass man aus dem Laden wieder herausgeht, und hat das, was man möchte, nicht gekauft.“",
+     "quelle": "Quelle: Schott, Ortrun; in: Klee, Behinderten-Report II, 1992, S. 13"
+    },
+    {
+     "typ": "zitat",
+     "text": "„Vom Seelischen her gesehen ist es doch ziemlich deprimierend, wenn man für jede Kleinigkeit andere um Hilfe bitten muss. […] Es ist außerordentlich demütigend, wenn man immer gezwungen ist, jemand zu bitten, er möchte einem helfen und dies und jenes für einen tun, während man sich selber als einen unabhängigen Menschen fühlt.“",
+     "quelle": "Quelle: Schott, Ortrun; in: Klee, Behinderten-Report II, 1992, S. 13"
+    },
+    {
+     "typ": "mc",
+     "frage": "Welche Folge der Behinderung wird aus dem Zitat vor allem ersichtlich?",
+     "optionen": [
+      "persönliche Lebenserschwerung",
+      "soziale Beeinträchtigung",
+      "schulische bzw. berufliche Probleme",
+      "gemindertes Selbstwertgefühl"
+     ],
+     "richtig": 0,
+     "erklaerung": "Alltägliche Dinge wie das Einkaufen sind erschwert: Die Frau ist auf Hilfe angewiesen und kann nicht alles kaufen, was sie möchte. Das ist eine persönliche Lebenserschwerung."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 7 · Folgen von Behinderung · ca. 1,5 Min.",
+   "titel": "Folgen von Behinderung: Zitat 2",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Arbeitsauftrag",
+     "text": "Stellen Sie dar, welche Folgen der Behinderung aus dem Zitat ersichtlich werden."
+    },
+    {
+     "typ": "zitat",
+     "text": "„Wir beschließen, ein Bier trinken zu gehen. […] Die Gespräche der Männer auf den Barhockern werden gedämpfter, als wir eintreten, uns an den Tisch setzen. Ab und zu dreht einer den Kopf auf uns zu, wagt einen verstohlenen Blick auf den Rollstuhl. Einer guckt etwas gelangweilt zu uns herüber für einen Moment, so als würde es ihn eigentlich nicht interessieren. […] Ich kann mir vorstellen, worüber das leise Gespräch der Männer hinter uns geht. Ich kann sie kaum angucken […]“",
+     "quelle": "Quelle: Hobrecht, J.: Du kannst mir nicht in die Augen sehen. Reinbek, Rowohlt Taschenbuch Verlag, 1990, S. 176"
+    },
+    {
+     "typ": "mc",
+     "frage": "Welche Folge der Behinderung wird aus dem Zitat vor allem ersichtlich?",
+     "optionen": [
+      "persönliche Lebenserschwerung",
+      "soziale Beeinträchtigung",
+      "schulische bzw. berufliche Probleme",
+      "gemindertes Selbstwertgefühl"
+     ],
+     "richtig": 1,
+     "erklaerung": "Die Blicke und das Getuschel der anderen Gäste belasten den Kontakt zur Umgebung. Das ist eine soziale Beeinträchtigung."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 8 · Folgen von Behinderung · ca. 1,5 Min.",
+   "titel": "Folgen von Behinderung: Zitat 3",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Arbeitsauftrag",
+     "text": "Stellen Sie dar, welche Folgen der Behinderung aus dem Zitat ersichtlich werden."
+    },
+    {
+     "typ": "zitat",
+     "text": "„Ja, es war ein Bubentraum von mir, Sportreporter zu werden. Die Behinderung, das wusste man von Beginn an, wird in meinem Leben immer Grenzen setzen. Das hat sich bis heute auch so gezeigt. Doch es gelingt mir immer wieder, mich ganz nahe an diese heranzutasten oder sie gar zu überwinden. Nein, ich bin heute nicht Fernseh-Sportreporter. Ich bin im Rollstuhl und schreibe mit dem rechten Fuß. Aber ich schreibe unter anderem viel über Sport. Ich bin sehr viel unterwegs, pflege ein breites Beziehungsnetz und bin überzeugt, ein erfülltes Journalistenleben zu haben.“",
+     "quelle": "Quelle: Christian Lohr: Journalist im Rollstuhl aus Berufung. In: PANORAMA 4/99, S. 22"
+    },
+    {
+     "typ": "mc",
+     "frage": "Welche Folge der Behinderung wird aus dem Zitat vor allem ersichtlich?",
+     "optionen": [
+      "persönliche Lebenserschwerung",
+      "soziale Beeinträchtigung",
+      "schulische bzw. berufliche Probleme",
+      "gemindertes Selbstwertgefühl"
+     ],
+     "richtig": 2,
+     "erklaerung": "Der Berufswunsch Fernseh-Sportreporter ließ sich wegen der Behinderung nicht erfüllen, ein anderer Weg im Beruf war nötig. Das sind berufliche Probleme (Grenzen im Beruf)."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 9 · Folgen von Behinderung · ca. 1,5 Min.",
+   "titel": "Folgen von Behinderung: Zitat 4",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Arbeitsauftrag",
+     "text": "Stellen Sie dar, welche Folgen der Behinderung aus dem Zitat ersichtlich werden."
+    },
+    {
+     "typ": "zitat",
+     "text": "„Jeder behinderte Mensch schleppt sein autobiographisches Gepäck mit sich. Angst und Selbsthass prägen das Leben in manchmal irrationaler Weise [...]. Da sind Spastikerkinder, die erschrecken, wenn sie erstmals ihr Spiegelbild sehen [...]. Und da sind die behinderten Menschen, die irgendwo im Stockwerk einer Altbauwohnung dahinsiechen und davon leben, dass sie vielleicht zweimal im Jahr die Treppe hinuntergetragen werden. Das Gefühl, als minderwertig eingestuft zu sein, lähmt sie. Nicht die körperliche Behinderung behindert die behinderten Menschen - aber die Selbsteinschätzung, das Bewusstsein, ein Behinderter zu sein.“",
+     "quelle": "Quelle: Klee, 1981 in: Hobmair, H.: Pädagogik. S. 349"
+    },
+    {
+     "typ": "mc",
+     "frage": "Welche Folge der Behinderung wird aus dem Zitat vor allem ersichtlich?",
+     "optionen": [
+      "persönliche Lebenserschwerung",
+      "soziale Beeinträchtigung",
+      "schulische bzw. berufliche Probleme",
+      "gemindertes Selbstwertgefühl"
+     ],
+     "richtig": 3,
+     "erklaerung": "Angst, Selbsthass und das Gefühl, minderwertig zu sein, zeigen ein vermindertes Selbstwertgefühl. Weil es nicht bei jedem Menschen mit Behinderung auftritt, steht an der Tafel „evtl.“."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 10 · Transfer · ca. 3 Min.",
+   "titel": "Folgen im eigenen Lebensbereich",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Arbeitsauftrag",
+     "text": "Zeigen Sie an verschiedenen Beispielen aus Ihrem Lebensbereich mögliche Folgen einer Behinderungsart (z. B. körperlicher Behinderung) auf."
+    },
+    {
+     "typ": "merke",
+     "label": "Merke",
+     "text": "Die Funktionseinschränkung bei einer Behinderung hat für den Betroffenen und seine soziale Umgebung eine Beeinträchtigung zur Folge."
+    },
+    {
+     "typ": "frei",
+     "frage": "Nenne Beispiele aus deinem Lebensbereich: Welche Folgen kann eine körperliche Behinderung (oder eine andere Art) haben?",
+     "hinweis": "Denke an Schule, Freizeit, Beruf und Freundeskreis. Schreibe zu jeder der vier Folgen aus diesem Kurs ein Beispiel.",
+     "muster": "Beispiele bei einer körperlichen Behinderung (Rollstuhl): **persönliche Lebenserschwerung**: Treppen im Schulhaus, im Bus oder in der Bahn sind ohne Aufzug nicht nutzbar. **Soziale Beeinträchtigung**: Die Person wird bei Ausflügen oder Partys nicht eingeplant oder von anderen angestarrt. **Schulische bzw. berufliche Probleme**: Nicht jeder Beruf oder jedes Praktikum ist zugänglich, Wege sind länger. **Gemindertes Selbstwertgefühl**: Die Person fühlt sich als „anders“ oder als Belastung für andere.",
+     "kriterien": [
+      "Ich habe ein Beispiel für eine **persönliche Lebenserschwerung** genannt.",
+      "Ich habe ein Beispiel für eine **soziale Beeinträchtigung** genannt.",
+      "Ich habe ein Beispiel für **schulische bzw. berufliche Probleme** genannt.",
+      "Ich habe ein Beispiel für ein **vermindertes Selbstwertgefühl** genannt."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 11 · Abschluss · ca. 3 Min.",
    "titel": "Tafelbild übernehmen",
    "bloecke": [
     {
@@ -282,7 +431,16 @@
       "körperliche\nBehinderung"
      ],
      "fuss": "Eine Schädigung kann zu mehreren Behinderungen führen!",
-     "beschriftung": "Tafelbild bis zu diesem Punkt"
+     "zweig2": {
+      "ueberschrift": "Folgen von Behinderung",
+      "aeste": [
+       "persönliche\nLebens-\nerschwerung",
+       "soziale\nBeein-\nträchtigung",
+       "schulische bzw.\nberufliche\nProbleme",
+       "evtl.\ngemindertes\nSelbstwert-\ngefühl"
+      ]
+     },
+     "beschriftung": "Vollständiges Tafelbild"
     },
     {
      "typ": "abhaken",
@@ -290,7 +448,8 @@
      "punkte": [
       "Die Überschrift „Arten und Folgen von Behinderung“ steht in meinem Heft.",
       "Die vier Arten von Behinderung sind übernommen.",
-      "Der Satz „Eine Schädigung kann zu mehreren Behinderungen führen!“ ist ergänzt."
+      "Der Satz „Eine Schädigung kann zu mehreren Behinderungen führen!“ ist ergänzt.",
+      "Die vier Folgen von Behinderung sind übernommen."
      ]
     }
    ]
