@@ -1986,5 +1986,19 @@
   "pfad": [
    "Selbstlernkurs Claude"
   ]
+ },
+ {
+  "id": "kurs-arten-behinderung",
+  "titel": "Selbstlernkurs: Arten und Folgen von Behinderung",
+  "fach": "Pädagogik/Psychologie",
+  "beschreibung": "Selbstlernkurs (ca. 25 Min.) zu Lernbereich 13.2: Arten von Behinderung, Schädigung und Funktionsausfall, Grund- und Folgebehinderung. Am Ende wird das Tafelbild übernommen.",
+  "datei": "kurs.html?set=kurs-arten-behinderung",
+  "ergebnis": false,
+  "parameter": [],
+  "thema": "Heil- und Sonderpädagogik",
+  "pfad": [
+   "Pädagogik/Psychologie",
+   "Heil- und Sonderpädagogik"
+  ]
  }
 ]

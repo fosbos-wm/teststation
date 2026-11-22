@@ -1,0 +1,299 @@
+{
+ "titel": "Arten und Folgen von Behinderung – Selbstlernkurs",
+ "einleitung": "Du bearbeitest die Inhalte der Präsentation bis Folie 15 selbstständig und in deinem Tempo. Plane etwa **25 Minuten** ein. Am Ende übernimmst du das **Tafelbild** in dein Heft.",
+ "abschnitte": [
+  {
+   "kicker": "Seite 1 · Orientieren · ca. 3 Min.",
+   "titel": "Wo stehen wir im Lernbereich 13.2?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Du bist im **Lernbereich 2: Heil- bzw. Sonderpädagogik (13.2)**. Die Lernlandkarte zeigt, welche Themen dazugehören:"
+    },
+    {
+     "typ": "text",
+     "text": "- 1) Begriffe Heil- und Sonderpädagogik\n- 2) Begriff Behinderung\n- 3) Behinderung aus sozialwissenschaftlicher Sicht\n- **4) Arten und Ursachen von Behinderung ← heute: Arten und Folgen von Behinderung**\n- 5) Lernbehinderung\n- 6) Inklusion\n- 7) Verhaltensorientiertes Konzept\n- 8) Case Management"
+    },
+    {
+     "typ": "situation",
+     "label": "Arbeitsauftrag",
+     "text": "Lesen Sie die Lernsituation „Das Mädchen aus dem Bade-Urlaub“ (M1)."
+    },
+    {
+     "typ": "text",
+     "text": "Die Lernsituation M1 liegt dir als Material vor. Lies sie in Ruhe durch, bevor du weiterklickst."
+    },
+    {
+     "typ": "abhaken",
+     "titel": "Lernsituation gelesen?",
+     "punkte": [
+      "Ich habe die Lernsituation „Das Mädchen aus dem Bade-Urlaub“ (M1) gelesen."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 2 · Orientieren · ca. 6 Min.",
+   "titel": "Sammlung eigener Erfahrungen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Überlege zuerst allein, welche Erfahrungen du bislang mit Menschen mit Behinderung gemacht hast, zum Beispiel in deiner Schulzeit, im Nebenjob oder Praktikum, in der Familie oder im Freundeskreis."
+    },
+    {
+     "typ": "frei",
+     "frage": "Welche Erfahrungen mit Menschen mit Behinderung hast du bislang gemacht?",
+     "hinweis": "Schreibe in Stichpunkten oder kurzen Sätzen. Es gibt keine falsche Antwort.",
+     "muster": "Mögliche Erfahrungen sind zum Beispiel: ein Kind mit Förderbedarf in der früheren Klasse, ein Praktikum in einer Kita oder Schule mit Integrationskind, ein Familienmitglied oder eine Bekannte mit Beeinträchtigung, ein Nebenjob mit Kundenkontakt, Begegnungen im Alltag (Bus, Verein, Nachbarschaft). Wichtig ist auch, wie du dich dabei gefühlt hast."
+    },
+    {
+     "typ": "text",
+     "text": "**Austausch zu zweit:** Wenn neben dir jemand ebenfalls an diesem Kurs arbeitet, tauscht euch jetzt kurz aus und notiert eure Ergebnisse auf einem Blatt. Arbeitest du allein, lies noch einmal deine Notizen durch."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 3 · Erarbeiten · ca. 6 Min.",
+   "titel": "Arten von Behinderung: Schädigung und Funktionsausfall",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Arbeitsauftrag",
+     "text": "Ordnen Sie der jeweiligen Art der Behinderung die entsprechende Schädigung und den Funktionsausfall zu."
+    },
+    {
+     "typ": "text",
+     "text": "Eine Behinderung hat eine **Ursache** (die Schädigung) und eine **Auswirkung** (der Funktionsausfall). Du bearbeitest beides nacheinander."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Welche Schädigung gehört zu welcher Art der Behinderung?",
+     "paare": [
+      [
+       "geistige Behinderung, Lernbehinderung",
+       "Hirnschädigung, Schädigung des ZNS"
+      ],
+      [
+       "Sprachbehinderung",
+       "Schädigung der Sprachorgane"
+      ],
+      [
+       "Sinnesbehinderung",
+       "Sinnesschädigung"
+      ],
+      [
+       "körperliche Behinderung",
+       "Schädigung des körperlichen Stütz- und Bewegungssystems, Missbildung der Bewegungsorgane"
+      ]
+     ],
+     "erklaerung": "Die Schädigung benennt, wo im Körper die Ursache liegt."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Welcher Funktionsausfall gehört zu welcher Art der Behinderung?",
+     "paare": [
+      [
+       "geistige Behinderung, Lernbehinderung",
+       "Denken, Intelligenz, Lernen"
+      ],
+      [
+       "Sprachbehinderung",
+       "Sprache"
+      ],
+      [
+       "Sinnesbehinderung",
+       "Wahrnehmung"
+      ],
+      [
+       "körperliche Behinderung",
+       "Bewegungsverhalten"
+      ]
+     ],
+     "erklaerung": "Der Funktionsausfall benennt, was der Mensch dadurch nicht oder nur eingeschränkt kann."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 4 · Sichern · ca. 4 Min.",
+   "titel": "Übersicht und Folgen einer Schädigung",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "So sieht die vollständige Übersicht aus. Vergleiche sie mit deinen Zuordnungen von Seite 3."
+    },
+    {
+     "typ": "aufbau",
+     "legende": [
+      {
+       "name": "Art der Behinderung",
+       "farbe": "pfirsich"
+      }
+     ],
+     "zeilen": [
+      {
+       "label": "geistige Behinderung, Lernbehinderung",
+       "farbe": "pfirsich",
+       "text": "**Schädigung:** Hirnschädigung, Schädigung des ZNS\n\n**Funktionsausfall:** Denken, Intelligenz, Lernen"
+      },
+      {
+       "label": "Sprachbehinderung",
+       "farbe": "blau",
+       "text": "**Schädigung:** Schädigung der Sprachorgane\n\n**Funktionsausfall:** Sprache"
+      },
+      {
+       "label": "Sinnesbehinderung",
+       "farbe": "gelb",
+       "text": "**Schädigung:** Sinnesschädigung\n\n**Funktionsausfall:** Wahrnehmung"
+      },
+      {
+       "label": "körperliche Behinderung",
+       "farbe": "gruen",
+       "text": "**Schädigung:** Schädigung des körperlichen Stütz- und Bewegungssystems, Missbildung der Bewegungsorgane\n\n**Funktionsausfall:** Bewegungsverhalten"
+      }
+     ],
+     "umbruch": true
+    },
+    {
+     "typ": "situation",
+     "label": "Arbeitsauftrag",
+     "text": "Stellen Sie dar, welche Form von Behinderung eine Schädigung des Innenohrs mit sich bringt."
+    },
+    {
+     "typ": "mc",
+     "frage": "Welche Form von Behinderung bringt eine Schädigung des Innenohrs zunächst mit sich?",
+     "optionen": [
+      "Sinnesbehinderung (Schwerhörigkeit, Taubheit)",
+      "körperliche Behinderung",
+      "Sprachbehinderung",
+      "geistige Behinderung"
+     ],
+     "richtig": 0,
+     "erklaerung": "Das Innenohr gehört zum Hörsinn. Die Schädigung führt zu einer Sinnesbehinderung."
+    },
+    {
+     "typ": "aufbau",
+     "legende": [
+      {
+       "name": "Schädigung",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Grundbehinderung",
+       "farbe": "blau"
+      },
+      {
+       "name": "Folgebehinderung",
+       "farbe": "gelb"
+      }
+     ],
+     "zeilen": [
+      {
+       "label": "Schädigung",
+       "farbe": "pfirsich",
+       "text": "Schädigung des Innenohrs"
+      },
+      {
+       "label": "Grundbehinderung (Primärbehinderung)",
+       "farbe": "blau",
+       "text": "Sinnesbehinderung (Schwerhörigkeit, Taubheit)"
+      },
+      {
+       "label": "Folgebehinderung (Sekundärbehinderung)",
+       "farbe": "gelb",
+       "text": "Sprachbehinderung, Lernbehinderung"
+      }
+     ]
+    },
+    {
+     "typ": "lueckentext",
+     "titel": "Ergänze die Merksätze",
+     "text": "Eine Schädigung kann zu mehreren Behinderungen führen. Die zuerst auftretende Behinderung heißt {{Grundbehinderung}} (Primärbehinderung), die daraus entstehende heißt {{Folgebehinderung}} (Sekundärbehinderung).",
+     "woerter": [
+      "Grundbehinderung",
+      "Folgebehinderung",
+      "Schädigung",
+      "Funktionsausfall"
+     ],
+     "erklaerung": "Beispiel: Schädigung des Innenohrs → Sinnesbehinderung → Sprach- und Lernbehinderung."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 5 · Anwenden · ca. 3 Min.",
+   "titel": "Beispiele den Arten von Behinderung zuordnen",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Arbeitsauftrag",
+     "text": "Ordnen Sie die folgenden Beispiele der jeweiligen Art der Behinderung zu."
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Welche Art von Behinderung liegt vor?",
+     "hinweis": "Wähle für jedes Beispiel die passende Art.",
+     "kategorien": [
+      {
+       "name": "geistige Behinderung / Lernbehinderung",
+       "items": [
+        "Leichte Intelligenzminderung",
+        "Leistungsbeeinträchtigung"
+       ]
+      },
+      {
+       "name": "Sinnesbehinderung",
+       "items": [
+        "Schwerhörigkeit"
+       ]
+      },
+      {
+       "name": "Sprachbehinderung",
+       "items": [
+        "Stottern"
+       ]
+      },
+      {
+       "name": "körperliche Behinderung",
+       "items": [
+        "spastische Lähmung",
+        "Kinderlähmung"
+       ]
+      }
+     ],
+     "erklaerung": "Entscheidend ist der Funktionsausfall: Denken und Lernen, Wahrnehmung, Sprache oder Bewegung."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 6 · Abschluss · ca. 3 Min.",
+   "titel": "Tafelbild übernehmen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Zum Schluss sicherst du die Ergebnisse. **Übernimm das Tafelbild in dein Heft.**"
+    },
+    {
+     "typ": "tafelbild",
+     "titel": "Arten und Folgen von Behinderung",
+     "ueberschrift": "Arten von Behinderung",
+     "aeste": [
+      "geistige\nBehinderung\nund Lern-\nbehinderung",
+      "Sinnes-\nbehinderung",
+      "Sprach-\nbehinderung",
+      "körperliche\nBehinderung"
+     ],
+     "fuss": "Eine Schädigung kann zu mehreren Behinderungen führen!",
+     "beschriftung": "Tafelbild bis zu diesem Punkt"
+    },
+    {
+     "typ": "abhaken",
+     "titel": "Tafelbild übernommen?",
+     "punkte": [
+      "Die Überschrift „Arten und Folgen von Behinderung“ steht in meinem Heft.",
+      "Die vier Arten von Behinderung sind übernommen.",
+      "Der Satz „Eine Schädigung kann zu mehreren Behinderungen führen!“ ist ergänzt."
+     ]
+    }
+   ]
+  }
+ ]
+}

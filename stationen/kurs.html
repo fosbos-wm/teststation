@@ -96,6 +96,7 @@ textarea{width:100%;min-height:130px}
 .reihe .pf button{font:inherit;width:38px;height:34px;border:1.5px solid var(--line);background:#fff;border-radius:8px;cursor:pointer;color:var(--accent);font-weight:800}
 .reihe .pf button:disabled{opacity:.35;cursor:not-allowed}
 .aufbau{margin:12px 0}
+.aufbau.pl .inh{white-space:pre-line}
 .zeile{display:grid;grid-template-columns:minmax(120px,190px) 1fr;border-radius:10px;overflow:hidden;margin:8px 0;background:#fff;border:1px solid var(--line)}
 .zeile .lab{padding:10px 12px;font-weight:800;font-size:.92rem;line-height:1.3;color:#1b1b1b;border-top:6px solid rgba(0,0,0,.12)}
 .zeile .inh{padding:10px 12px;font-size:.95rem}
@@ -136,6 +137,15 @@ textarea{width:100%;min-height:130px}
 .ausw-zeile .st .gut{color:var(--ok);font-weight:700}
 .ausw-zeile .st .uebe{color:var(--no);font-weight:700}
 .ausw-tipp{margin-top:10px;padding:10px 12px;border-radius:10px;background:#fff8dc;border:1px solid #f1d78a;font-size:.93rem}
+
+.tafel{margin:14px 0;padding:14px;border-radius:6px;background:#2b3a35;background-image:radial-gradient(ellipse at 30% 20%,rgba(255,255,255,.06),transparent 60%);border:10px solid #c9a46b;box-shadow:0 3px 10px rgba(0,0,0,.25);color:#f3f1e7;font-family:"Segoe Print","Comic Sans MS","Bradley Hand",cursive,system-ui;text-align:center}
+.tafel .t1{font-size:clamp(1.05rem,3.6vw,1.35rem);text-decoration:underline;margin:2px 0 14px}
+.tafel .t2{color:#f6c79a;font-size:clamp(1rem,3.2vw,1.2rem);text-decoration:underline;margin:0 0 4px}
+.tafel svg{display:block;width:100%;height:42px}
+.tafel .aeste{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;font-size:clamp(.78rem,2.7vw,1.05rem);line-height:1.3;white-space:pre-line}
+.tafel .fuss{margin-top:16px;padding-top:0;border:0;color:#f3f1e7;font-weight:700;font-size:clamp(.85rem,2.9vw,1.05rem)}
+.tafel .fuss:before{content:"\2192  "}
+.tafel .zl2{margin-top:12px;font-size:clamp(.8rem,2.7vw,1rem);color:#d9e4dd}
 </style>
 </head>
 <body>
@@ -492,6 +502,23 @@ function taskStruktur(t,key){
     box.append(h('div',{class:'sub'},'Die Musterformulierung eines Bausteins kannst du ansehen, sobald du dazu ein bis zwei Sätze geschrieben hast. Hast du alle Bausteine verglichen, erscheint der Abschluss.'),abschluss);
   });
 }
+function taskAbhaken(t,key){
+  return shell(t,key,function(box,finish){
+    box.append(h('div',{class:'q'},t.titel||'Erledigt?'));
+    if(t.text)box.append(md(h('p'),t.text));
+    var cbs=[];
+    (t.punkte||[]).forEach(function(x){var cb=h('input',{type:'checkbox'});cbs.push(cb);box.append(h('label',{class:'opt'},cb,md(h('span'),x)));});
+    var fb=h('div');
+    var btn=h('button',{class:'btn',type:'button',onclick:function(){
+      if(cbs.some(function(c){return !c.checked;})){fb.className='fb info';fb.textContent='Hake bitte alle Punkte ab, wenn du sie erledigt hast.';return;}
+      cbs.forEach(function(c){c.disabled=true;});btn.disabled=true;
+      fb.className='fb ok';fb.textContent=t.erklaerung||'✓ Erledigt.';
+      finish(true);
+    }},'Erledigt');
+    box.append(btn,fb);
+  });
+}
+TYPEN.abhaken=taskAbhaken;
 TYPEN.reihenfolge=taskReihenfolge;
 TYPEN.strukturstreifen=taskStruktur;
 
@@ -539,12 +566,31 @@ function bSchema(b){
 }
 function bFuss(b){return h('div',{class:'fuss'},b.text||'');}
 function bAufbau(b){
-  var wrap=h('div',{class:'aufbau'});
+  var wrap=h('div',{class:'aufbau'+(b.umbruch?' pl':'')});
   if(b.legende&&b.legende.length)wrap.append(h('div',{class:'legende'},b.legende.map(function(l){return h('span',{class:'farbe-'+(l.farbe||'pfirsich')},l.name);})));
   (b.zeilen||[]).forEach(function(z){wrap.append(h('div',{class:'zeile'},h('div',{class:'lab farbe-'+(z.farbe||'pfirsich')},z.label||''),h('div',{class:'inh'},md(h('span'),z.text||''))));});
   return b.beschriftung?h('div',null,wrap,h('div',{class:'cap'},b.beschriftung)):wrap;
 }
-var BLOECKE={text:bText,merke:bMerke,zitat:bZitat,situation:bSituation,notizen:bNotizen,schema:bSchema,fussnote:bFuss,aufbau:bAufbau};
+function bTafel(b){
+  var ae=b.aeste||[],n=ae.length||1,svgNS='http://www.w3.org/2000/svg';
+  var svg=document.createElementNS(svgNS,'svg');svg.setAttribute('viewBox','0 0 400 42');svg.setAttribute('preserveAspectRatio','none');svg.setAttribute('aria-hidden','true');
+  for(var i=0;i<n;i++){
+    var x=400*(i+.5)/n,l=document.createElementNS(svgNS,'line');
+    l.setAttribute('x1','200');l.setAttribute('y1','2');l.setAttribute('x2',String(x));l.setAttribute('y2','34');
+    l.setAttribute('stroke','#f3f1e7');l.setAttribute('stroke-width','1.6');l.setAttribute('vector-effect','non-scaling-stroke');svg.append(l);
+    var tr=document.createElementNS(svgNS,'polygon');
+    tr.setAttribute('points',(x-5)+',28 '+(x+5)+',28 '+x+',40');tr.setAttribute('fill','#f3f1e7');svg.append(tr);
+  }
+  var box=h('div',{class:'tafel',role:'img','aria-label':'Tafelbild: '+(b.titel||'')+'. '+(b.ueberschrift||'')+': '+ae.join(', ').replace(/\n/g,' ')+'. '+(b.fuss||'')});
+  box.append(h('div',{class:'t1'},b.titel||''));
+  if(b.ueberschrift)box.append(h('div',{class:'t2'},b.ueberschrift));
+  box.append(svg,h('div',{class:'aeste'},ae.map(function(a){return h('div',null,a);})));
+  if(b.fuss)box.append(h('div',{class:'fuss'},b.fuss));
+  var out=h('div',null,box);
+  if(b.beschriftung)out.append(h('div',{class:'cap'},b.beschriftung));
+  return out;
+}
+var BLOECKE={tafelbild:bTafel,text:bText,merke:bMerke,zitat:bZitat,situation:bSituation,notizen:bNotizen,schema:bSchema,fussnote:bFuss,aufbau:bAufbau};
 // Ältere Dateien (text/merke/aufgaben je Abschnitt) laufen weiter.
 function blocksOf(s){
   if(Array.isArray(s.bloecke))return s.bloecke;
