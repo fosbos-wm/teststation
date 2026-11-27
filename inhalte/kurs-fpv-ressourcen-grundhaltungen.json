@@ -1,0 +1,534 @@
+{
+ "titel": "Ressourcenfördernde Grundhaltungen: Wertschätzung, Verstehen und Echtheit – Selbstlernkurs",
+ "einleitung": "Du bearbeitest den Baustein **„Ressourcenfördernde Grundhaltungen – Wertschätzung, Verstehen und Echtheit“** (LB 10.2) **allein** und in deinem Tempo. Plane etwa **50 Minuten** ein. Du lernst die drei Grundhaltungen nach **Carl Rogers** und **Tausch/Tausch** kennen, übst sie an Beispielen und überträgst sie auf dein Praktikum. Schreibe deine Antworten immer **zuerst** selbst auf, bevor du die Musterlösung ansiehst. Die **Definitionen** sind wörtlich aus dem Lehrtext übernommen.",
+ "abschnitte": [
+  {
+   "kicker": "Seite 1 · Orientieren · ca. 4 Min.",
+   "titel": "Lernsituation: „Rückenstärken“",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Lernsituation",
+     "text": "Du besuchst die Fachoberschule. Um die positive Selbstwahrnehmung der einzelnen Schülerinnen und Schüler und die Klassengemeinschaft zu stärken, führt dein Klassenleiter die Übung „Rückenstärken“ durch: Alle kleben sich ein leeres Blatt auf den Rücken und bewegen sich zu entspannter Musik durch den Raum. Dabei schreiben sie sich gegenseitig auf, **was sie am anderen mögen und was dieser sehr gut kann**. Danach nimmst du dein Blatt ab und liest in Ruhe. Du merkst, wie gut dir die Rückmeldung tut, und bist verwundert über manches „Kompliment“, weil du dich selbst gar nicht so positiv sehen konntest. Du willst dich nun näher mit Ressourcenförderung beschäftigen und eine Haltung entwickeln, die anderen hilft, ihre Ressourcen zu aktivieren."
+    },
+    {
+     "typ": "text",
+     "text": "Du machst die Übung jetzt in einer **Einzelfassung**. Denke an einen Menschen aus deinem Umfeld (Familie, Freundeskreis, Praktikum)."
+    },
+    {
+     "typ": "frei",
+     "frage": "Schreibe fünf Sätze, die mit „Ich mag an dir …“ oder „Du kannst sehr gut …“ beginnen, an einen Menschen deiner Wahl.",
+     "hinweis": "Schreibe konkret und ehrlich. Auf Namen kannst du verzichten.",
+     "muster": "Beispiele: „Ich mag an dir, dass du zuhörst, ohne gleich zu urteilen.“ – „Du kannst sehr gut Menschen zum Lachen bringen.“ – „Ich mag an dir, dass man sich bei dir nicht verstellen muss.“ **Beobachte, wie es sich anfühlt, so etwas zu schreiben, und wie es sich wohl anfühlt, so etwas zu lesen.** Genau darum geht es in diesem Baustein."
+    },
+    {
+     "typ": "abhaken",
+     "titel": "Rückenstärken: Nachdenken",
+     "punkte": [
+      "Ich habe überlegt, wie es für den anderen sein könnte, meine Sätze zu lesen."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 2 · Erarbeiten · ca. 5 Min.",
+   "titel": "Was ist eine Grundhaltung?",
+   "bloecke": [
+    {
+     "typ": "zitat",
+     "text": "„Grundhaltungen stellen die Grundlage für die Gestaltung von Erziehungspraxis und Beziehungen dar.“",
+     "quelle": "Quelle: Nentwig-Gesemann u. a. 2011, S. 10 ff."
+    },
+    {
+     "typ": "text",
+     "text": "Mit dem Begriff Grundhaltung sind **Orientierungsmuster** gemeint, also handlungsleitende (ethisch-moralische) Wertorientierungen, Normen, Deutungsmuster und Einstellungen, die Erziehende in die Gestaltung der Beziehungen einbringen. Eine ressourcenfördernde Grundhaltung kann nicht auf einzelne Prozessschritte beschränkt sein, sondern muss das Handeln der Fachkräfte **insgesamt** bestimmen."
+    },
+    {
+     "typ": "lueckentext",
+     "titel": "Ergänze die Merksätze",
+     "text": "Grundhaltungen stellen die Grundlage für die Gestaltung von {{Erziehungspraxis}} und {{Beziehungen}} dar. Nach Carl Rogers kommt es beim Klienten dann zu Veränderungen, wenn der Therapeut {{Echtheit}}, {{Wertschätzung}} sowie {{Verstehen}} zeigt.",
+     "woerter": [
+      "Erziehungspraxis",
+      "Beziehungen",
+      "Echtheit",
+      "Wertschätzung",
+      "Verstehen",
+      "Techniken",
+      "Strenge"
+     ],
+     "erklaerung": "Rogers macht den Erfolg nicht von der Beherrschung bestimmter Techniken abhängig, sondern von den in der Kommunikation spürbaren Haltungen."
+    },
+    {
+     "typ": "mc",
+     "frage": "Wodurch wurden diese drei Grundhaltungen in Deutschland bekannt?",
+     "optionen": [
+      "Durch Untersuchungen von Anne-Marie und Reinhard Tausch in den sechziger Jahren, die sich mit der Arbeit von Carl Rogers beschäftigten.",
+      "Durch das Erziehungsprogramm eines Schulbuchverlags.",
+      "Durch ein Gesetz zur Kinder- und Jugendhilfe.",
+      "Durch Untersuchungen von Sigmund Freud in den zwanziger Jahren."
+     ],
+     "richtig": 0,
+     "erklaerung": "Tausch/Tausch beschrieben damit positive emotionale Beziehungen. Sie sind gekennzeichnet durch Echtheit des Erziehers, hohe Wertschätzung und Verstehen des zu Erziehenden."
+    },
+    {
+     "typ": "merke",
+     "label": "Merke",
+     "text": "**Ressourcenförderung ist untrennbar mit der Art der Beziehungsgestaltung verbunden.** Eine wertschätzende, empathische und am Individuum orientierte Perspektive vermittelt eine positive Beziehungserfahrung und das Gefühl, Orientierung und Kontrolle über das eigene Leben zu gewinnen."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 3 · Erarbeiten · ca. 6 Min.",
+   "titel": "Grundhaltung 1: Wertschätzung (Akzeptanz)",
+   "bloecke": [
+    {
+     "typ": "zitat",
+     "text": "„Wertschätzung ist eine positive gefühlsmäßige Grundhaltung und Einstellung des Erziehers gegenüber dem zu Erziehenden, die sich mit Achtung, Wärme und Rücksichtnahme umschreiben lässt.“",
+     "quelle": "Quelle: Hobmair (Hrsg.): Pädagogik/Psychologie für die berufliche Oberstufe. Band 1. 2005, S. 137 f."
+    },
+    {
+     "typ": "zitat",
+     "text": "„Positive Wertschätzung meint, dass der Erzieher dem zu Erziehenden Wertschätzung und emotionale Wärme entgegenbringt, die nicht an Bedingungen gebunden ist; d.h. der zu Erziehende wird vom Erzieher akzeptiert und angenommen, unabhängig davon, was der zu Erziehende sagt oder wie er sich gibt.“",
+     "quelle": "Quelle: Hobmair (Hrsg.): Pädagogik/Psychologie für die berufliche Oberstufe. Band 1. 2005, S. 137 f."
+    },
+    {
+     "typ": "lueckentext",
+     "titel": "Ergänze die Definition",
+     "text": "Wertschätzung ist eine positive gefühlsmäßige {{Grundhaltung}} und Einstellung des Erziehers gegenüber dem zu Erziehenden, die sich mit {{Achtung}}, {{Wärme}} und {{Rücksichtnahme}} umschreiben lässt. Sie ist nicht an {{Bedingungen}} gebunden.",
+     "woerter": [
+      "Grundhaltung",
+      "Achtung",
+      "Wärme",
+      "Rücksichtnahme",
+      "Bedingungen",
+      "Strenge",
+      "Leistung"
+     ],
+     "erklaerung": "Wertschätzung ist bedingungsfrei: Sie gilt unabhängig davon, was der zu Erziehende sagt oder wie er sich gibt."
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Was gilt für die positive Wertschätzung?",
+     "aussagen": [
+      {
+       "text": "Der Erzieher äußert Wertschätzung auch unabhängig davon, ob er den Gesprächsinhalt gerade gut findet oder nicht.",
+       "richtig": true
+      },
+      {
+       "text": "Uneingeschränktes Akzeptieren bedeutet, dass der Erzieher allem zustimmen muss, was der Klient sagt oder tut.",
+       "richtig": false,
+       "erklaerung": "Uneingeschränktes Akzeptieren bedeutet nicht, dass der Erzieher allem zustimmen muss."
+      },
+      {
+       "text": "Der Erzieher nimmt nicht wertend Stellung, wertet nicht ab und äußert keine Missbilligung.",
+       "richtig": true
+      },
+      {
+       "text": "Wertschätzung ist besonders wichtig für Klienten, die von ihrer Umgebung abgelehnt und kritisiert werden.",
+       "richtig": true
+      }
+     ]
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Missachtung – Kälte – Härte oder Achten – Wärme – Sorgen?",
+     "hinweis": "Ordne jede Verhaltensweise der passenden Seite zu.",
+     "kategorien": [
+      {
+       "name": "Missachtung – Kälte – Härte",
+       "items": [
+        "Sie urteilt den anderen nach ihren eigenen Wertmaßstäben ab.",
+        "Sie entmutigt ihn.",
+        "Sie misstraut ihm.",
+        "Sie ist ihm gegenüber distanziert und gibt nichts Persönliches von sich preis."
+       ]
+      },
+      {
+       "name": "Achten – Wärme – Sorgen",
+       "items": [
+        "Sie akzeptiert seine Art des Fühlens und Erlebens, auch wenn diese gegensätzlich zu ihren Wertmaßstäben ist.",
+        "Sie ermutigt ihn und behandelt ihn wohlwollend.",
+        "Sie vertraut ihm.",
+        "Sie ist ihm nahe, öffnet sich ihm und gibt Persönliches von sich preis."
+       ]
+      }
+     ],
+     "erklaerung": "Merkmale der bedingungsfreien Wertschätzung nach Tausch/Tausch: Achtung, Wärme und Sorge um den anderen."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 4 · Üben · ca. 6 Min.",
+   "titel": "Wertschätzung einschätzen: die Schätzskala",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Um die Ausprägung der Haltungen **zu messen**, wurden Schätzskalen entwickelt. Sie unterscheiden **fünf Stufen** der positiven Wertschätzung. Die Stufen 1 und 2 sind schwach, Stufe 3 ist die Grundstufe therapeutischer Wirksamkeit, Stufe 5 die höchste Ausprägung."
+    },
+    {
+     "typ": "situation",
+     "label": "Situation",
+     "text": "Der Klient sagt: „Das Pauken fürs Examen erscheint mir als sinnlos. Viel wichtiger ist, dass ich mich für den Erfolg meiner Partei bei den Wahlen einsetze. Das fordert jetzt meine ganze Kraft.“ Der Sozialpädagoge antwortet auf fünf verschiedene Arten (Beispiele 1 bis 5)."
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Welche Stufe der Wertschätzung zeigt die Antwort?",
+     "paare": [
+      [
+       "Beispiel 1: „Durch Ihre politische Aktivität gehen Sie nur Ihren eigentlichen Aufgaben aus dem Wege. Wenn Sie nicht systematisch nach unserem Plan arbeiten, hat es keinen Zweck, die Therapie fortzusetzen.“",
+       "Stufe 1: klare Abwertung des Verhaltens des Klienten"
+      ],
+      [
+       "Beispiel 2: „Die Parteiarbeit bedeutet jetzt viel mehr für Sie als die Examensvorbereitung, und ich verstehe gut, dass Ihnen das zentral wichtig ist. Es bewegt mich aber auch, wie Sie eine tragfähige Grundlage für Ihre Zukunft schaffen …“",
+       "Stufe 5: tiefe Achtung, Konfrontation mit Gegensätzen ohne Entscheidung zu beeinträchtigen"
+      ],
+      [
+       "Beispiel 3: „Ich verstehe, dass Sie sich für die politische Entwicklung engagieren. Sie müssen aber einsehen, dass Ihre wirkliche Aufgabe jetzt in der Examensvorbereitung liegt. Ich würde Ihnen vorschlagen, dass Sie mir wöchentlich zweimal über das durchgearbeitete Pensum berichten.“",
+       "Stufe 2: emotionale Zuwendung, die jedoch vom erwünschten Verhalten abhängt"
+      ],
+      [
+       "Beispiel 4: „Sie befinden sich da in einem Konflikt zwischen den Anforderungen des Studiums und der politischen Ereignisse. Und Ihnen ist die politische Arbeit so wichtig, dass Sie lieber die Examensvorbereitungen unterbrechen.“",
+       "Stufe 3: neutrale Haltung gegenüber Verhaltensweisen des Klienten"
+      ],
+      [
+       "Beispiel 5: „Ich versuche, mich in Ihre Situation einzufühlen: Da sehe ich einmal die Anforderungen des Studiums, die Erwartungen der Eltern auf mich gerichtet. Andererseits die politischen Entscheidungen. Des Paukens bin ich so überdrüssig, und bei der Partei kommt es auf mich an …“",
+       "Stufe 4: deutliches emotionales Engagement"
+      ]
+     ],
+     "erklaerung": "Entscheidend ist, ob die Zuwendung an Bedingungen gebunden ist (Stufe 2) und ob der Klient sich frei fühlen kann, er selbst zu sein (Stufe 5)."
+    },
+    {
+     "typ": "situation",
+     "label": "Wirkungen hoher Wertschätzung",
+     "text": "Nach den Untersuchungen von Anne-Marie und Reinhard Tausch fördert hohe Wertschätzung die seelische Gesundheit und den Erlebnisreichtum des zu Erziehenden. Minderwertigkeitsgefühle, Unsicherheiten und Ängste werden vermindert, Selbstachtung und Selbstvertrauen entstehen. Es bildet sich eine optimistische Lebenshaltung aus, positive Gefühle gegenüber sich selbst und anderen sowie die Bereitschaft zur Kooperation. Auch geistige Entwicklung, selbstständiges Denken und Leistungsmotivation werden begünstigt."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 5 · Erarbeiten · ca. 6 Min.",
+   "titel": "Grundhaltung 2: Einfühlendes Verstehen (Empathie)",
+   "bloecke": [
+    {
+     "typ": "zitat",
+     "text": "„Verstehen bedeutet das Einfühlen in die innere Welt eines anderen, die Wahrnehmung und vorstellungsmäßige Vergegenwärtigung der subjektiven Welt eines anderen Individuums.“",
+     "quelle": "Quelle: Hobmair (Hrsg.): Pädagogik/Psychologie für die berufliche Oberstufe. Band 1. 2005, S. 137 f."
+    },
+    {
+     "typ": "zitat",
+     "text": "„Empathie (einfühlendes Verstehen) heißt nach Rogers, dass der Erzieher versucht, sich in das Erleben des zu Erziehenden einzufühlen. Er bemüht sich, die Gefühle des zu Erziehenden aus dessen Sicht, so wie dieser sie wahrnimmt, zu verstehen. Das so Verstandene versucht er möglichst genau dem zu Erziehenden mitzuteilen.“",
+     "quelle": "Quelle: Hobmair (Hrsg.): Pädagogik/Psychologie für die berufliche Oberstufe. Band 1. 2005, S. 137 f."
+    },
+    {
+     "typ": "text",
+     "text": "Das Verstehen verwirklicht der Erzieher durch **aktives Zuhören**. Dazu gehören zwei Verhaltensweisen:"
+    },
+    {
+     "typ": "aufbau",
+     "legende": [
+      {
+       "name": "Aktives Zuhören",
+       "farbe": "gruen"
+      }
+     ],
+     "zeilen": [
+      {
+       "label": "Paraphrasieren",
+       "farbe": "gruen",
+       "text": "Die Aussage des Gesprächspartners wird **mit eigenen Worten wiederholt**. Beispiel: Schüler: „Ich kann das einfach nicht, ich bin dazu unbegabt.“ Lehrer: „Sie glauben, dass Sie in Mathematik unbegabt sind.“"
+      },
+      {
+       "label": "Verbalisieren emotionaler Erlebnisinhalte",
+       "farbe": "gelb",
+       "text": "Nicht der Inhalt, sondern die **Gefühle**, die der andere nur indirekt ausdrückt, werden direkt angesprochen. Beispiel: Kind: „Anton hat mir das Spielzeug weggenommen!“ Mutter: „Das hat dich aber geärgert!“"
+      }
+     ],
+     "umbruch": true
+    },
+    {
+     "typ": "mc",
+     "frage": "Ein Schüler sagt: „Ich habe im Unterricht meine Meinung gesagt, aber da haben alle gelacht. Ich fühlte mich so blamiert.“ Welche Antwort ist ein Verbalisieren emotionaler Erlebnisinhalte?",
+     "optionen": [
+      "„Du solltest dir nächstes Mal besser überlegen, was du sagst.“",
+      "„Du hast im Unterricht etwas gesagt, und die anderen haben gelacht.“",
+      "„Du hast dich so beschämt und ausgeschlossen gefühlt.“",
+      "„Das passiert doch jedem mal, nimm das nicht so ernst.“"
+     ],
+     "richtig": 2,
+     "erklaerung": "Die Antwort, die nur den Inhalt wiederholt, ist ein Paraphrasieren. Die Antwort „beschämt und ausgeschlossen“ spricht das Gefühl aus (Verbalisieren). Trösten und Belehren zeigen kein einfühlendes Verstehen."
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Was bewirkt einfühlendes Verstehen beim zu Erziehenden?",
+     "aussagen": [
+      {
+       "text": "Er erfährt keine Belehrungen, Bewertungen oder Kritik.",
+       "richtig": true
+      },
+      {
+       "text": "Er wird fähig, angstfrei und ohne Abwehrreaktionen über seine Gefühle und Konflikte zu sprechen.",
+       "richtig": true
+      },
+      {
+       "text": "Der Erzieher soll möglichst viele Ratschläge geben, damit sich der andere verstanden fühlt.",
+       "richtig": false,
+       "erklaerung": "Der zu Erziehende erfährt keine Belehrungen, sondern aktives Zuhören."
+      },
+      {
+       "text": "Das Verbalisieren dient dem zunehmenden Selbstverstehen des zu Erziehenden.",
+       "richtig": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 6 · Üben · ca. 5 Min.",
+   "titel": "Praxisbezug: Palliativstation",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Praxisbezug",
+     "text": "Du leistest dein Praktikum in der Palliativstation eines Krankenhauses ab. Du betrittst das Zimmer eines schwer kranken Patienten und hörst: „Das Wetter ist ja auch nicht gerade zur Aufmunterung geeignet.“ Dann: „Das Essen schmeckt auch nicht mehr wie früher.“ Und schließlich: „Damit muss jeder alleine fertig werden, jeder von uns.“"
+    },
+    {
+     "typ": "situation",
+     "label": "Handlungsauftrag",
+     "text": "1. Stelle dar, wie du intuitiv reagieren würdest. 2. Formuliere eine angemessene Reaktion, bei der du paraphrasierst bzw. verbalisierst."
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie würdest du intuitiv reagieren? Formuliere danach eine Reaktion, in der du paraphrasierst oder verbalisierst.",
+     "hinweis": "Schreibe beide Reaktionen auf. Vergleiche sie: Wo hast du bewertet, getröstet oder abgelenkt?",
+     "muster": "**Intuitive Reaktion** (häufig): trösten oder ablenken, z. B. „Morgen wird das Wetter bestimmt besser.“ **Paraphrasieren:** „Sie meinen, dass das Wetter Ihre Stimmung nicht gerade hebt.“ **Verbalisieren:** „Sie fühlen sich heute sehr bedrückt, und selbst das Essen macht Ihnen keine Freude mehr.“ Oder: „Sie haben das Gefühl, mit all dem allein zurechtkommen zu müssen.“ Wichtig: **nicht belehren, nicht bewerten, nicht beschwichtigen**, sondern das Gehörte und Gefühlte in eigenen Worten zurückgeben.",
+     "kriterien": [
+      "Ich habe meine **intuitive Reaktion** ehrlich aufgeschrieben.",
+      "Meine Reaktion enthält ein **Paraphrasieren** (Inhalt mit eigenen Worten).",
+      "Meine Reaktion enthält ein **Verbalisieren** (ein Gefühl wird angesprochen).",
+      "Ich habe **nicht bewertet, getröstet oder Ratschläge gegeben**."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 7 · Erarbeiten · ca. 6 Min.",
+   "titel": "Grundhaltung 3: Echtheit (Kongruenz)",
+   "bloecke": [
+    {
+     "typ": "zitat",
+     "text": "„Unter Echtheit versteht man eine Grundhaltung und Einstellung, bei der der Erzieher dem zu Erziehenden gegenüber aufrichtig ist und sein Verhalten mit seinen Einstellungen und Haltungen übereinstimmt.“",
+     "quelle": "Quelle: Hobmair (Hrsg.): Pädagogik/Psychologie für die berufliche Oberstufe. Band 1. 2005, S. 137 f."
+    },
+    {
+     "typ": "text",
+     "text": "Das Wort **Kongruenz** bedeutet **Übereinstimmung, Deckungsgleichheit**. Das Innere des Pädagogen soll mit dem übereinstimmen, was er äußerlich sagt, tut oder ausdrückt. Der Erzieher zeigt **kein fassadenhaftes Verhalten, keine professionelle Maske**. Er muss seine Gefühle nicht immer gleich mitteilen, äußert sie aber dann, wenn sie die Beziehung zwischen ihm und dem zu Erziehenden betreffen."
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Was gilt für die Echtheit?",
+     "aussagen": [
+      {
+       "text": "Echtheit ist eine plan- und machbare Technik, die man gezielt einsetzen kann.",
+       "richtig": false,
+       "erklaerung": "Echtheit kann nicht erst künstlich hergestellt werden. Sie basiert auf einem Wunsch und einer Risikobereitschaft des Pädagogen."
+      },
+      {
+       "text": "Der Pädagoge spielt nicht die Rolle des kompetenten, wissenden Fachmannes, wenn er es nicht ist und im Moment nicht so fühlt.",
+       "richtig": true
+      },
+      {
+       "text": "Nur wenn der Erzieher echt ist, kann er auch empathisch und wertschätzend sein.",
+       "richtig": true
+      },
+      {
+       "text": "Der Erzieher muss dem Klienten immer sofort alle seine Gefühle mitteilen.",
+       "richtig": false,
+       "erklaerung": "Er muss seine Gefühle nicht immer gleich mitteilen, äußert sie aber, wenn sie die Beziehung betreffen."
+      }
+     ]
+    },
+    {
+     "typ": "mc",
+     "frage": "Wodurch wird Echtheit wahrscheinlicher? Welche Bedingung gehört NICHT dazu?",
+     "optionen": [
+      "Risikobereitschaft",
+      "Fähigkeit und Bereitschaft zur Erfahrung von Hilflosigkeit",
+      "Anteilnahme und echtes Interesse am Klienten",
+      "Möglichst viel Distanz und Abgrenzung zum Klienten"
+     ],
+     "richtig": 3,
+     "erklaerung": "Echtheit setzt Risikobereitschaft, Anteilnahme und die Bereitschaft voraus, auch Hilflosigkeit zu erleben. Distanz und Abgrenzung wären eher Fassade."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 8 · Üben · ca. 5 Min.",
+   "titel": "Echtheit einschätzen: die Schätzskala",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Situation",
+     "text": "Ein Klient hat den Sozialpädagogen mit einer Aggression deutlich irritiert und sagt danach: „Sie sehen ja ganz schön mitgenommen aus. Das hätten Sie wohl nicht gedacht, dass ich Ihnen mal so die Meinung sage.“"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Welche Stufe der Echtheit zeigt die Antwort?",
+     "paare": [
+      [
+       "Beispiel 1: „Ich erlebte Sie plötzlich ganz anders als in unseren bisherigen Gesprächen. Ich habe nun ein zwiespältiges Gefühl. Einerseits freut es mich, Sie so eigenwillig und kraftvoll zu sehen, andererseits fühle ich mich verletzt, missverstanden. Es wäre mir wichtig, wenn wir klären könnten, woraus sich diese Spannung zwischen uns ergeben hat.“",
+       "Stufe 5: freier und spontaner Einblick in Erleben wird gewährt"
+      ],
+      [
+       "Beispiel 2: „Sie hatten das Bedürfnis, mich zu treffen? Warum eigentlich?“",
+       "Stufe 2: Verhalten entspricht „nur“ professioneller Rolle"
+      ],
+      [
+       "Beispiel 3: „Denken Sie, das macht mir etwas aus …?“",
+       "Stufe 1: klarer Widerspruch zwischen Erleben und Verhalten"
+      ],
+      [
+       "Beispiel 4: „Ich empfand Sie vorhin als geradezu feindselig und war erschrocken, vielleicht auch ein wenig verletzt. Jetzt frage ich mich, was auf Sie so provozierend gewirkt hat.“",
+       "Stufe 4: Gewährung von Einblick in persönliches Erleben"
+      ],
+      [
+       "Beispiel 5: „Ja, das kam schon überraschend. Ich mache mir jetzt Gedanken, was eigentlich die Ursache für diese Aggression war.“",
+       "Stufe 3: vorsichtige Mitteilung des persönlichen Erlebens"
+      ]
+     ],
+     "erklaerung": "Je mehr Einblick in das eigene Erleben der Pädagoge angemessen gewährt, ohne Fassade und Maske, desto höher die Stufe der Echtheit."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 9 · Festigen · ca. 5 Min.",
+   "titel": "Die drei Grundhaltungen im Überblick",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Die drei Grundhaltungen bewirken jeweils etwas Bestimmtes in der Beziehung. Präge dir die Übersicht ein:"
+    },
+    {
+     "typ": "aufbau",
+     "legende": [
+      {
+       "name": "Wertschätzung",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Verstehen",
+       "farbe": "gruen"
+      },
+      {
+       "name": "Echtheit",
+       "farbe": "blau"
+      }
+     ],
+     "zeilen": [
+      {
+       "label": "Wertschätzung (Akzeptanz)",
+       "farbe": "pfirsich",
+       "text": "**bewirkt:** positive Beziehung, Steigerung der Selbstachtung"
+      },
+      {
+       "label": "Verstehen (Empathie)",
+       "farbe": "gruen",
+       "text": "**bewirkt:** Anregung, positives Erleben; **Umsetzung:** Paraphrasieren und Verbalisieren"
+      },
+      {
+       "label": "Echtheit (Kongruenz)",
+       "farbe": "blau",
+       "text": "**bewirkt:** Vertrauen, Vorbildverhalten, offene Rückmeldung"
+      }
+     ],
+     "umbruch": true
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Verhaltensmerkmale den Haltungen zuordnen",
+     "hinweis": "Zu welcher Haltung (W = Wertschätzung, V = Verstehen, E = Echtheit) gehört die Aussage?",
+     "kategorien": [
+      {
+       "name": "Wertschätzung",
+       "items": [
+        "Den anderen ermutigen, ihn wohlwollend behandeln.",
+        "Dem anderen vertrauen.",
+        "Den anderen rücksichtsvoll, liebevoll behandeln."
+       ]
+      },
+      {
+       "name": "Verstehen",
+       "items": [
+        "Eine Person versteht den anderen so, wie dieser sich im Augenblick selbst sieht.",
+        "Eine Person teilt dem anderen mit, was sie von seiner inneren Welt verstanden hat.",
+        "Eine Person erfasst vollständig die von anderen geäußerten gefühlsmäßigen Erlebnisinhalte."
+       ]
+      },
+      {
+       "name": "Echtheit",
+       "items": [
+        "Eine Person ist sie selbst, sie lebt ohne Fassade und Panzer.",
+        "Eine Person ist aufrichtig und heuchelt nicht.",
+        "Eine Person sagt das, was sie denkt und fühlt."
+       ]
+      }
+     ],
+     "erklaerung": "Wertschätzung betrifft Achtung und Wärme, Verstehen das Einfühlen in die innere Welt, Echtheit die Übereinstimmung von Innen und Außen."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 10 · Anwenden · ca. 6 Min.",
+   "titel": "Transfer in dein Praktikum",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Arbeitsauftrag",
+     "text": "Überlege für dich, inwieweit dir deine Erzieher oder Lehrkräfte „Verständnis“ entgegengebracht haben. Übertrage die drei Grundhaltungen dann auf deine Praktikumsstelle."
+    },
+    {
+     "typ": "frei",
+     "frage": "Beschreibe eine Situation aus deinem Praktikum (ohne Namen). Formuliere, wie du dem Klienten **Wertschätzung zeigen**, **Verstehen ausdrücken** und **echt bleiben** kannst.",
+     "hinweis": "Schreibe zu jeder Haltung einen konkreten Satz, den du sagen könntest.",
+     "muster": "Situation: Ein Kind in der Kita weigert sich, beim Aufräumen mitzuhelfen. **Wertschätzung:** „Du hast vorhin so schön mit den Bausteinen gebaut, das hat mir gefallen.“ **Verstehen:** „Du hast gerade keine Lust aufzuräumen, weil du lieber weiterspielen möchtest.“ **Echtheit:** „Ich merke, dass mich das ein bisschen ärgert, weil wir alle gemeinsam fertig werden wollen. Lass uns zusammen überlegen, wie wir das schaffen.“ Die Sätze bleiben ehrlich, ohne das Kind abzuwerten.",
+     "kriterien": [
+      "Ich habe zu **allen drei** Haltungen einen konkreten Satz formuliert.",
+      "Mein Satz zur **Wertschätzung** bleibt bedingungsfrei und wertet das Kind nicht ab.",
+      "Mein Satz zum **Verstehen** spricht ein Gefühl oder einen Inhalt in eigenen Worten an.",
+      "Mein Satz zur **Echtheit** passt zu dem, was ich wirklich denke und fühle."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 11 · Abschluss · ca. 3 Min.",
+   "titel": "Tafelbild übernehmen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Zum Schluss sicherst du die Ergebnisse. **Übernimm das Tafelbild in dein Heft.**"
+    },
+    {
+     "typ": "tafelbild",
+     "titel": "Ressourcenfördernde Grundhaltungen",
+     "ueberschrift": "Nach Rogers bzw. Tausch/Tausch",
+     "aeste": [
+      "Wertschätzung\n(Akzeptanz)\n\nPositive Beziehung,\nSteigerung der\nSelbstachtung",
+      "Verstehen\n(Empathie)\n\nAnregung,\npositives Erleben:\nParaphrasieren und\nVerbalisieren",
+      "Echtheit\n(Kongruenz)\n\nVertrauen,\nVorbildverhalten,\noffene Rückmeldung"
+     ],
+     "fuss": "Ressourcenförderung ist untrennbar mit der Art der Beziehungsgestaltung verbunden.",
+     "beschriftung": "Vollständiges Tafelbild"
+    },
+    {
+     "typ": "abhaken",
+     "titel": "Tafelbild übernommen?",
+     "punkte": [
+      "Die drei Grundhaltungen mit Klammer (Akzeptanz, Empathie, Kongruenz) stehen in meinem Heft.",
+      "Zu jeder Haltung sind die Wirkungen notiert.",
+      "Die Begriffe Paraphrasieren und Verbalisieren sind mit je einem Beispiel ergänzt.",
+      "Der Satz „Ressourcenförderung ist untrennbar mit der Art der Beziehungsgestaltung verbunden“ ist übernommen."
+     ]
+    }
+   ]
+  }
+ ]
+}

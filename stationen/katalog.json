@@ -2000,5 +2000,47 @@
    "Pädagogik/Psychologie",
    "Heil- und Sonderpädagogik"
   ]
+ },
+ {
+  "id": "kurs-fpv-ressourcen-begriff",
+  "titel": "Selbstlernkurs: Der Begriff „Ressource“",
+  "fach": "fpV",
+  "beschreibung": "Selbstlernkurs in Einzelarbeit (ca. 35 Min.) zu LB 10.2: ABC-Liste, Definition von Ressourcen, personale Ressourcen und Umweltressourcen, Merkmale, Beispiel Meik, Leistungssituation. Am Ende wird das Tafelbild übernommen.",
+  "datei": "kurs.html?set=kurs-fpv-ressourcen-begriff",
+  "ergebnis": false,
+  "parameter": [],
+  "thema": "Ressourcenorientierung",
+  "pfad": [
+   "fpV",
+   "Ressourcenorientierung"
+  ]
+ },
+ {
+  "id": "kurs-fpv-ressourcenorientierung-prinzip",
+  "titel": "Selbstlernkurs: Ressourcenorientierung als Prinzip Sozialer Arbeit",
+  "fach": "fpV",
+  "beschreibung": "Selbstlernkurs in Einzelarbeit (ca. 40 Min.): Lernsituation „Der Segen des Großvaters“, Fehlerfahndung und Schatzsuche, Definition, drei Schritte der Umsetzung mit Leitfragen, Auswirkungen, Planung für Bericht oder Erklärvideo in der fpV.",
+  "datei": "kurs.html?set=kurs-fpv-ressourcenorientierung-prinzip",
+  "ergebnis": false,
+  "parameter": [],
+  "thema": "Ressourcenorientierung",
+  "pfad": [
+   "fpV",
+   "Ressourcenorientierung"
+  ]
+ },
+ {
+  "id": "kurs-fpv-ressourcen-grundhaltungen",
+  "titel": "Selbstlernkurs: Ressourcenfördernde Grundhaltungen (Wertschätzung, Verstehen, Echtheit)",
+  "fach": "fpV",
+  "beschreibung": "Selbstlernkurs in Einzelarbeit (ca. 50 Min.): Rückenstärken, Grundhaltungen nach Rogers und Tausch/Tausch, Schätzskalen zu Wertschätzung und Echtheit, Paraphrasieren und Verbalisieren, Transfer ins Praktikum.",
+  "datei": "kurs.html?set=kurs-fpv-ressourcen-grundhaltungen",
+  "ergebnis": false,
+  "parameter": [],
+  "thema": "Ressourcenorientierung",
+  "pfad": [
+   "fpV",
+   "Ressourcenorientierung"
+  ]
  }
 ]

@@ -1,0 +1,454 @@
+{
+ "titel": "Ressourcenorientierung als Prinzip Sozialer Arbeit – Selbstlernkurs",
+ "einleitung": "Du bearbeitest den Baustein **„Ressourcenorientierung als Prinzip Sozialer Arbeit“** (LB 10.2) **allein** und in deinem Tempo. Plane etwa **40 Minuten** ein. Du erfährst, was **Ressourcenorientierung** bedeutet, wie du sie in deinem Praktikum **konkret umsetzt** und welche Fragen dir dabei helfen. So bereitest du den **Bericht zur Ressourcenorientierung** (oder das Erklärvideo) vor. Schreibe deine Antworten immer **zuerst** selbst auf, bevor du die Musterlösung ansiehst.",
+ "abschnitte": [
+  {
+   "kicker": "Seite 1 · Orientieren · ca. 6 Min.",
+   "titel": "Lernsituation: „Der Segen des Großvaters“",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Die Lernsituation „Der Segen des Großvaters“ (Remen, Aus Liebe zum Leben, 2013, S. 30 ff.) liegt dir als **Material M1** vor. Lies sie zuerst in Ruhe. Hier die Kurzfassung:"
+    },
+    {
+     "typ": "situation",
+     "label": "Kurzfassung",
+     "text": "Deine Freundin Naomi sagt, dass sie Erziehung so machen möchte wie ihr Großvater. Jeden Freitagnachmittag trank sie mit ihm Tee. Danach legte er ihr die Hände auf den Scheitel, dankte Gott, dass es sie gibt, und erzählte Gott **„etwas Echtes“** über sie: Er lobte ihre Ehrlichkeit, würdigte ihr Bemühen, wenn etwas misslungen war, und pries ihre Tapferkeit. In ihrer Familie war es nie genug. Als Naomi 98 von 100 Punkten nach Hause brachte, fragte der Vater nach den fehlenden zwei Punkten. Der Großvater starb, als sie sieben war. Sie lernte, sich durch seine Augen zu sehen."
+    },
+    {
+     "typ": "situation",
+     "label": "Aufgabe 1",
+     "text": "Stelle dar, weshalb es für Naomi so etwas Besonderes war, wenn der Großvater im Gebet etwas Echtes über sie erzählte."
+    },
+    {
+     "typ": "frei",
+     "frage": "Weshalb war es für Naomi so besonders, wenn der Großvater etwas Echtes über sie erzählte?",
+     "hinweis": "Schreibe zwei bis drei Sätze.",
+     "muster": "Der Großvater sah in Naomi **ihre Stärken und Bemühungen** (Ehrlichkeit, Anstrengung, Tapferkeit) und sprach sie **konkret und ehrlich** an. Sie erlebte, dass sie **so, wie sie ist, genügt**. Dort, wo ihr Vater auf die fehlenden zwei Punkte schaute, bekam sie bei ihm Anerkennung und Sicherheit."
+    },
+    {
+     "typ": "situation",
+     "label": "Aufgabe 2",
+     "text": "Vergleiche die Haltungen, die der Vater und der Großvater zu Naomi einnehmen."
+    },
+    {
+     "typ": "frei",
+     "frage": "Vergleiche die Haltungen von Vater und Großvater gegenüber Naomi.",
+     "hinweis": "Stelle beide Haltungen gegenüber. Nutze die Begriffe Defizit und Stärken.",
+     "muster": "Der **Vater** achtet auf das, was fehlt (die zwei Punkte). Er ist **defizitorientiert** und vermittelt Naomi, dass es nie genug ist. Der **Großvater** achtet auf das, was Naomi gelingt und was sie ausmacht. Er ist **stärkenorientiert** und vermittelt: „Du bist genug.“ Beim Vater entsteht Druck und Streben nach mehr, beim Großvater Sicherheit und Frieden."
+    },
+    {
+     "typ": "situation",
+     "label": "Aufgabe 3",
+     "text": "Stelle Vermutungen darüber an, weshalb Naomi schließlich der Auffassung ist, dass „einmal gesegnet worden zu sein heißt, für immer gesegnet zu sein“."
+    },
+    {
+     "typ": "frei",
+     "frage": "Weshalb ist Naomi der Auffassung, dass einmal gesegnet worden zu sein heißt, für immer gesegnet zu sein?",
+     "hinweis": "Es geht um Vermutungen. Begründe sie.",
+     "muster": "Naomi hat die **wertschätzende Sicht des Großvaters verinnerlicht**. Sie kann sich auch nach seinem Tod durch seine Augen sehen und ihre eigenen Stärken wahrnehmen. Die Erfahrung, bedingungslos angenommen zu sein, bleibt als **Selbstvertrauen** erhalten und wirkt weiter, auch wenn der Großvater nicht mehr da ist."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 2 · Erarbeiten · ca. 4 Min.",
+   "titel": "Von der Fehlerfahndung zur Schatzsuche",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Der Vater im Beispiel zeigt **Defizitorientierung**. Wenn pädagogische Fachkräfte vor allem Probleme sehen, nennt man das auch **„Fehlerfahndung“**. Das Gegenstück heißt **Ressourcenorientierung** oder **„Schatzsuche“**."
+    },
+    {
+     "typ": "text",
+     "text": "Auf der Seite von Fachkräften ist die erste spontane Reaktion oft: „Der kann dies nicht.“ Mit einer **professionellen Zweitreaktion** wird die Perspektive erweitert: „Was kann das Kind gut? Woran kann ich ansetzen, um dem Kind die so wichtigen Erfahrungen der Selbstwirksamkeit und entsprechende Erfolgserlebnisse zu bieten?“"
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Defizitorientierung oder Ressourcenorientierung?",
+     "hinweis": "Ordne jede Aussage der passenden Orientierung zu.",
+     "kategorien": [
+      {
+       "name": "Defizitorientierung",
+       "items": [
+        "Fokussierung auf Probleme und scheinbare Mängel",
+        "„Fehlerfahndung“",
+        "Ein verhaltensauffälliges Kind wird viel ermahnt.",
+        "Ein Kind mit Migrationshintergrund wird in seiner Sprache ständig auf Fehler hingewiesen."
+       ]
+      },
+      {
+       "name": "Ressourcenorientierung",
+       "items": [
+        "Fokussierung auf Stärken und Fähigkeiten",
+        "„Schatzsuche“",
+        "Ein verhaltensauffälliges Kind wird für positives Verhalten gelobt.",
+        "An der guten Integration eines Kindes in die Gruppe wird angesetzt."
+       ]
+      }
+     ],
+     "erklaerung": "Defizitorientierung richtet den Blick auf Probleme und scheinbare Mängel, Ressourcenorientierung auf Stärken und Fähigkeiten."
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Was gilt nach dem Lehrtext?",
+     "aussagen": [
+      {
+       "text": "Kein Kind hat zunächst einmal für sich allein genommen Schwächen. Schwächen entstehen erst, wenn das Kind in Bezug zu seiner Umwelt gesetzt wird.",
+       "richtig": true
+      },
+      {
+       "text": "Ressourcenorientierung bedeutet, Schwächen zu verschweigen und nicht mehr zu beachten.",
+       "richtig": false,
+       "erklaerung": "Zur Überwindung von Schwächen wird bei den Stärken angesetzt."
+      },
+      {
+       "text": "Eine alleinige Zuschreibung von Fähigkeiten reicht nicht aus. Es braucht auch eine Perspektivübernahme, ein Hineinversetzen in die Lage des Kindes.",
+       "richtig": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 3 · Erarbeiten · ca. 4 Min.",
+   "titel": "Der Begriff Ressourcenorientierung",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Lies die zentrale Definition genau. Die Wörter sind für die Prüfung wichtig:"
+    },
+    {
+     "typ": "zitat",
+     "text": "„Ressourcenorientierung bezeichnet eine grundsätzliche Haltung des Entdeckens, Aufzeigens, Nutzens und Förderns der personalen Ressourcen und Umweltressourcen zur Unterstützung der Entwicklung.“",
+     "quelle": "Quelle: Kiso/Lotze/Behrensen 2014, S. 6"
+    },
+    {
+     "typ": "lueckentext",
+     "titel": "Ergänze die Definition",
+     "text": "Ressourcenorientierung bezeichnet eine grundsätzliche {{Haltung}} des {{Entdeckens}}, {{Aufzeigens}}, {{Nutzens}} und {{Förderns}} der personalen Ressourcen und Umweltressourcen zur Unterstützung der {{Entwicklung}}.",
+     "woerter": [
+      "Haltung",
+      "Entdeckens",
+      "Aufzeigens",
+      "Nutzens",
+      "Förderns",
+      "Entwicklung",
+      "Technik",
+      "Bewertens"
+     ],
+     "erklaerung": "Ressourcenorientierung ist eine Haltung, keine Technik."
+    },
+    {
+     "typ": "zitat",
+     "text": "„Bei Ressourcenorientierung geht es um eine dauerhafte Einstellung zum Menschen, die ihm Ressourcen zuspricht.“",
+     "quelle": "Quelle: vgl. Kiso/Lotze 2014"
+    },
+    {
+     "typ": "zitat",
+     "text": "„Es kommt auf eine ressourcenorientierte Grundhaltung an, die nicht wie ein ‚Arbeitskittel‘ an- und ausgezogen werden kann.“",
+     "quelle": "Quelle: Tsirigotis 2008, S. 60"
+    },
+    {
+     "typ": "mc",
+     "frage": "Was meint Tsirigotis mit dem Bild vom „Arbeitskittel“?",
+     "optionen": [
+      "Ressourcenorientierung gilt nur während der Arbeitszeit.",
+      "Ressourcenorientierung ist eine Methode für schwierige Fälle.",
+      "Fachkräfte sollten bei der Arbeit einheitliche Kleidung tragen.",
+      "Ressourcenorientierung ist eine dauerhafte Grundhaltung und lässt sich nicht nach Belieben an- und ausziehen."
+     ],
+     "richtig": 3,
+     "erklaerung": "Die Haltung durchzieht das gesamte Handeln, sie ist kein Werkzeug, das man bei Bedarf hervorholt."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 4 · Üben · ca. 4 Min.",
+   "titel": "Ressourcenorientiert antworten",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Beispiel",
+     "text": "Der Erzieher Nico führt mit Frau Bienz, der Mutter von Tom (4 Jahre), ein Entwicklungsgespräch. Frau Bienz sagt: „Am schwierigsten ist es, wenn sich Tom an Absprachen halten soll, wie Zähneputzen oder sich morgens anziehen. Meine Tochter Lea ist immer so brav. Ist Tom bei Ihnen auch so unmöglich?“"
+    },
+    {
+     "typ": "mc",
+     "frage": "Welche Antwort des Erziehers ist ressourcenorientiert?",
+     "optionen": [
+      "„Tom ist ein Energiebündel, das gerne anderen Kindern hilft. Bekommt er von mir Lob und Ansporn, zieht er sich auch schnell an, wenn wir nach draußen zum Spielen wollen.“",
+      "„Lea ist viel braver als Tom, das stimmt.“",
+      "„Ja, Tom hält sich bei uns auch nie an Absprachen.“",
+      "„Das müssen Sie zu Hause konsequenter durchsetzen.“"
+     ],
+     "richtig": 0,
+     "erklaerung": "Der Erzieher benennt Stärken (hilfsbereit, voller Energie) und zeigt, unter welchen Bedingungen Tom gut mitarbeitet. Er schaut auf Ressourcen statt auf Mängel und vergleicht nicht mit der Schwester."
+    },
+    {
+     "typ": "merke",
+     "label": "Merke",
+     "text": "Ressourcenorientierung fügt der Interpretation eine **gezielte Umdeutung** hinzu. Wichtig ist, Vorgangsbeschreibung und Deutung sorgfältig zu trennen. Eine Erzieherin sagt dazu: „Man muss irgendwie den Blick so ein bisschen drehen.“"
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 5 · Erarbeiten · ca. 6 Min.",
+   "titel": "Umsetzung: drei Schritte und ihre Leitfragen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Im pädagogischen Berufsalltag setzt du Ressourcenorientierung in **drei Schritten** um. Für jeden Schritt gibt es **Leitfragen**, die dir helfen, den Blick zu drehen. Sie sind auch die Grundlage für deinen **Bericht** (Seite 8)."
+    },
+    {
+     "typ": "aufbau",
+     "legende": [
+      {
+       "name": "1 Auf die Suche gehen",
+       "farbe": "gelb"
+      },
+      {
+       "name": "2 Ressourcen aufzeigen",
+       "farbe": "gruen"
+      },
+      {
+       "name": "3 Positive Umgebung schaffen",
+       "farbe": "blau"
+      }
+     ],
+     "zeilen": [
+      {
+       "label": "Auf die Suche nach Ressourcen des Klienten gehen",
+       "farbe": "gelb",
+       "text": "Die Stärken entdecken, die Interessen erforschen, die Perspektive des Klienten verstehen, mit dem Klienten kommunizieren."
+      },
+      {
+       "label": "Dem Klienten seine Ressourcen aufzeigen",
+       "farbe": "gruen",
+       "text": "Mit dem Klienten seine Ressourcen erfahren und ihm seine Stärken rückmelden."
+      },
+      {
+       "label": "Eine positive, ressourcenaktivierende Umgebung schaffen",
+       "farbe": "blau",
+       "text": "Eine sichere Basis bieten, zu Aktivitäten ermuntern und Offenheit zulassen."
+      }
+     ],
+     "umbruch": true
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Zu welchem Schritt gehört die Leitfrage?",
+     "hinweis": "Ordne jede Frage dem passenden Schritt zu.",
+     "kategorien": [
+      {
+       "name": "Auf die Suche gehen",
+       "items": [
+        "Womit beschäftigt sich das Kind häufig?",
+        "Warum verhält sich das Kind so?",
+        "Wie kann ich die Bedürfnisse des Kindes erfragen?"
+       ]
+      },
+      {
+       "name": "Ressourcen aufzeigen",
+       "items": [
+        "Wie kann ich dem Kind Anerkennung schenken?",
+        "Bei welchen Aktivitäten erlebt das Kind seine Stärken?",
+        "Wie kann eine Rückmeldung gegeben werden, die weiter anregt?"
+       ]
+      },
+      {
+       "name": "Positive Umgebung schaffen",
+       "items": [
+        "Wie kann ich eine Atmosphäre schaffen, in der sich das Kind angenommen fühlt?",
+        "Wie kann ich das Kind unterstützen, selbst tätig zu werden?",
+        "Wie kann sich das Kind als Person einbringen?"
+       ]
+      }
+     ],
+     "erklaerung": "Suche: Stärken, Interessen, Perspektive. Aufzeigen: erfahren und rückmelden. Umgebung: sichere Basis, Aktivität, Offenheit."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 6 · Erarbeiten · ca. 4 Min.",
+   "titel": "Warum ist Ressourcenorientierung sinnvoll?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Wer die eigenen Ressourcen erfährt und rückgemeldet bekommt, kann in schwierigen Situationen leichter auf sie zurückgreifen. Das hat **Auswirkungen**:"
+    },
+    {
+     "typ": "aufbau",
+     "legende": [
+      {
+       "name": "Auswirkungen",
+       "farbe": "rot"
+      }
+     ],
+     "zeilen": [
+      {
+       "label": "Selbstvertrauen",
+       "farbe": "rot",
+       "text": "Die Bestätigung guter Eigenschaften lässt Selbstwertgefühl und Selbstvertrauen wachsen."
+      },
+      {
+       "label": "Erleichterter Zugriff auf Ressourcen",
+       "farbe": "rot",
+       "text": "Wer weiß, wo seine Ressourcen liegen, kann sie in bestimmten Situationen leichter nutzen."
+      },
+      {
+       "label": "Selbstwirksamkeit",
+       "farbe": "rot",
+       "text": "Der Mensch erlebt: Ich kann etwas bewirken."
+      }
+     ],
+     "umbruch": true
+    },
+    {
+     "typ": "mc",
+     "frage": "Was geschieht nach dem Lehrtext über das „Stärken von Stärken“ mit schwächer ausgebildeten Fähigkeiten?",
+     "optionen": [
+      "Sie verschwinden von selbst.",
+      "Sie müssen nicht mehr beachtet werden.",
+      "Sie verschlechtern sich, weil sie weniger Aufmerksamkeit bekommen.",
+      "Sie können sich über das Selbstvertrauen, das mit den gestärkten Stärken einhergeht, ebenfalls positiv entwickeln."
+     ],
+     "richtig": 3,
+     "erklaerung": "Über das Stärken von Stärken und das damit einhergehende Selbstvertrauen können auch schwächer ausgebildete Fähigkeiten sich positiv entwickeln."
+    },
+    {
+     "typ": "merke",
+     "label": "Merke",
+     "text": "Ressourcenorientierung muss **eingeübt, geschult und kultiviert** werden, um zu einer **dauerhaften pädagogischen Grundhaltung** zu werden."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 7 · Erarbeiten · ca. 3 Min.",
+   "titel": "Der Blick: Zitate zum Nachdenken",
+   "bloecke": [
+    {
+     "typ": "zitat",
+     "text": "„Wende dich an die Stärken des Menschen, und vergib seine Schwächen, schau anders, als du bisher gewohnt warst zu sehen. Schau auf die Dinge, die möglich sind und halte dich nicht mit dem Unmöglichen auf.“",
+     "quelle": "Quelle: Virginia Satir (1916–1988), US-amerikanische Psychotherapeutin"
+    },
+    {
+     "typ": "text",
+     "text": "Strätz und Demandewitz (2005, S. 16) sprechen von einem **„bewussten Umkehren der Fragerichtung“**. Es ermöglicht, Neues zu entdecken und sich auch verwirren und „stören“ zu lassen."
+    },
+    {
+     "typ": "frei",
+     "frage": "Was bedeutet das „Umkehren der Fragerichtung“ konkret? Formuliere eine Frage, die im Alltag defizitorientiert ist, und drehe sie um.",
+     "hinweis": "Beispiel: Aus „Warum macht das Kind nicht mit?“ wird … Formuliere zwei eigene Beispiele.",
+     "muster": "Defizitorientiert: „Warum hört das Kind nie zu?“ → ressourcenorientiert: „**In welchen Situationen hört das Kind gut zu, und was ist da anders?**“ Oder: „Warum kann das Kind das nicht?“ → „**Was kann das Kind schon gut, und woran kann ich anknüpfen?**“ Die Fragerichtung wird von **Mängeln** zu **Stärken und Bedingungen des Gelingens** gedreht."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 8 · Anwenden · ca. 8 Min.",
+   "titel": "Praxis: Dein Bericht zur Ressourcenorientierung",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "In der fachpraktischen Vertiefung erstellst du einen **Bericht zur Ressourcenorientierung** am Beispiel eines selbstgewählten Klienten. Statt des Berichts ist auch ein **Erklärvideo** (explainity-Video) möglich. Die Gliederung ist dieselbe:"
+    },
+    {
+     "typ": "aufbau",
+     "legende": [
+      {
+       "name": "Gliederung",
+       "farbe": "pfirsich"
+      }
+     ],
+     "zeilen": [
+      {
+       "label": "1. Beschreibung",
+       "farbe": "pfirsich",
+       "text": "Kurze Beschreibung des Klienten in seiner Gruppe/Klasse bzw. seiner Station/seinem Wohnbereich."
+      },
+      {
+       "label": "2. Auf die Suche gehen",
+       "farbe": "gelb",
+       "text": "Identifizierung der individuellen Ressourcen: die Perspektive des Klienten verstehen, mit dem Klienten kommunizieren, die Interessen erforschen, die Stärken entdecken."
+      },
+      {
+       "label": "3. Ressourcen aufzeigen",
+       "farbe": "gruen",
+       "text": "Demonstration der individuellen Ressourcen: mit dem Klienten seine Ressourcen erfahren und ihm seine Stärken rückmelden."
+      },
+      {
+       "label": "4. Positive Umgebung schaffen",
+       "farbe": "blau",
+       "text": "Schaffung ressourcenaktivierender Bedingungen: eine sichere Basis bieten, zu Aktivitäten ermuntern und Offenheit zulassen."
+      }
+     ],
+     "umbruch": true
+    },
+    {
+     "typ": "situation",
+     "label": "Arbeitsauftrag",
+     "text": "Sammle Ressourcen der Klienten in deiner Praktikumsstelle. Entwickle zu den drei Aspekten (auf die Suche gehen, Ressourcen aufzeigen, positive Umgebung schaffen) je eine Frage, mit deren Hilfe du Ressourcenorientierung umsetzen kannst."
+    },
+    {
+     "typ": "frei",
+     "frage": "Wähle einen Klienten aus deiner Praktikumsstelle (ohne Namen). Nenne drei seiner Ressourcen und formuliere zu jedem der drei Schritte eine eigene Leitfrage.",
+     "hinweis": "Verwende keine Klarnamen. Schreibe z. B. „ein Junge aus meiner Gruppe“.",
+     "muster": "Beispiel Kindergarten: **Ressourcen:** Hilfsbereitschaft, Freude am Malen, gute Beziehung zu einer Freundin. **Suchen:** „In welchen Situationen wirkt das Kind besonders engagiert und selbstbewusst?“ **Aufzeigen:** „Wie kann ich dem Kind zeigen, dass mir sein Bild und sein Bemühen aufgefallen sind?“ **Umgebung:** „Wie kann ich einen Platz schaffen, an dem das Kind ungestört malen und anderen davon erzählen kann?“ Beispiel Seniorenheim: Interesse an Musik, Wille zur Mobilität, liebgewonnene Gewohnheiten.",
+     "kriterien": [
+      "Ich habe **mindestens drei Ressourcen** des Klienten genannt.",
+      "Ich habe zu **jedem der drei Schritte** eine eigene Leitfrage formuliert.",
+      "Meine Fragen sind **offen** formuliert und schauen auf Stärken, nicht auf Mängel.",
+      "Ich habe **keinen Klarnamen** verwendet."
+     ]
+    },
+    {
+     "typ": "abhaken",
+     "titel": "Planung für Bericht oder Erklärvideo",
+     "punkte": [
+      "Ich habe mich für **Bericht oder Erklärvideo** entschieden.",
+      "Ich habe einen **Klienten** gewählt, den ich gut beobachten kann.",
+      "Ich habe die **Rückseite des Berichtsblatts** (Leitfragen-Karte) angesehen und mir eine Auswahl an Fragen markiert."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 9 · Abschluss · ca. 3 Min.",
+   "titel": "Tafelbild übernehmen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Zum Schluss sicherst du die Ergebnisse. **Übernimm das Tafelbild in dein Heft.**"
+    },
+    {
+     "typ": "tafelbild",
+     "titel": "Ressourcenorientierung als Grundhaltung",
+     "ueberschrift": "Ressourcenorientierung: Umsetzung",
+     "aeste": [
+      "Auf die Suche\nnach Ressourcen\ndes Klienten\ngehen",
+      "Dem Klienten\nseine Ressourcen\naufzeigen",
+      "Eine positive,\nressourcen-\naktivierende\nUmgebung\nschaffen"
+     ],
+     "fuss": "Von der Fehlerfahndung zur Schatzsuche!",
+     "zweig2": {
+      "ueberschrift": "Auswirkungen",
+      "aeste": [
+       "Selbst-\nvertrauen",
+       "Erleichterter\nZugriff auf\nRessourcen",
+       "Selbst-\nwirksamkeit"
+      ]
+     },
+     "beschriftung": "Vollständiges Tafelbild"
+    },
+    {
+     "typ": "abhaken",
+     "titel": "Tafelbild übernommen?",
+     "punkte": [
+      "Die Gegenüberstellung Defizitorientierung („Fehlerfahndung“) und Ressourcenorientierung („Schatzsuche“) steht in meinem Heft.",
+      "Die Definition von Ressourcenorientierung (Kiso/Lotze/Behrensen 2014) ist übernommen.",
+      "Die drei Schritte der Umsetzung und die drei Auswirkungen sind notiert.",
+      "Der Satz „Ressourcenorientierung muss eingeübt, geschult und kultiviert werden“ ist ergänzt."
+     ]
+    }
+   ]
+  }
+ ]
+}

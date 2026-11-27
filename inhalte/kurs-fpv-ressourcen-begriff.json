@@ -1,0 +1,447 @@
+{
+ "titel": "Der Begriff „Ressource“ – Selbstlernkurs",
+ "einleitung": "Du bearbeitest den Baustein **„Der Begriff Ressource“** (LB 10.2) **allein** und in deinem Tempo. Du brauchst dafür keine Partnerin und keinen Partner. Plane etwa **35 Minuten** ein. Schreibe deine eigenen Antworten immer **zuerst** auf, bevor du die Musterlösung ansiehst. Am Ende hast du den Begriff bestimmt, die Arten von Ressourcen geordnet und ein **Tafelbild** für dein Heft.",
+ "abschnitte": [
+  {
+   "kicker": "Seite 1 · Orientieren · ca. 5 Min.",
+   "titel": "Deine eigenen Stärken: die ABC-Liste",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Bevor du den Begriff „Ressource“ klärst, schaust du auf **dich selbst**. Die ABC-Liste hilft dir, dir deiner Stärken und Kräfte bewusster zu werden."
+    },
+    {
+     "typ": "situation",
+     "label": "Arbeitsauftrag",
+     "text": "Schreibe zu jedem Buchstaben ein Stichwort, das dir zu den Fragen „Was kann ich gut?“ und „Welche Stärken und Kräfte habe ich?“ einfällt. Verharre nicht zu lange bei einem Buchstaben, sondern höre auf deine erste Intuition. Arbeitszeit: 5 Minuten."
+    },
+    {
+     "typ": "text",
+     "text": "Nimm dafür ein Blatt Papier und schreibe die Buchstaben A bis Z untereinander. Danach hältst du hier in zwei bis drei Sätzen fest, was dir besonders aufgefallen ist."
+    },
+    {
+     "typ": "frei",
+     "frage": "Welche Stärken und Kräfte sind dir bei deiner ABC-Liste eingefallen? Nenne mindestens fünf davon.",
+     "hinweis": "Schreibe in Stichpunkten oder kurzen Sätzen. Es gibt keine falsche Antwort.",
+     "muster": "Mögliche Stärken sind zum Beispiel: Ausdauer, Beobachtungsgabe, Ehrgeiz, Hilfsbereitschaft, Humor, Kontaktfreudigkeit, Kreativität, Neugier, Ruhe bewahren, Zuverlässigkeit. Wichtig ist, dass du eigene Stärken findest und nicht nur das aufschreibst, was „man“ sagen würde."
+    },
+    {
+     "typ": "text",
+     "text": "**Behalte deine ABC-Liste.** Du brauchst sie am Ende dieses Kurses noch einmal."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 2 · Orientieren · ca. 4 Min.",
+   "titel": "Lernsituation: „Ich kann nicht mehr!“",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Lernsituation",
+     "text": "Morgens, kurz vor 8.00 Uhr, parkst du mit deiner Klassenkameradin vor der Schule und hörst einen Radiobeitrag. Die Stimme fragt, ob man das Gefühl kennt, dass alle etwas von einem wollen: ein voller Terminkalender, die Familie klagt, dass man nie zu Hause ist, die Freunde wollen ständig etwas unternehmen, in Schule und Job wächst einem alles über den Kopf. Man fühle sich ausgepowert und allein. Doch man habe **viel mehr Möglichkeiten, die Situation zu bewältigen**, als man glaubt. Diese „Ressourcen“ gelte es zu erforschen und zu aktivieren. Du fühlst dich sofort angesprochen, denn kurz zuvor hast du genau darüber gesprochen: Dir wird gerade alles zu viel."
+    },
+    {
+     "typ": "frei",
+     "frage": "In welchen Situationen fühlst du dich überfordert? Was hilft dir dann bisher, damit umzugehen?",
+     "hinweis": "Nenne zwei bis drei Situationen. Du musst nichts Persönliches schreiben, das du nicht teilen möchtest, denn die Antwort bleibt auf deinem Gerät.",
+     "muster": "Mögliche Situationen: viele Abgabetermine gleichzeitig, Prüfungsphase, Streit zu Hause, Nebenjob und Schule am selben Tag. Was dann helfen kann: ein Gespräch mit Freunden, Sport, ein Wochenplan, Musik, eine Pause, Unterstützung durch die Familie. **Alles, was dir in solchen Situationen hilft, ist eine Ressource.** Genau darum geht es in diesem Kurs."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 3 · Erarbeiten · ca. 5 Min.",
+   "titel": "Woher kommt das Wort „Ressource“?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Das Wort „Ressource“ kommt vom lateinischen **„resurgere“**. Das bedeutet so viel wie **„hervorquellen“** oder **„zur Wirkung bringen“** (Klemenz 2007)."
+    },
+    {
+     "typ": "mc",
+     "frage": "Was sagt dir die Wortherkunft über Ressourcen?",
+     "optionen": [
+      "Ressourcen sind immer sofort sichtbar.",
+      "Ressourcen sind nur Geld und materielle Dinge.",
+      "Ressourcen kann man nicht verändern.",
+      "Ressourcen sind nicht notwendigerweise sichtbar, sondern müssen unter Umständen erst zur Wirkung gebracht werden."
+     ],
+     "richtig": 3,
+     "erklaerung": "„Hervorquellen“ und „zur Wirkung bringen“ zeigen: Ressourcen sind oft verborgen und können erst aktiviert werden."
+    },
+    {
+     "typ": "text",
+     "text": "Jetzt die Definition. Lies sie genau, denn die Wörter sind wichtig:"
+    },
+    {
+     "typ": "zitat",
+     "text": "„Ressourcen sind Faktoren, die den Menschen in einer Situation stärken können. Sie können sowohl in der Person selbst angelegt sein (Personale Ressource) als auch durch die Umwelt an die Person herangetragen werden (Umweltressourcen). Sind Ressourcen ausgeprägt, unterstützen sie die Entwicklung des Menschen – auch indem sie Defizite und Entwicklungsstörungen kompensieren.“",
+     "quelle": "Quelle: Kiso, C./Lotze, M./Behrensen, B. 2014, S. 5"
+    },
+    {
+     "typ": "lueckentext",
+     "titel": "Ergänze die Definition",
+     "text": "Ressourcen sind {{Faktoren}}, die den Menschen in einer {{Situation}} {{stärken}} können. Sie können in der Person selbst angelegt sein (Personale Ressource) oder durch die {{Umwelt}} an die Person herangetragen werden (Umweltressourcen).",
+     "woerter": [
+      "Faktoren",
+      "Situation",
+      "stärken",
+      "Umwelt",
+      "Schwächen",
+      "Probleme",
+      "Aufgabe"
+     ],
+     "erklaerung": "Merke dir die Kurzdefinition: Ressourcen sind Faktoren, die den Menschen in einer Situation stärken können."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 4 · Erarbeiten · ca. 3 Min.",
+   "titel": "Eine zweite Definition und ein Merkmal",
+   "bloecke": [
+    {
+     "typ": "zitat",
+     "text": "„Im pädagogischen und psychologischen Sinne sind unter Ressourcen im Allgemeinen physische und psychische Qualitäten von menschlichem Verhalten sowie entwicklungsfördernde Lebensbedingungen zu verstehen.“",
+     "quelle": "Quelle: Willenbring 2012, S. 100"
+    },
+    {
+     "typ": "text",
+     "text": "Der Begriff wird häufig in **Opposition zu „Problemen“ und „Belastungen“** gesetzt. Als Synonyme werden oft **„Stärken“** oder **„Potentiale“** verwendet. Nestmann (1996) beklagt allerdings, dass der Begriff sehr **vage** ist. Er fasst zusammen, dass letztlich alles, was von einer bestimmten Person in einer bestimmten Situation wertgeschätzt wird oder als hilfreich erlebt wird, als Ressource betrachtet werden kann."
+    },
+    {
+     "typ": "mc",
+     "frage": "Was bedeutet es, dass „die Situation darüber entscheidet, was eine Ressource sein kann“?",
+     "optionen": [
+      "Eine Eigenschaft ist in jeder Situation gleich hilfreich.",
+      "Ressourcen gibt es nur in Notsituationen.",
+      "Nur Dinge, die man kaufen kann, sind Ressourcen.",
+      "Was eine Ressource ist, hängt von der Person und der jeweiligen Situation ab. Ängstlichkeit kann beim Schwimmenlernen hinderlich sein, aber nützlich, um sich zu schützen und Vorsicht zu bewahren."
+     ],
+     "richtig": 3,
+     "erklaerung": "Ressourcen können von Mensch zu Mensch unterschiedlich ausfallen. Die Situation entscheidet, ob etwas stärkt."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 5 · Erarbeiten · ca. 5 Min.",
+   "titel": "Arten von Ressourcen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Ressourcen werden in **personale Ressourcen** und **Umweltressourcen** eingeteilt. Die Übersicht zeigt die Arten mit je einem Beispiel:"
+    },
+    {
+     "typ": "aufbau",
+     "legende": [
+      {
+       "name": "Personale Ressourcen",
+       "farbe": "pfirsich"
+      },
+      {
+       "name": "Umweltressourcen",
+       "farbe": "blau"
+      }
+     ],
+     "zeilen": [
+      {
+       "label": "Physische Ressourcen",
+       "farbe": "pfirsich",
+       "text": "z. B. ein starkes Abwehrsystem"
+      },
+      {
+       "label": "Psychische Ressourcen",
+       "farbe": "pfirsich",
+       "text": "z. B. hohe Stressresistenz"
+      },
+      {
+       "label": "Bildung",
+       "farbe": "pfirsich",
+       "text": "z. B. ein spezieller Schulabschluss"
+      },
+      {
+       "label": "Soziale Ressourcen",
+       "farbe": "blau",
+       "text": "z. B. Nachbarn oder Freunde"
+      },
+      {
+       "label": "Ökonomische Ressourcen",
+       "farbe": "blau",
+       "text": "z. B. eigenes Wohneigentum"
+      },
+      {
+       "label": "Sozial-ökologische Ressourcen",
+       "farbe": "blau",
+       "text": "z. B. Unabhängigkeit"
+      },
+      {
+       "label": "Kulturelle Ressourcen",
+       "farbe": "blau",
+       "text": "z. B. eine Beratungsstelle"
+      }
+     ],
+     "umbruch": true
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Welche Art von Ressource ist das?",
+     "paare": [
+      [
+       "ein starkes Abwehrsystem",
+       "physische Ressource"
+      ],
+      [
+       "hohe Stressresistenz",
+       "psychische Ressource"
+      ],
+      [
+       "ein spezieller Schulabschluss",
+       "Bildung"
+      ],
+      [
+       "Nachbarn oder Freunde",
+       "soziale Ressource"
+      ],
+      [
+       "eigenes Wohneigentum",
+       "ökonomische Ressource"
+      ],
+      [
+       "Unabhängigkeit",
+       "sozial-ökologische Ressource"
+      ],
+      [
+       "eine Beratungsstelle",
+       "kulturelle Ressource"
+      ]
+     ],
+     "erklaerung": "Die drei ersten Arten liegen in der Person (personale Ressourcen), die vier anderen im Umfeld (Umweltressourcen)."
+    },
+    {
+     "typ": "merke",
+     "label": "Hinweis",
+     "text": "In anderen Materialien (z. B. in der Aufgabe „Ich kann nicht mehr!“ des ISB) werden die Arten auch als **individuelle, soziale, materielle und kulturelle** Ressourcen bezeichnet. Der Inhalt bleibt derselbe: Es gibt Ressourcen, die in der Person liegen, und solche, die im Umfeld liegen."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 6 · Üben · ca. 3 Min.",
+   "titel": "Personale Ressource oder Umweltressource?",
+   "bloecke": [
+    {
+     "typ": "sortieren",
+     "titel": "Ordne die Beispiele zu",
+     "hinweis": "Liegt die Ressource in der Person selbst oder im Umfeld des Menschen?",
+     "kategorien": [
+      {
+       "name": "personale Ressource",
+       "items": [
+        "Optimismus",
+        "Durchsetzungskraft",
+        "Kontaktfreudigkeit",
+        "Lernstrategien",
+        "körperliche Verfassung"
+       ]
+      },
+      {
+       "name": "Umweltressource",
+       "items": [
+        "Familie und Mitschüler",
+        "Einkommen",
+        "Verkehrsanbindung",
+        "Freizeit- und Bildungsangebote",
+        "Nachbarn"
+       ]
+      }
+     ],
+     "erklaerung": "Personale Ressourcen liegen in der Person selbst und sind oft in der Persönlichkeit verankert. Umweltressourcen liegen im Umfeld, also bei Menschen, Besitz und Strukturen, die den Menschen stärken."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 7 · Erarbeiten · ca. 4 Min.",
+   "titel": "Merkmale von Ressourcen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Die wissenschaftliche Diskussion ist sich bei mehreren Merkmalen von Ressourcen einig. Prüfe dein Verständnis:"
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Welche Aussagen zu Ressourcen sind richtig?",
+     "aussagen": [
+      {
+       "text": "Jeder Mensch hat Ressourcen, die mehr oder weniger aktiviert sind.",
+       "richtig": true
+      },
+      {
+       "text": "Eine Aktivierung von Ressourcen kann man nicht lernen.",
+       "richtig": false,
+       "erklaerung": "Die Aktivierung von Ressourcen kann erlernt werden."
+      },
+      {
+       "text": "Ressourcen sind nur im Menschen vorhanden.",
+       "richtig": false,
+       "erklaerung": "Ressourcen können auch von außerhalb kommen (Umweltressourcen)."
+      },
+      {
+       "text": "Ressourcen können materiell (z. B. finanzielle Mittel, Bücher) oder immateriell (z. B. familiäre Unterstützung, positives Klassenklima) sein.",
+       "richtig": true
+      },
+      {
+       "text": "Ressourcen fallen bei allen Menschen gleich aus.",
+       "richtig": false,
+       "erklaerung": "Ressourcen können von Mensch zu Mensch unterschiedlich ausfallen."
+      }
+     ]
+    },
+    {
+     "typ": "mc",
+     "frage": "Welche zwei Funktionen haben Ressourcen?",
+     "optionen": [
+      "Sie dienen der Bewertung und der Kontrolle von Menschen.",
+      "Sie erzeugen Konkurrenz und sichern Besitz.",
+      "Sie unterstützen die Weiterentwicklung vorhandener Fähigkeiten und kompensieren Defizite bzw. Entwicklungsstörungen.",
+      "Sie ersetzen Anstrengung und verhindern Belastungen."
+     ],
+     "richtig": 2,
+     "erklaerung": "Im Zusammenwirken tragen diese beiden Funktionen zur Entwicklung von Widerstandsfähigkeit (Resilienz) bei."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 8 · Erarbeiten · ca. 4 Min.",
+   "titel": "Beispiel Meik: Wie Ressourcen und Leistung zusammenspielen",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Beispiel",
+     "text": "Meik kann unglaublich gut malen. Er besitzt als **personale Ressource** eine angeborene Begabung: Kreativität. Diese wurde eventuell noch angeregt, weil er intensive Gespräche über Kunst mit einer Lehrkraft geführt hat. Meik bringt tolle Bilder auf das Papier und macht damit seine **Leistung** sichtbar."
+    },
+    {
+     "typ": "mc",
+     "frage": "Welche Rolle spielen die Gespräche über Kunst mit der Lehrkraft in diesem Beispiel?",
+     "optionen": [
+      "Leistung",
+      "Umweltressource",
+      "Defizit",
+      "personale Ressource"
+     ],
+     "richtig": 1,
+     "erklaerung": "Die Gespräche kommen aus dem Umfeld von Meik. Sie sind deshalb eine Umweltressource."
+    },
+    {
+     "typ": "mc",
+     "frage": "Was zeigt das Beispiel über das Verhältnis von Umweltressourcen und Leistung?",
+     "optionen": [
+      "Umweltressourcen sind keine notwendige Bedingung für Leistung, können aber hilfreich sein, damit personale Ressourcen (Begabungen) sichtbar werden.",
+      "Leistung entsteht nur durch Umweltressourcen.",
+      "Ohne Umweltressourcen ist keine Leistung möglich.",
+      "Umweltressourcen sind wichtiger als personale Ressourcen."
+     ],
+     "richtig": 0,
+     "erklaerung": "Würde Meik keine Bilder malen, hätte er seine Kreativität trotzdem. Nur die Leistung würde ihm nicht zugesprochen."
+    },
+    {
+     "typ": "merke",
+     "label": "Merke",
+     "text": "Ob ein Mensch seine Begabungen entfalten kann, hängt von vielen verschiedenen Faktoren ab. Sie sind alle miteinander verknüpft, bedingen sich zum Teil gegenseitig oder können sich auch gegenseitig kompensieren."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 9 · Anwenden · ca. 6 Min.",
+   "titel": "Leistungssituation: Begriff Ressourcen",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Aufgabe 1",
+     "text": "Bestimmen Sie den Begriff Ressourcen und beschreiben Sie die verschiedenen Arten von Ressourcen."
+    },
+    {
+     "typ": "frei",
+     "frage": "Bestimme den Begriff Ressourcen und beschreibe die verschiedenen Arten.",
+     "hinweis": "Schreibe zuerst die Definition und beschreibe dann die Arten mit je einem Beispiel.",
+     "muster": "Ressourcen sind Faktoren, die den Menschen in einer Situation stärken können (vgl. Kiso/Lotze/Behrensen 2014, S. 5). Man unterscheidet **personale Ressourcen**, die in der Person selbst angelegt sind, und **Umweltressourcen**, die durch die Umwelt an die Person herangetragen werden. Zu den personalen Ressourcen zählen physische Ressourcen (z. B. ein starkes Abwehrsystem), psychische Ressourcen (z. B. hohe Stressresistenz) und Bildung (z. B. ein spezieller Schulabschluss). Zu den Umweltressourcen zählen soziale (z. B. Freunde), ökonomische (z. B. eigenes Wohneigentum), sozial-ökologische (z. B. Unabhängigkeit) und kulturelle Ressourcen (z. B. eine Beratungsstelle).",
+     "kriterien": [
+      "Ich habe den Begriff mit **Faktoren, die den Menschen in einer Situation stärken können** bestimmt.",
+      "Ich habe **personale Ressourcen** und **Umweltressourcen** unterschieden.",
+      "Ich habe **alle drei** personalen Arten genannt (physisch, psychisch, Bildung).",
+      "Ich habe **alle vier** Umweltressourcen genannt (sozial, ökonomisch, sozial-ökologisch, kulturell).",
+      "Ich habe die Arten mit **Beispielen** beschrieben."
+     ]
+    },
+    {
+     "typ": "situation",
+     "label": "Aufgabe 2",
+     "text": "Erläutern Sie, inwiefern die verschiedenen Arten von Ressourcen einen Schüler bei seinen schulischen Anforderungen unterstützen können."
+    },
+    {
+     "typ": "frei",
+     "frage": "Erläutere, wie die verschiedenen Arten von Ressourcen einen Schüler bei seinen schulischen Anforderungen unterstützen können.",
+     "hinweis": "Gehe die Arten der Reihe nach durch: nennen, erklären und an einem Beispiel aus dem Schulalltag verdeutlichen.",
+     "muster": "**Physische Ressourcen:** Ein gesunder Körper und ausreichend Energie ermöglichen es dem Schüler, den Unterricht durchzuhalten und sich zu konzentrieren. **Psychische Ressourcen:** Hohe Stressresistenz hilft ihm, in einer Prüfungsphase ruhig zu bleiben. **Bildung:** Vorwissen und Lernstrategien erleichtern das Verstehen neuer Inhalte. **Soziale Ressourcen:** Mitschüler und Eltern unterstützen ihn, z. B. beim Lernen für die Klausur. **Ökonomische Ressourcen:** Ein eigener Laptop und Lernmaterial erleichtern die Hausaufgaben. **Sozial-ökologische Ressourcen:** Unabhängigkeit bedeutet z. B., dass er seine Lernzeit selbst einteilen kann. **Kulturelle Ressourcen:** Eine Schulbibliothek, eine Nachhilfe- oder Beratungsstelle bieten ihm Hilfe, wenn er allein nicht weiterkommt.",
+     "kriterien": [
+      "Ich habe **personale** und **Umweltressourcen** berücksichtigt.",
+      "Ich habe zu jeder genannten Art erklärt, **wie sie unterstützt** (nicht nur aufgezählt).",
+      "Ich habe die Wirkung an einem **Beispiel aus dem Schulalltag** verdeutlicht (z. B. Prüfung, Hausaufgaben, Gruppenarbeit)."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 10 · Transfer · ca. 5 Min.",
+   "titel": "Ressourcen bei anderen Menschen entdecken",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "In der fachpraktischen Vertiefung richtest du den Blick auf die **Stärken und Ressourcen anderer Menschen**, also deiner Klientinnen und Klienten. Dafür nutzt du die ABC-Liste noch einmal."
+    },
+    {
+     "typ": "situation",
+     "label": "Arbeitsauftrag",
+     "text": "Nimm mithilfe der ABC-Liste auf die gleiche Weise die Ressourcen einer Person aus deiner Praktikumsstelle (oder einer Person aus deinem Umfeld) in den Blick. Schreibe zu jedem Buchstaben ein Stichwort. Arbeitszeit: 5 Minuten."
+    },
+    {
+     "typ": "frei",
+     "frage": "Welche Stärken und Ressourcen hast du bei dieser Person entdeckt? Welche davon sind personale Ressourcen und welche Umweltressourcen?",
+     "hinweis": "Nenne mindestens vier Ressourcen und ordne sie zu. Verwende keine Klarnamen, sondern z. B. „ein Kind aus meiner Gruppe“.",
+     "muster": "Beispiel für eine ältere Bewohnerin im Pflegeheim: **personale Ressourcen:** Wille zur Gesundung, Interesse an Gemeinschaft, Glaube, Wunsch nach Mobilität, liebgewonnene Gewohnheiten. **Umweltressourcen:** Besuch der Familie, Angebote im Wohnbereich (z. B. Musik, Lesen, Handarbeiten, Umgang mit Tieren), Pflegekräfte, die ihr zuhören. Auch Interessen wie Musik, Lesen oder Handarbeiten sind Ressourcen, die man gezielt nutzen kann."
+    },
+    {
+     "typ": "text",
+     "text": "Zusätzlich kannst du deinen eigenen **Ressourcenbaum** zeichnen: Im Stamm und in den Ästen stehen deine personalen Ressourcen, in der „Sonne“ darüber die Umweltressourcen. Der Signaturstärkentest auf persoenlichkeitsstaerken.ch kann dir dabei Anregungen geben."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 11 · Abschluss · ca. 3 Min.",
+   "titel": "Tafelbild übernehmen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Zum Schluss sicherst du die Ergebnisse. **Übernimm das Tafelbild in dein Heft.**"
+    },
+    {
+     "typ": "tafelbild",
+     "titel": "Der Begriff „Ressource“",
+     "ueberschrift": "Ressourcen sind Faktoren, die den Menschen in einer Situation stärken können.",
+     "aeste": [
+      "Personale\nRessourcen:\nphysisch,\npsychisch,\nBildung",
+      "Umwelt-\nressourcen:\nsozial, ökonomisch,\nsozial-ökologisch,\nkulturell"
+     ],
+     "fuss": "Ressourcen unterstützen die Weiterentwicklung und kompensieren Defizite.",
+     "beschriftung": "Vollständiges Tafelbild"
+    },
+    {
+     "typ": "abhaken",
+     "titel": "Tafelbild übernommen?",
+     "punkte": [
+      "Die Überschrift „Der Begriff Ressource“ und die Definition stehen in meinem Heft.",
+      "Die beiden Hauptarten (personale Ressourcen und Umweltressourcen) sind übernommen.",
+      "Die drei personalen und die vier Umweltressourcen mit je einem Beispiel sind ergänzt.",
+      "Die zwei Funktionen von Ressourcen sind notiert."
+     ]
+    }
+   ]
+  }
+ ]
+}
