@@ -3,6 +3,8 @@
  "start": "2026-12-01",
  "ende": "2026-12-23",
  "lichter": [],
+ "ziel": 100,
+ "beteiligung": {},
  "tuerchen": [
   {
    "nr": 1,

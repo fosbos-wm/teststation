@@ -830,7 +830,7 @@
   "id": "aula-adventskalender",
   "titel": "Adventskalender (Prototyp)",
   "fach": "Aula",
-  "beschreibung": "Winterdorf als Kalender für den Aula-Monitor: 24 Türchen an den Schultagen vom 20.11. bis 23.12., Aufgaben per QR-Code am Handy, gemeinsames Licht, der Muffelwicht. Vorschau mit ?heute=2026-11-26.",
+  "beschreibung": "Winterdorf als Kalender für den Aula-Monitor: 24 Türchen an den Schultagen vom 1.12. bis 23.12., Aufgaben per QR-Code am Handy, Fenster leuchten umso heller, je mehr mitmachen, der Muffelwicht. Vorschau mit ?heute=2026-12-03&beteiligung=1:80,2:20.",
   "datei": "adventskalender.html",
   "ergebnis": false,
   "parameter": [],

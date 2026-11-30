@@ -27,13 +27,17 @@ button{font:inherit;color:inherit;cursor:pointer}
 #heute .qr{background:#fff;border-radius:14px;padding:6px;line-height:0;align-self:center}
 #heute .qr svg{width:clamp(130px,17vmin,260px);height:clamp(130px,17vmin,260px)}
 #heute .scan{text-align:center;color:var(--muted);font-size:clamp(12px,1.8vmin,20px)}
+#heute .beteil b{color:var(--warm)}
+.zaehl{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;color:var(--muted);font-size:clamp(12px,1.6vmin,18px)}
+.zaehl .b{padding:6px 12px;border-radius:10px}
+.zaehl input{width:5.5em;font:inherit;padding:6px 8px;border-radius:10px;border:2px solid var(--line);background:#0c1230;color:var(--fg);text-align:center}
 .fenster{cursor:default}
 .fenster .scheibe{stroke:#0b1233;stroke-width:3}
 .fenster.zu .scheibe{fill:#5a6aa3}
 .fenster.zu text{fill:#e6ebff}
 .fenster.offen .scheibe{fill:#1a1f40}
 .fenster.offen text{fill:#7d86bd}
-.fenster.licht .scheibe{fill:var(--warm);filter:drop-shadow(0 0 10px rgba(255,200,80,.95))}
+.fenster.licht .scheibe{fill:var(--warm);filter:drop-shadow(0 0 calc(var(--h,1)*10px) rgba(255,200,80,calc(var(--h,1)*.95)))}
 .fenster.licht text{fill:#3b2600}
 .fenster.heute .rahmen{stroke:#fff;stroke-width:4;fill:none;animation:puls 1.6s ease-in-out infinite}
 @keyframes puls{50%{stroke-opacity:.25}}
@@ -45,7 +49,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 @keyframes pop{0%{transform:scale(0)}60%{transform:scale(1.35)}100%{transform:scale(1)}}
 .dgi{transform-box:fill-box;transform-origin:center bottom}.dgi.pop{animation:pop .7s ease-out both}
 .rauch circle{fill:#e6ebff;opacity:0;animation:rauch 7.6s ease-out infinite}
-@keyframes glut{50%{filter:drop-shadow(0 0 17px rgba(255,205,90,1))}}
+@keyframes glut{50%{filter:drop-shadow(0 0 calc(var(--h,1)*17px) rgba(255,205,90,var(--h,1)))}}
 .fenster.licht .scheibe{animation:glut 2.8s ease-in-out infinite}
 @media (prefers-reduced-motion:reduce){.flocke,.fenster.heute .rahmen,.tw,.rauch circle,.fenster.licht .scheibe{animation:none}}
 @media (max-width:900px){#aula{height:auto;overflow:auto}#aula main{grid-template-columns:1fr}#dorf{height:auto}}
@@ -93,7 +97,28 @@ try{D=await (await fetch("../inhalte/adventskalender.json",{cache:"no-cache"})).
 const T=D.tuerchen;const WE=T.filter(x=>x.wochenende).map(x=>x.nr);let LICHT=new Set([...(D.lichter||[]),...WE]);
 /* Vorschau: ?heute=2026-12-01&lichter=1,2 zeigt, wie der Kalender an diesem Tag mit diesen brennenden Lichtern aussieht */
 if(demo&&q.get("lichter")!==null)LICHT=new Set([...q.get("lichter").split(",").map(Number).filter(n=>n>=1&&n<=24),...WE]);
-const lichtZahl=()=>[...LICHT].filter(n=>T[n-1]&&T[n-1].datum<=HEUTE).length;
+/* ---------- Beteiligung: Je mehr mitmachen, desto heller leuchtet das Fenster ----------
+   Die Anzahl der Mitmachenden je Türchen steht in der JSON ("beteiligung": {"1": 37, "2": 80}) oder wird am Aula-Rechner
+   mit ?zaehler=1 gezählt (bleibt nur in diesem Browser). "ziel" = Anzahl Mitmachender für volles Licht.
+   Es werden keine Personen erfasst, nur eine Zahl je Türchen. Vorschau: ?heute=2026-12-03&beteiligung=1:80,2:20&ziel=100 */
+const anz=v=>Math.max(0,Math.min(99999,Math.floor(+v)||0));
+const ZIEL=anz(demo&&q.get("ziel")||D.ziel)||100;
+const BET={};Object.entries(D.beteiligung||{}).forEach(([k,v])=>{if(+k>=1&&+k<=24)BET[+k]=anz(v)});
+const LSK="ak-beteiligung";let lokal={};
+try{lokal=JSON.parse(ls.get(LSK)||"{}")||{}}catch(e){lokal={}}
+if(!demo)Object.entries(lokal).forEach(([k,v])=>{if(+k>=1&&+k<=24)BET[+k]=anz(v)});
+if(demo&&q.get("beteiligung")!==null){Object.keys(BET).forEach(k=>delete BET[k]);q.get("beteiligung").split(",").forEach(p=>{const [a,b]=p.split(":");if(+a>=1&&+a<=24)BET[+a]=anz(b)})}
+/* Helligkeit 0 bis 1: 0 = niemand gezählt (Fenster dunkel), 1 = Ziel erreicht oder Licht von Hand gesetzt (Wochenende, "lichter") */
+const hell=nr=>{const t=T[nr-1];if(!t||t.datum>HEUTE)return 0;if(LICHT.has(nr))return 1;const b=BET[nr]||0;return b<=0?0:Math.min(1,Math.max(.15,b/ZIEL))};
+const lichtZahl=()=>T.reduce((s,t)=>s+hell(t.nr),0);
+const zf=n=>new Intl.NumberFormat("de-DE",{maximumFractionDigits:1}).format(n);
+const mixc=h=>{const e=Math.pow(h,.65),a=[26,31,64],b=[255,211,107];return "rgb("+a.map((v,i)=>Math.round(v+(b[i]-v)*e)).join(",")+")"};
+function fensterStil(g){
+  const nr=+g.dataset.nr,tt=T[nr-1],h=hell(nr),auf=tt.datum<=HEUTE,sc=g.querySelector(".scheibe"),tx=g.querySelector("text");
+  g.classList.toggle("zu",!auf);g.classList.toggle("offen",auf&&h===0);g.classList.toggle("licht",auf&&h>0);
+  g.style.setProperty("--h",h.toFixed(2));
+  sc.style.fill=auf&&h>0?mixc(h):"";tx.style.fill=auf&&h>0?(h<.55?"#eef0ff":"#3b2600"):"";
+}
 const heuteTuer=()=>{let t=null;T.forEach(x=>{if(x.datum<=HEUTE)t=x});return t};
 const gefuellt=t=>!!(t&&t.titel);
 const SPR0=["Ich bleibe hier. Und es ist dunkel. Passt.","Mein Dorf, meine Dunkelheit, meine Ruhe.","Licht? Das braucht kein Mensch."];
@@ -292,7 +317,8 @@ function aula(){
   $("aula").hidden=false;document.title="Adventskalender – Aula";
   const t=heuteTuer(),offen=T.filter(x=>x.datum<=HEUTE).length,n=lichtZahl(),m=stimmung(n);
   $("aTitel").textContent=D.titel+" Weilheim";
-  $("aInfo").innerHTML=esc(fmt(HEUTE,{weekday:"long",day:"numeric",month:"long"}))+(demo?" (Vorschau)":"")+" · <b>"+n+" von 24 Lichtern</b> brennen";
+  const kopf=()=>{$("aInfo").innerHTML=esc(fmt(HEUTE,{weekday:"long",day:"numeric",month:"long"}))+(demo?" (Vorschau)":"")+" · <b>"+zf(lichtZahl())+" von 24 Lichtern</b> leuchten"};
+  kopf();let mood=m;
   // Dorf
   const hauswand=["#3b3f78","#5a3a6b","#2f5a73","#6b4a3a","#3b6b5a","#59496d"],dach=["#7b3b3b","#2f3c6b","#6b3b5a","#3b5a6b","#6b5a3b","#4b3b6b"];
   let s=`<defs><linearGradient id="him" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1233"/><stop offset="1" stop-color="#2a3a7a"/></linearGradient></defs>
@@ -348,7 +374,7 @@ function aula(){
     <rect x="${x0+64}" y="${500-52}" width="42" height="52" rx="5" fill="#1c1a33"/><circle cx="${x0+98}" cy="${500-26}" r="3" fill="#ffd36b"/>`;
     for(let k=0;k<4;k++){
       const nr=h*4+k+1,col=k%2,row=k>>1,wx=x0+20+col*80,wy=top+22+row*66,tt=T[nr-1];
-      let kl="zu";if(tt.datum<=HEUTE)kl=LICHT.has(nr)?"licht":"offen";
+      const kl=tt.datum>HEUTE?"zu":hell(nr)>0?"licht":"offen";
       const cur=t&&t.nr===nr?" heute":"";
       s+=`<g class="fenster ${kl}${cur}" data-nr="${nr}"><rect class="scheibe" x="${wx}" y="${wy}" width="52" height="54" rx="4"/>
       <path d="M${wx} ${wy+40}H${wx+52}" stroke="#0b1233" stroke-width="3"/>
@@ -366,26 +392,42 @@ function aula(){
   const spruch=(t&&t.spruch)||SPR0[0];
   const wrap=(txt,max)=>{const w=txt.split(" ");const L=[];let c="";w.forEach(x=>{if((c+" "+x).trim().length>max){L.push(c);c=x}else c=(c+" "+x).trim()});if(c)L.push(c);return L.slice(0,3)};
   const L=wrap(spruch,38);
-  s+=`<g transform="translate(150 752) scale(1.5)">${wicht(m)}</g>`;
+  s+=`<g id="wichtG" transform="translate(150 752) scale(1.5)">${wicht(m)}</g>`;
   s+=`<g><rect x="252" y="${704-(L.length-1)*17}" width="620" height="${34+L.length*34}" rx="20" fill="#fff"/><path d="M254 745 l-34 22 l6 -40z" fill="#fff"/>
   ${L.map((l,i)=>`<text x="278" y="${738-(L.length-1)*17+i*34}" font-size="28" fill="#26305a" font-family="Georgia,serif" font-style="italic">${esc(l)}</text>`).join("")}</g>`;
-  $("dorf").innerHTML=s;santaStart(CH);
+  $("dorf").innerHTML=s;document.querySelectorAll("#dorf .fenster").forEach(fensterStil);santaStart(CH);
   // Heute-Karte
   const url=new URL(location.href);url.search="";url.hash="";url.searchParams.set("rolle","tag");if(t)url.searchParams.set("tag",t.nr);if(demo)url.searchParams.set("heute",demo);
   const box=$("heute");
   if(!t){
     const tage=Math.max(0,Math.round((new Date(D.start+"T12:00:00")-new Date(HEUTE+"T12:00:00"))/864e5));
-    box.innerHTML=`<span class="chip">Bald geht es los</span><h2>Das Dorf ist dunkel.</h2><p class="txt">Ab ${esc(fmt(D.start,{weekday:"long",day:"numeric",month:"long"}))} öffnet sich jeden Schultag ein Türchen. Am Wochenende gehen die Lichter von allein an. Gemeinsam bringen wir die Lichter zurück.</p><p class="nr">Noch ${tage} Tag${tage===1?"":"e"}</p>`;return;
+    box.innerHTML=`<span class="chip">Bald geht es los</span><h2>Das Dorf ist dunkel.</h2><p class="txt">Ab ${esc(fmt(D.start,{weekday:"long",day:"numeric",month:"long"}))} öffnet sich jeden Schultag ein Türchen. Am Wochenende gehen die Lichter von allein an. Je mehr Leute mitmachen, desto heller leuchten die Fenster. Gemeinsam bringen wir die Lichter zurück.</p><p class="nr">Noch ${tage} Tag${tage===1?"":"e"}</p>`;return;
   }
   const lastDay=HEUTE>D.ende;
+  const zae=q.get("zaehler")==="1"&&!t.wochenende&&gefuellt(t); /* ?zaehler=1 am Aula-Rechner: Beteiligung heute zählen */
   const mit=T.filter(x=>x.datum===t.datum&&x.nr!==t.nr);
   box.innerHTML=`<span class="nr">Türchen ${t.nr} · ${esc(fmt(t.datum))}</span>${t.art?`<span class="chip" style="align-self:flex-start">${esc(t.art)}${t.dauer?" · "+t.dauer+" Min.":""}</span>`:""}
   <h2>${esc(gefuellt(t)?t.titel:"Dieses Türchen gestaltet die SMV")}</h2>
   <div class="txt">${esc(gefuellt(t)?t.text:"Hier erscheint die Aufgabe des Tages.")}</div>
   ${mit.length?`<div class="scan" style="color:#ffd36b">Heute auch offen: Türchen ${mit.map(x=>x.nr).join(" und ")}${t.nr===24?"":""}</div>`:""}
   ${t.wochenende?`<div class="scan" style="color:#ffd36b">Keine Aufgabe: Am Wochenende gehen die Lichter von allein an.</div>`:`<div class="qr" id="qrb"></div><div class="scan">Scannen und mitmachen – ohne Anmeldung</div>`}
+  ${!t.wochenende&&gefuellt(t)?`<div class="scan beteil" id="beteil"></div>`:""}
+  ${zae?`<div class="zaehl"><span>Beteiligung zählen</span><button class="b alt" type="button" data-d="-1">−1</button><input id="zIn" type="number" min="0" max="99999" inputmode="numeric" aria-label="Anzahl Mitmachende bei diesem Türchen"><button class="b alt" type="button" data-d="1">+1</button><button class="b alt" type="button" data-d="5">+5</button></div>`:""}
   <div class="scan">${offen} von 24 Türchen offen${lastDay?" · Das Fest ist vorbei":""}</div>`;
   if(!t.wochenende)qrSvg(url.href,260).then(v=>{$("qrb").innerHTML=v});
+  const beteil=()=>{const el=$("beteil");if(!el)return;const b=BET[t.nr]||0,h=hell(t.nr);
+    el.innerHTML=h===0?`Noch niemand gezählt: Das Fenster bleibt dunkel.`:`<b>${b}</b> ${b===1?"Person hat":"Personen haben"} mitgemacht · Fenster leuchtet zu <b>${Math.round(h*100)} %</b><br>Volles Licht ab ${ZIEL} Mitmachenden`};
+  const refresh=()=>{
+    document.querySelectorAll("#dorf .fenster").forEach(fensterStil);kopf();beteil();
+    const mm=stimmung(lichtZahl());if(mm!==mood){mood=mm;$("wichtG").innerHTML=wicht(mm)}
+  };
+  beteil();
+  if(zae){
+    const inp=$("zIn");inp.value=BET[t.nr]||0;
+    const setze=v=>{v=anz(v);BET[t.nr]=v;lokal[t.nr]=v;if(!demo)ls.set(LSK,JSON.stringify(lokal));inp.value=v;refresh()};
+    box.querySelectorAll(".zaehl button").forEach(b=>b.onclick=()=>setze((BET[t.nr]||0)+(+b.dataset.d)));
+    inp.onchange=()=>setze(inp.value);
+  }
 }
 
 /* =================== HANDY-ANSICHT =================== */
@@ -417,6 +459,7 @@ function handy(){
   }
   box.innerHTML=`<div class="kopf"><svg viewBox="-70 -90 140 170">${wicht(m)}</svg><div><h1>Adventskalender</h1><div class="sub">Türchen ${t.nr} · ${esc(fmt(t.datum))}${t.art?" · "+esc(t.art):""}</div></div></div>
   <h2 class="titel">${esc(gefuellt(t)?t.titel:"Türchen "+t.nr)}</h2>${body}
+  ${!gesperrt&&!t.wochenende&&gefuellt(t)?`<p class="sub">💡 Je mehr Leute mitmachen, desto heller leuchtet das Fenster dieses Türchens in der Aula.</p>`:""}
   ${t.spruch&&!gesperrt?`<div class="sprech">„${esc(t.spruch)}“<br>– der Muffelwicht</div>`:""}
   <div><div class="sub" style="margin-bottom:6px">Alle Türchen</div><div id="liste">${nav}</div></div>
   <div class="fuss">Es werden keine Daten gesendet oder gespeichert (nur dein Haken auf diesem Handy).</div>`;

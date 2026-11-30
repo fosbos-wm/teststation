@@ -1,15 +1,28 @@
 <!doctype html>
 <html lang="de"><head><script src="js/gate.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Teststation</title><link rel="stylesheet" href="css/ts.css"></head>
+<title>Teststation</title><link rel="stylesheet" href="css/ts.css">
+<style>
+.advent{display:flex;gap:16px;align-items:center;background:linear-gradient(135deg,#1b2450,#0a1026);color:#f3f0ff;border:2px solid #ffd36b;border-radius:14px;padding:14px 18px;text-decoration:none}
+.advent:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.advent .lampe{flex:none;width:46px;height:50px;border-radius:6px;background:#ffd36b;box-shadow:0 0 18px 4px rgba(255,200,80,.75);animation:advglut 2.8s ease-in-out infinite}
+@keyframes advglut{50%{box-shadow:0 0 26px 8px rgba(255,205,90,.95)}}
+@media (prefers-reduced-motion:reduce){.advent .lampe{animation:none}}
+.advent .txt{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1 1 0}
+.advent b{font-size:1.1rem;color:#ffd36b}
+.advent .z{font-size:.92rem;color:#d5d9ff}
+.advent .go{font-weight:700;margin-left:auto;white-space:nowrap}
+@media (max-width:560px){.advent{flex-wrap:wrap}.advent .lampe{width:34px;height:38px}.advent .go{flex:1 1 100%;margin-left:0;text-align:right}}
+</style></head>
 <body>
 <div class="wrap">
  <div class="top"><div class="brand"><span class="led on"></span><div>Teststation<small>Übungen für den Unterricht</small></div></div></div>
+ <a class="advent" id="advent" href="stationen/adventskalender.html?rolle=tag" hidden></a>
  <div class="row" style="margin-bottom:14px"><select id="team" hidden aria-hidden="true"></select><span class="muted small">Tippe auf eine Übung, sie startet sofort.</span></div>
  <div class="grid" id="grid" aria-live="polite"></div>
  <p class="muted small" style="margin-top:20px">Keine Anmeldung, keine Namen, keine Daten an einen Server. <a href="datenschutz.html">Datenschutz</a></p>
 </div>
 <script type="module">
-import {esc,ls,loadKatalog,cleanId,qrSvg} from "./js/ts-core.js";
+import {esc,ls,loadKatalog,loadJson,cleanId,qrSvg} from "./js/ts-core.js";
 /* Gliederung als Ordnerbaum: Fach > Lernbereich > Thema > Übungen (Feld "pfad" im Katalog) */
 function baum(kat){
   const root={name:"",key:"",children:[],items:[],n:0};
@@ -76,5 +89,23 @@ function draw(){
     const o=[...$("grid").querySelectorAll("details[open]")].map(x=>x.dataset.k);ls.set("ts-open",JSON.stringify(o));
   }));
 }
+/* Info zum Adventskalender: nur in der normalen Ansicht (nicht bei Ordner- oder Auswahl-Links) und nur bis zum letzten Türchen.
+   Abschalten: in inhalte/adventskalender.json "startseite": false eintragen. Vorschau: ?heute=2026-12-03 */
+(async()=>{
+  if(sel.length||ordner)return;
+  try{
+    const D=await loadJson("inhalte/adventskalender.json");
+    if(D.startseite===false)return;
+    const iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+    const dm=/^\d{4}-\d{2}-\d{2}$/.test(q.get("heute")||"")?q.get("heute"):"",H=dm||iso(new Date());
+    if(H>D.ende)return;
+    const fmt=(s,o)=>new Intl.DateTimeFormat("de-DE",o).format(new Date(s+"T12:00:00"));
+    let t=null;D.tuerchen.forEach(x=>{if(x.datum<=H)t=x});
+    const zeile=!t?"Los geht es am "+fmt(D.start,{weekday:"long",day:"numeric",month:"long"})+".":(t.titel&&!t.wochenende)?"Heute: Türchen "+t.nr+" – "+t.titel:"Am Wochenende gehen die Lichter von allein an.";
+    const a=$("advent");if(dm)a.href+="&heute="+dm;
+    a.innerHTML=`<span class="lampe" aria-hidden="true"></span><span class="txt"><b>Adventskalender: Je mehr mitmachen, desto heller leuchtet das Dorf</b><span class="z">Jeden Schultag öffnet sich ein Türchen mit einer kleinen Aufgabe. Jedes Fenster im Winterdorf in der Aula leuchtet heller, je mehr Leute dabei mitmachen.</span><span class="z"><b style="font-size:inherit;color:#fff">${esc(zeile)}</b></span></span><span class="go">Zum Türchen →</span>`;
+    a.hidden=false;
+  }catch(e){}
+})();
 loadKatalog().then(k=>{kat=k;draw()}).catch(()=>{$("grid").innerHTML=`<div class="msg err">Die Übungen konnten nicht geladen werden. Prüfe die Verbindung.</div>`});
 </script></body></html>
