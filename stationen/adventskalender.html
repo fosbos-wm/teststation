@@ -475,6 +475,10 @@ function handy(){
   });
   if($("fertig"))$("fertig").onclick=()=>{done();$("fertig").disabled=true;$("fertig").textContent="Erledigt ✓";fb.innerHTML=`<div class="msg">Schön, dass du dabei bist. Das zählt.</div>`};
 }
-if(q.get("rolle")==="tag")handy();else aula();
+if(q.get("rolle")==="tag")handy();else{
+  aula();
+  /* Automatischer Tageswechsel am Aula-Monitor: Ändert sich das Datum (oder der Rechner wacht aus dem Ruhezustand auf), lädt sich die Seite neu und zeigt das neue Türchen. Nicht in der Vorschau (?heute=). */
+  if(!demo)setInterval(()=>{if(iso(new Date())!==HEUTE)location.reload()},30000);
+}
 </script>
 </body></html>

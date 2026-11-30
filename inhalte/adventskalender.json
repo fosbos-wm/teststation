@@ -93,55 +93,69 @@
    "datum": "2026-12-07",
    "wochentag": "Mo",
    "kalender": "2026-12-07",
-   "art": "",
-   "titel": "",
-   "text": "",
-   "dauer": null,
-   "spruch": ""
+   "art": "Aktion",
+   "titel": "Der offene Platz",
+   "text": "Setz dich heute in der Pause oder beim Mittagessen zu Leuten, neben denen du sonst nicht sitzt. Frag einfach, wie ihr Wochenende war. Zuhören reicht.",
+   "dauer": 5,
+   "spruch": "Neben wen Neues setzen? Mein Stuhl ist doch bequem genug."
   },
   {
    "nr": 8,
    "datum": "2026-12-08",
    "wochentag": "Di",
    "kalender": "2026-12-08",
-   "art": "",
-   "titel": "",
-   "text": "",
-   "dauer": null,
-   "spruch": ""
+   "art": "Quiz",
+   "titel": "Wer war der Nikolaus?",
+   "text": "Am 6. Dezember denken viele an den heiligen Nikolaus. Wofür wird er bis heute als Vorbild erzählt?",
+   "dauer": 1,
+   "antworten": [
+    "Er soll sein Vermögen mit Menschen in Not geteilt haben",
+    "Er soll die erste Schule der Stadt gegründet haben",
+    "Er soll den Lebkuchen erfunden haben",
+    "Er soll ein Wettrennen mit einem Esel gewonnen haben"
+   ],
+   "erklaerung": "Nach den Legenden um Nikolaus von Myra hat er Menschen in Not geholfen und sein Vermögen geteilt. Deshalb steht er bis heute für Hilfsbereitschaft.",
+   "spruch": "Der hat geteilt? Ich teile meine Kekse nie. Fast nie."
   },
   {
    "nr": 9,
    "datum": "2026-12-09",
    "wochentag": "Mi",
    "kalender": "2026-12-09",
-   "art": "",
-   "titel": "",
-   "text": "",
-   "dauer": null,
-   "spruch": ""
+   "art": "Nur gemeinsam",
+   "titel": "Was wird mehr, wenn man es tut?",
+   "text": "Jede Person hat nur einen Teil des Rätsels. Findet andere mit anderen Hinweisen, tauscht euch aus und tippt das Lösungswort ein.",
+   "dauer": 5,
+   "hinweise": [
+    "Das Lösungswort hat 6 Buchstaben. Die ersten beiden sind TE.",
+    "Die Buchstaben 3 und 4 sind IL.",
+    "Die letzten beiden Buchstaben sind EN.",
+    "Plätzchen, Zeit und Wissen werden mehr, wenn man sie mit anderen … tut."
+   ],
+   "loesung": "TEILEN",
+   "spruch": "Vier Handys, ein Rätsel. Ich kenne die Lösung. Ich sag sie nur nicht."
   },
   {
    "nr": 10,
    "datum": "2026-12-10",
    "wochentag": "Do",
    "kalender": "2026-12-10",
-   "art": "",
-   "titel": "",
-   "text": "",
-   "dauer": null,
-   "spruch": ""
+   "art": "Mitmachen",
+   "titel": "Der Hilfe-Stern",
+   "text": "Schreib auf einen Papierstern, wobei du anderen helfen kannst, und häng ihn an den Baum in der Aula. Wenn du magst, schreib dazu, wo man dich findet, einen Namen brauchst du nicht. Wer Hilfe braucht, nimmt einen Stern ab und fragt nach.",
+   "dauer": 4,
+   "spruch": "Hilfe anbieten. Einfach so. Und wenn dann wirklich jemand kommt?"
   },
   {
    "nr": 11,
    "datum": "2026-12-11",
    "wochentag": "Fr",
    "kalender": "2026-12-11",
-   "art": "",
-   "titel": "",
-   "text": "",
-   "dauer": null,
-   "spruch": ""
+   "art": "Aktion",
+   "titel": "Danke an die Stillen",
+   "text": "Bedanke dich heute bei jemandem, der in der Schule viel tut und selten gehört wird, zum Beispiel Hausmeister, Sekretariat oder Reinigungsteam. Ein ehrliches Danke reicht.",
+   "dauer": 2,
+   "spruch": "Danke sagen an Leute, die alles am Laufen halten. Na gut. Die haben es verdient."
   },
   {
    "nr": 12,
