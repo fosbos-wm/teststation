@@ -5,6 +5,7 @@
  "lichter": [],
  "ziel": 100,
  "zielIntern": 60,
+ "zielInternGemeinsam": 30,
  "beteiligung": {},
  "live": {
   "projekt": "fosbos-teststation-30759",

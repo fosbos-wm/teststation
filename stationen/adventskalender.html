@@ -106,7 +106,8 @@ if(demo&&q.get("lichter")!==null)LICHT=new Set([...q.get("lichter").split(",").m
    Es werden keine Personen erfasst, nur eine Zahl je Türchen. Vorschau: ?heute=2026-12-03&beteiligung=1:80,2:20&ziel=100 */
 const anz=v=>Math.max(0,Math.min(99999,Math.floor(+v)||0));
 const ZIEL=anz(demo&&q.get("ziel")||D.ziel)||100; /* Anzeige: "Volles Licht ab ZIEL Mitmachenden" */
-const ZIEL_LICHT=anz(demo&&q.get("zielintern")||D.zielIntern)||ZIEL; /* intern: ab so vielen Mitmachenden leuchtet das Fenster schon voll (JSON "zielIntern": 75) */
+const ZIEL_LICHT=anz(demo&&q.get("zielintern")||D.zielIntern)||ZIEL; /* intern: ab so vielen Mitmachenden leuchtet das Fenster schon voll (JSON "zielIntern") */
+const ZIEL_GEM=anz(demo&&q.get("zielgemeinsam")||D.zielInternGemeinsam)||ZIEL_LICHT; /* intern für Türchen der Art "Nur gemeinsam" (JSON "zielInternGemeinsam") */
 const BET={};Object.entries(D.beteiligung||{}).forEach(([k,v])=>{if(+k>=1&&+k<=24)BET[+k]=anz(v)});
 const LSK="ak-beteiligung";let lokal={};
 try{lokal=JSON.parse(ls.get(LSK)||"{}")||{}}catch(e){lokal={}}
@@ -131,7 +132,7 @@ async function liveZaehlen(nr){
   try{await fetch(LBASE+":commit?key="+encodeURIComponent(LIVE.apiKey),{method:"POST",headers:{"Content-Type":"application/json"},
     body:JSON.stringify({writes:[{transform:{document:LDOC,fieldTransforms:[{fieldPath:"t"+nr,increment:{integerValue:"1"}}]}}]})})}catch(e){}
 }
-const hell=nr=>{const t=T[nr-1];if(!t||t.datum>HEUTE)return 0;if(LICHT.has(nr))return 1;const b=BET[nr]||0;return b<=0?0:Math.min(1,Math.max(.15,b/ZIEL_LICHT))};
+const hell=nr=>{const t=T[nr-1];if(!t||t.datum>HEUTE)return 0;if(LICHT.has(nr))return 1;const b=BET[nr]||0;return b<=0?0:Math.min(1,Math.max(.15,b/(t.art==="Nur gemeinsam"?ZIEL_GEM:ZIEL_LICHT)))};
 const lichtZahl=()=>T.reduce((s,t)=>s+hell(t.nr),0);
 const zf=n=>new Intl.NumberFormat("de-DE",{maximumFractionDigits:1}).format(n);
 const mixc=h=>{const e=Math.pow(h,.65),a=[26,31,64],b=[255,238,160];return "rgb("+a.map((v,i)=>Math.round(v+(b[i]-v)*e)).join(",")+")"};
