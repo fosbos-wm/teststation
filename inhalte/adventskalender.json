@@ -5,6 +5,10 @@
  "lichter": [],
  "ziel": 100,
  "beteiligung": {},
+ "live": {
+  "projekt": "",
+  "apiKey": ""
+ },
  "tuerchen": [
   {
    "nr": 1,

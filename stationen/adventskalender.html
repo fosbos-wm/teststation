@@ -28,6 +28,9 @@ button{font:inherit;color:inherit;cursor:pointer}
 #heute .qr svg{width:clamp(130px,17vmin,260px);height:clamp(130px,17vmin,260px)}
 #heute .scan{text-align:center;color:var(--muted);font-size:clamp(12px,1.8vmin,20px)}
 #heute .beteil b{color:var(--warm)}
+#heute .beteil{font-size:clamp(14px,2.2vmin,26px);color:#fff}
+#heute .beteil .bar{height:clamp(8px,1.5vmin,16px);margin:8px auto 4px;max-width:90%;background:rgba(255,255,255,.18);border-radius:99px;overflow:hidden}
+#heute .beteil .bar i{display:block;height:100%;background:linear-gradient(90deg,#ffb347,#ffd36b);border-radius:99px;transition:width .8s}
 .zaehl{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;color:var(--muted);font-size:clamp(12px,1.6vmin,18px)}
 .zaehl .b{padding:6px 12px;border-radius:10px}
 .zaehl input{width:5.5em;font:inherit;padding:6px 8px;border-radius:10px;border:2px solid var(--line);background:#0c1230;color:var(--fg);text-align:center}
@@ -109,6 +112,24 @@ try{lokal=JSON.parse(ls.get(LSK)||"{}")||{}}catch(e){lokal={}}
 if(!demo)Object.entries(lokal).forEach(([k,v])=>{if(+k>=1&&+k<=24)BET[+k]=anz(v)});
 if(demo&&q.get("beteiligung")!==null){Object.keys(BET).forEach(k=>delete BET[k]);q.get("beteiligung").split(",").forEach(p=>{const [a,b]=p.split(":");if(+a>=1&&+a<=24)BET[+a]=anz(b)})}
 /* Helligkeit 0 bis 1: 0 = niemand gezählt (Fenster dunkel), 1 = Ziel erreicht oder Licht von Hand gesetzt (Wochenende, "lichter") */
+/* Live-Zähler (optional): Ist in der JSON "live":{"projekt":"…","apiKey":"…"} eingetragen, zählt jedes Handy beim Mitmachen eine anonyme Zahl je Türchen hoch
+   (Firestore, Dokument adventskalender/zaehler, Felder t1 bis t24). Der Monitor liest die Zahlen alle 10 Sekunden. Es wird keine Person, kein Name und keine Kennung gespeichert. */
+const LIVE=(D.live&&D.live.projekt&&D.live.apiKey)?D.live:null;
+const LBASE=LIVE?((LIVE.basis||"https://firestore.googleapis.com")+"/v1/projects/"+encodeURIComponent(LIVE.projekt)+"/databases/(default)/documents"):"";
+const LDOC="projects/"+(LIVE?LIVE.projekt:"")+"/databases/(default)/documents/adventskalender/zaehler";
+async function liveLesen(){
+  if(!LIVE||demo)return false;
+  try{const r=await fetch(LBASE+"/adventskalender/zaehler?key="+encodeURIComponent(LIVE.apiKey),{cache:"no-store"});
+    if(r.status===404){for(let i=1;i<=24;i++)BET[i]=0;return true}
+    if(!r.ok)return false;const j=await r.json(),f=j.fields||{};
+    for(let i=1;i<=24;i++){const v=f["t"+i];BET[i]=v?anz(v.integerValue!==undefined?v.integerValue:v.doubleValue):0}
+    return true}catch(e){return false}
+}
+async function liveZaehlen(nr){
+  if(!LIVE||demo)return;
+  try{await fetch(LBASE+":commit?key="+encodeURIComponent(LIVE.apiKey),{method:"POST",headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({writes:[{transform:{document:LDOC,fieldTransforms:[{fieldPath:"t"+nr,increment:{integerValue:"1"}}]}}]})})}catch(e){}
+}
 const hell=nr=>{const t=T[nr-1];if(!t||t.datum>HEUTE)return 0;if(LICHT.has(nr))return 1;const b=BET[nr]||0;return b<=0?0:Math.min(1,Math.max(.15,b/ZIEL))};
 const lichtZahl=()=>T.reduce((s,t)=>s+hell(t.nr),0);
 const zf=n=>new Intl.NumberFormat("de-DE",{maximumFractionDigits:1}).format(n);
@@ -415,13 +436,14 @@ function aula(){
   ${zae?`<div class="zaehl"><span>Beteiligung zählen</span><button class="b alt" type="button" data-d="-1">−1</button><input id="zIn" type="number" min="0" max="99999" inputmode="numeric" aria-label="Anzahl Mitmachende bei diesem Türchen"><button class="b alt" type="button" data-d="1">+1</button><button class="b alt" type="button" data-d="5">+5</button></div>`:""}
   <div class="scan">${offen} von 24 Türchen offen${lastDay?" · Das Fest ist vorbei":""}</div>`;
   if(!t.wochenende)qrSvg(url.href,260).then(v=>{$("qrb").innerHTML=v});
-  const beteil=()=>{const el=$("beteil");if(!el)return;const b=BET[t.nr]||0,h=hell(t.nr);
-    el.innerHTML=h===0?`Noch niemand gezählt: Das Fenster bleibt dunkel.`:`<b>${b}</b> ${b===1?"Person hat":"Personen haben"} mitgemacht · Fenster leuchtet zu <b>${Math.round(h*100)} %</b><br>Volles Licht ab ${ZIEL} Mitmachenden`};
+  const beteil=()=>{const el=$("beteil");if(!el)return;const b=BET[t.nr]||0,h=hell(t.nr),pz=LICHT.has(t.nr)?100:Math.min(100,Math.round(b/ZIEL*100));
+    el.innerHTML=`<b>${b}</b> ${b===1?"Person macht":"Personen machen"} heute mit<br>Helligkeit: <b>${pz} %</b> von 100 %<div class="bar" role="img" aria-label="Helligkeit ${pz} Prozent"><i style="width:${pz}%"></i></div><span style="color:var(--muted);font-size:.7em">Volles Licht ab ${ZIEL} Mitmachenden${LIVE&&!demo?" · wird live aktualisiert":""}</span>`};
   const refresh=()=>{
     document.querySelectorAll("#dorf .fenster").forEach(fensterStil);kopf();beteil();
     const mm=stimmung(lichtZahl());if(mm!==mood){mood=mm;$("wichtG").innerHTML=wicht(mm)}
   };
   beteil();
+  if(LIVE&&!demo){const poll=async()=>{if(await liveLesen())refresh()};poll();setInterval(poll,10000)}
   if(zae){
     const inp=$("zIn");inp.value=BET[t.nr]||0;
     const setze=v=>{v=anz(v);BET[t.nr]=v;lokal[t.nr]=v;if(!demo)ls.set(LSK,JSON.stringify(lokal));inp.value=v;refresh()};
@@ -462,8 +484,8 @@ function handy(){
   ${!gesperrt&&!t.wochenende&&gefuellt(t)?`<p class="sub">💡 Je mehr Leute mitmachen, desto heller leuchtet das Fenster dieses Türchens in der Aula.</p>`:""}
   ${t.spruch&&!gesperrt?`<div class="sprech">„${esc(t.spruch)}“<br>– der Muffelwicht</div>`:""}
   <div><div class="sub" style="margin-bottom:6px">Alle Türchen</div><div id="liste">${nav}</div></div>
-  <div class="fuss">Es werden keine Daten gesendet oder gespeichert (nur dein Haken auf diesem Handy).</div>`;
-  const done=()=>{ls.set(key+"-ok","1")};
+  <div class="fuss">${LIVE&&!demo?"Es wird nur eine anonyme Zahl hochgezählt (ohne Namen, ohne Kennung). Dein Haken bleibt auf diesem Handy.":"Es werden keine Daten gesendet oder gespeichert (nur dein Haken auf diesem Handy)."}</div>`;
+  const done=()=>{const neu=ls.get(key+"-ok")!=="1";ls.set(key+"-ok","1");if(neu&&!gesperrt&&!t.wochenende&&gefuellt(t))liveZaehlen(t.nr)};
   const fb=$("fb");
   if($("pruef"))$("pruef").onclick=()=>{
     const ok=[].concat(t.loesung).map(norm).includes(norm($("loe").value));
