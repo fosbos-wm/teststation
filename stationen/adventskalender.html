@@ -314,9 +314,9 @@ function santaStart(CH){
 
 /* =================== AULA-ANSICHT =================== */
 function aula(){
-  $("aula").hidden=false;document.title="Adventskalender – Aula";
+  $("aula").hidden=false;document.title="Adventskalender FOSBOS Weilheim – Aula";
   const t=heuteTuer(),offen=T.filter(x=>x.datum<=HEUTE).length,n=lichtZahl(),m=stimmung(n);
-  $("aTitel").textContent=D.titel+" Weilheim";
+  $("aTitel").textContent=D.titel+" FOSBOS Weilheim";
   const kopf=()=>{$("aInfo").innerHTML=esc(fmt(HEUTE,{weekday:"long",day:"numeric",month:"long"}))+(demo?" (Vorschau)":"")+" · <b>"+zf(lichtZahl())+" von 24 Lichtern</b> leuchten"};
   kopf();let mood=m;
   // Dorf
