@@ -40,7 +40,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .fenster.zu text{fill:#e6ebff}
 .fenster.offen .scheibe{fill:#1a1f40}
 .fenster.offen text{fill:#7d86bd}
-.fenster.licht .scheibe{fill:var(--warm);filter:drop-shadow(0 0 calc(var(--h,1)*10px) rgba(255,200,80,calc(var(--h,1)*.95)))}
+.fenster.licht .scheibe{fill:var(--warm);filter:drop-shadow(0 0 calc(var(--h,1)*16px) rgba(255,214,110,var(--h,1))) drop-shadow(0 0 calc(var(--h,1)*38px) rgba(255,190,60,calc(var(--h,1)*.9)))}
 .fenster.licht text{fill:#3b2600}
 .fenster.heute .rahmen{stroke:#fff;stroke-width:4;fill:none;animation:puls 1.6s ease-in-out infinite}
 @keyframes puls{50%{stroke-opacity:.25}}
@@ -52,7 +52,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 @keyframes pop{0%{transform:scale(0)}60%{transform:scale(1.35)}100%{transform:scale(1)}}
 .dgi{transform-box:fill-box;transform-origin:center bottom}.dgi.pop{animation:pop .7s ease-out both}
 .rauch circle{fill:#e6ebff;opacity:0;animation:rauch 7.6s ease-out infinite}
-@keyframes glut{50%{filter:drop-shadow(0 0 calc(var(--h,1)*17px) rgba(255,205,90,var(--h,1)))}}
+@keyframes glut{50%{filter:drop-shadow(0 0 calc(var(--h,1)*26px) rgba(255,224,130,var(--h,1))) drop-shadow(0 0 calc(var(--h,1)*58px) rgba(255,196,70,var(--h,1)))}}
 .fenster.licht .scheibe{animation:glut 2.8s ease-in-out infinite}
 @media (prefers-reduced-motion:reduce){.flocke,.fenster.heute .rahmen,.tw,.rauch circle,.fenster.licht .scheibe{animation:none}}
 @media (max-width:900px){#aula{height:auto;overflow:auto}#aula main{grid-template-columns:1fr}#dorf{height:auto}}
@@ -134,7 +134,7 @@ async function liveZaehlen(nr){
 const hell=nr=>{const t=T[nr-1];if(!t||t.datum>HEUTE)return 0;if(LICHT.has(nr))return 1;const b=BET[nr]||0;return b<=0?0:Math.min(1,Math.max(.15,b/ZIEL_LICHT))};
 const lichtZahl=()=>T.reduce((s,t)=>s+hell(t.nr),0);
 const zf=n=>new Intl.NumberFormat("de-DE",{maximumFractionDigits:1}).format(n);
-const mixc=h=>{const e=Math.pow(h,.65),a=[26,31,64],b=[255,211,107];return "rgb("+a.map((v,i)=>Math.round(v+(b[i]-v)*e)).join(",")+")"};
+const mixc=h=>{const e=Math.pow(h,.65),a=[26,31,64],b=[255,238,160];return "rgb("+a.map((v,i)=>Math.round(v+(b[i]-v)*e)).join(",")+")"};
 function fensterStil(g){
   const nr=+g.dataset.nr,tt=T[nr-1],h=hell(nr),auf=tt.datum<=HEUTE,sc=g.querySelector(".scheibe"),tx=g.querySelector("text");
   g.classList.toggle("zu",!auf);g.classList.toggle("offen",auf&&h===0);g.classList.toggle("licht",auf&&h>0);
