@@ -6,6 +6,7 @@
  "ziel": 100,
  "zielIntern": 60,
  "zielInternGemeinsam": 30,
+ "gemeinsamStufe": {"anzahl": 5, "helligkeit": 0.8},
  "beteiligung": {},
  "live": {
   "projekt": "fosbos-teststation-30759",
