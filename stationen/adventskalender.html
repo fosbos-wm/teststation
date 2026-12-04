@@ -135,7 +135,8 @@ async function liveZaehlen(nr){
 const GEM_N=anz(demo&&q.get("gemn")||(D.gemeinsamStufe&&D.gemeinsamStufe.anzahl))||0,GEM_H=Math.min(1,Math.max(0,+((demo&&q.get("gemh"))||(D.gemeinsamStufe&&D.gemeinsamStufe.helligkeit)||0)));
 /* "Nur gemeinsam": schon bei GEM_N Gelösten leuchtet das Fenster mit GEM_H (JSON "gemeinsamStufe":{"anzahl":5,"helligkeit":0.8}), voll bei ZIEL_GEM */
 const gemHell=b=>{if(GEM_N>0&&GEM_H>0&&GEM_N<ZIEL_GEM){return b>=ZIEL_GEM?1:b>=GEM_N?GEM_H+(1-GEM_H)*(b-GEM_N)/(ZIEL_GEM-GEM_N):GEM_H*b/GEM_N}return b/ZIEL_GEM};
-const hell=nr=>{const t=T[nr-1];if(!t||t.datum>HEUTE)return 0;if(LICHT.has(nr))return 1;const b=BET[nr]||0;return b<=0?0:Math.min(1,Math.max(.15,(t.art==="Nur gemeinsam"?gemHell(b):b/ZIEL_LICHT)))};
+const hell=nr=>{const t=T[nr-1];if(!t||t.datum>HEUTE)return 0;if(LICHT.has(nr))return 1;const b=BET[nr]||0;return b<=0?0:Math.min(1,Math.max(.15,(anz(t.zielIntern)?b/anz(t.zielIntern):t.art==="Nur gemeinsam"?gemHell(b):b/ZIEL_LICHT)))};
+/* Einzelnes Türchen mit eigener Schwelle: in der JSON beim Türchen "zielIntern": 20 eintragen (geht den allgemeinen Werten vor). */
 const lichtZahl=()=>T.reduce((s,t)=>s+hell(t.nr),0);
 const zf=n=>new Intl.NumberFormat("de-DE",{maximumFractionDigits:1}).format(n);
 const mixc=h=>{const e=Math.pow(h,.65),a=[26,31,64],b=[255,238,160];return "rgb("+a.map((v,i)=>Math.round(v+(b[i]-v)*e)).join(",")+")"};
