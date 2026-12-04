@@ -1,0 +1,510 @@
+{
+ "titel": "Bodenfruchtbarkeit und Bodenbewertung",
+ "einleitung": "Du arbeitest **allein** und in deinem Tempo, plane etwa **70 Minuten** ein. Lege dein Heft bereit: Am Ende jedes Themenblocks übernimmst du ein kurzes Tafelbild. Deine Antworten werden nicht gespeichert, bearbeite den Kurs deshalb in einem Zug.",
+ "abschnitte": [
+  {
+   "kicker": "Seite 1 · pH-Wert · ca. 12 Min.",
+   "titel": "Bodenreaktion und Kalkung",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Bodenfruchtbarkeit** ist die Fähigkeit eines Bodens, Pflanzen zu tragen und mit Wasser, Luft, Wärme und Nährstoffen zu versorgen. Eine wichtige Größe ist der **pH-Wert**: unter 7 sauer, 7 neutral, über 7 basisch."
+    },
+    {
+     "typ": "bild",
+     "datei": "boden/ph-skala.svg",
+     "alt": "pH-Skala und anzustrebende pH-Werte je Bodenart"
+    },
+    {
+     "typ": "text",
+     "text": "**Versauerung** entsteht durch sauren Regen, Atmung der Wurzeln und Bodenlebewesen (CO₂ wird zu Kohlensäure), Ammoniumdünger, Entzug von Calcium durch die Ernte und Auswaschung. **Puffer** (v. a. Kalk, Tonminerale, Humus) fangen Säuren ab, sodass der pH-Wert nicht sofort sinkt."
+    },
+    {
+     "typ": "merke",
+     "text": "**Kalkung** neutralisiert Säuren, fördert Krümelgefüge und Bodenleben und verbessert die Verfügbarkeit vieler Nährstoffe. **Kohlensaurer Kalk** wirkt langsam und schonend (leichte Böden), **Branntkalk** wirkt rasch (schwere Böden). Zu viel Kalk legt Spurennährstoffe fest."
+    },
+    {
+     "typ": "mc",
+     "frage": "Welcher Boden puffert Säuren am schlechtesten?",
+     "optionen": [
+      "humoser, toniger Boden",
+      "kalkhaltiger Boden",
+      "humusarmer Sandboden"
+     ],
+     "richtig": 2,
+     "erklaerung": "Dem Sand fehlen Kalk, Tonminerale und Humus als Puffer."
+    },
+    {
+     "typ": "mc",
+     "frage": "Auf einer Ackerfläche mit sandigem Lehm wird pH 5,4 gemessen. Was folgt daraus?",
+     "optionen": [
+      "Der Wert ist optimal.",
+      "Der Boden ist zu sauer, eine Kalkung ist sinnvoll.",
+      "Der Boden ist basisch, es darf nicht gekalkt werden."
+     ],
+     "richtig": 1,
+     "erklaerung": "Für sandigen Lehm werden etwa 6,3 bis 7,0 angestrebt."
+    },
+    {
+     "typ": "text",
+     "text": "**Jetzt dein Heft:** Übernimm dieses Tafelbild."
+    },
+    {
+     "typ": "tafelbild",
+     "titel": "Boden-pH",
+     "ueberschrift": "sauer – neutral – basisch",
+     "aeste": [
+      "Versauerung\nRegen, CO₂,\nDünger,\nErnteentzug",
+      "Pufferung\nKalk, Ton,\nHumus\nfangen\nSäuren ab",
+      "Kalkung\nneutralisiert,\nfördert Krümel\nund Leben"
+     ],
+     "fuss": "Ziel-pH hängt von der Bodenart ab: Sand ca. 5,6, Lehm ca. 6,5.",
+     "beschriftung": "Tafelbild: bitte ins Heft übernehmen"
+    },
+    {
+     "typ": "abhaken",
+     "titel": "Tafelbild übernommen?",
+     "punkte": [
+      "Ich habe das Tafelbild in mein Heft geschrieben oder gezeichnet."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 2 · KAK · ca. 10 Min.",
+   "titel": "Nährstoffe festhalten: die KAK",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Tonminerale und Huminstoffe sind negativ geladen. Sie halten positiv geladene Nährstoffe (**Kationen**) fest und geben sie im **Austausch** wieder ab. Wie viel ein Boden festhalten kann, gibt die **Kationenaustauschkapazität (KAK)** an."
+    },
+    {
+     "typ": "bild",
+     "datei": "boden/kationenaustausch.svg",
+     "alt": "Kationenaustausch zwischen Bodenkolloid und Wurzel"
+    },
+    {
+     "typ": "tabelle",
+     "kopf": [
+      "Austauscher",
+      "KAK (cmol je kg, Richtwerte)"
+     ],
+     "zeilen": [
+      [
+       "Kaolinit (Tonmineral)",
+       "3 – 15"
+      ],
+      [
+       "Illit (Tonmineral)",
+       "20 – 50"
+      ],
+      [
+       "Montmorillonit (Tonmineral)",
+       "80 – 120"
+      ],
+      [
+       "Huminstoffe",
+       "200 und mehr"
+      ]
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "**Hohe KAK** = großer Nährstoffspeicher, wenig Auswaschung, gute Pufferung (Ton, Humus). **Niedrige KAK** = Sand: Düngen in mehreren kleinen Gaben. Nitrat ist negativ geladen und wird auf allen Böden leicht ausgewaschen."
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Hohe oder niedrige KAK?",
+     "kategorien": [
+      {
+       "name": "hohe KAK",
+       "items": [
+        "humoser Tonboden",
+        "Boden mit viel Montmorillonit"
+       ]
+      },
+      {
+       "name": "niedrige KAK",
+       "items": [
+        "humusarmer Sand",
+        "Nährstoffe werden rasch ausgewaschen"
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "frei",
+     "frage": "Warum sollte man auf einem Sandboden im Herbst nicht viel Stickstoff düngen?",
+     "hinweis": "Antworte in ganzen Sätzen.",
+     "muster": "Sandboden hat eine niedrige KAK und lässt Wasser rasch versickern. Nitrat ist negativ geladen und wird kaum festgehalten. Im Winter wird es mit dem Sickerwasser ausgewaschen, geht den Pflanzen verloren und belastet das Grundwasser.",
+     "kriterien": [
+      "Ich habe die niedrige KAK oder das rasche Versickern genannt.",
+      "Ich habe die Auswaschung von Nitrat erklärt.",
+      "Ich habe eine Folge (Grundwasser, Verlust) genannt."
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "**Jetzt dein Heft:** Übernimm dieses Tafelbild."
+    },
+    {
+     "typ": "tafelbild",
+     "titel": "KAK",
+     "ueberschrift": "Nährstoffspeicher des Bodens",
+     "aeste": [
+      "Austauscher\nTonminerale,\nHumus\n(negativ\ngeladen)",
+      "halten\nKationen\nCa²⁺, Mg²⁺,\nK⁺, NH₄⁺",
+      "Nitrat\nnegativ,\nwird leicht\nausge-\nwaschen"
+     ],
+     "fuss": "Hohe KAK: viel Speicher, wenig Auswaschung.",
+     "beschriftung": "Tafelbild: bitte ins Heft übernehmen"
+    },
+    {
+     "typ": "abhaken",
+     "titel": "Tafelbild übernommen?",
+     "punkte": [
+      "Ich habe das Tafelbild in mein Heft geschrieben oder gezeichnet."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 3 · Wasser · ca. 16 Min.",
+   "titel": "Wasserhaushalt",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Wasser kommt als **Niederschlag** in den Boden. Es fließt oberflächlich ab, versickert, verdunstet oder wird von Pflanzen aufgenommen und abgegeben. Aus dem Grundwasser kann Wasser **kapillar** aufsteigen."
+    },
+    {
+     "typ": "bild",
+     "datei": "boden/porengroessen.svg",
+     "alt": "Grobporen, Mittelporen und Feinporen"
+    },
+    {
+     "typ": "text",
+     "text": "- **Wasserspannung:** Kraft, mit der der Boden das Wasser festhält. Je kleiner die Pore, desto größer die Spannung (Angabe oft als pF-Wert).\n- **Feldkapazität (FK):** Wassermenge, die der Boden gegen die Schwerkraft halten kann (etwa pF 1,8).\n- **Permanenter Welkepunkt (PWP):** Ab hier kommen Pflanzen nicht mehr an das Wasser (pF 4,2).\n- **Nutzbare Feldkapazität:** **nFK = FK − PWP**"
+    },
+    {
+     "typ": "bild",
+     "datei": "boden/bodenwasser.svg",
+     "alt": "Säulendiagramm: Feldkapazität, Welkepunkt und nutzbare Feldkapazität bei Sand, Schluff/Lehm und Ton"
+    },
+    {
+     "typ": "merke",
+     "text": "Die **Wasserspannungskurve** zeigt für jede Bodenart, wie viel Wasser bei welcher Spannung noch im Boden ist. Sand verliert sein Wasser schon bei geringer Spannung, Ton hält auch bei hoher Spannung noch viel fest.",
+     "label": "Wasserspannungskurve"
+    },
+    {
+     "typ": "zahlen",
+     "titel": "Nutzbare Feldkapazität berechnen",
+     "text": "Ein Lehmboden hat eine Feldkapazität von 34 Vol.-% und einen Welkepunkt von 14 Vol.-%.\n\n1 Vol.-% entspricht in einer 10 cm dicken Schicht 1 mm Wasser (1 mm = 1 Liter je m²).",
+     "felder": [
+      {
+       "label": "nFK",
+       "soll": 20,
+       "einheit": "Vol.-%",
+       "tol": 0
+      },
+      {
+       "label": "nutzbares Wasser in 60 cm Wurzeltiefe",
+       "soll": 120,
+       "einheit": "mm",
+       "tol": 0
+      }
+     ],
+     "erklaerung": "34 − 14 = 20 Vol.-%; 20 mm je 10 cm, bei 60 cm also 120 mm."
+    },
+    {
+     "typ": "mc",
+     "frage": "Warum welken Pflanzen auf Tonboden früher, als der hohe Wassergehalt vermuten lässt?",
+     "optionen": [
+      "Ton enthält kein Wasser.",
+      "Viel Wasser steckt in Feinporen und ist zu fest gebunden.",
+      "Das Wasser versickert in Grobporen."
+     ],
+     "richtig": 1,
+     "erklaerung": "Totwasser in Feinporen können Wurzeln nicht aufnehmen."
+    },
+    {
+     "typ": "lueckentext",
+     "titel": "Poren",
+     "text": "In {{Grobporen}} versickert das Wasser, sie sorgen für Luft. In {{Mittelporen}} liegt das nutzbare Wasser. In {{Feinporen}} befindet sich das {{Totwasser}}."
+    },
+    {
+     "typ": "text",
+     "text": "**Jetzt dein Heft:** Übernimm dieses Tafelbild."
+    },
+    {
+     "typ": "tafelbild",
+     "titel": "Bodenwasser",
+     "ueberschrift": "Poren und Wasser",
+     "aeste": [
+      "Grobporen\nSickerwasser,\nLuft",
+      "Mittelporen\nnutzbares\nWasser",
+      "Feinporen\nTotwasser"
+     ],
+     "fuss": "nFK = FK − PWP. Am meisten nutzbares Wasser: schluffige und lehmige Böden.",
+     "beschriftung": "Tafelbild: bitte ins Heft übernehmen"
+    },
+    {
+     "typ": "abhaken",
+     "titel": "Tafelbild übernommen?",
+     "punkte": [
+      "Ich habe das Tafelbild in mein Heft geschrieben oder gezeichnet."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 4 · Luft & Wärme · ca. 9 Min.",
+   "titel": "Bodenluft und Bodentemperatur",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Das **Porenvolumen** liegt grob zwischen 40 und 60 %. Die **Luftkapazität** ist der Anteil, der bei Feldkapazität noch mit Luft gefüllt ist (v. a. Grobporen). Wurzeln und Bodenlebewesen brauchen Sauerstoff und geben CO₂ ab. Dieser **Gasaustausch** gelingt nur bei offenem, nicht verschlämmtem oder verdichtetem Boden."
+    },
+    {
+     "typ": "text",
+     "text": "Die **Bodentemperatur** steuert Keimung, Wurzelwachstum, Bodenleben und Nährstofffreisetzung. Nasse Böden erwärmen sich langsam, dunkle und trockene schneller. Mulch dämpft die Erwärmung. Mindesttemperaturen zur Keimung (etwa): Getreide 2 – 4 °C, Mais 8 – 10 °C."
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Luft und Wärme: Richtig oder falsch?",
+     "aussagen": [
+      {
+       "text": "Verdichtung verringert vor allem die Grobporen.",
+       "richtig": true,
+       "erklaerung": "Dadurch fehlt Luft."
+      },
+      {
+       "text": "Nasser Tonboden erwärmt sich im Frühjahr rascher als Sand.",
+       "richtig": false,
+       "erklaerung": "Wasser braucht viel Energie zum Erwärmen."
+      },
+      {
+       "text": "Wurzeln brauchen Sauerstoff.",
+       "richtig": true,
+       "erklaerung": "Auch Wurzeln atmen."
+      },
+      {
+       "text": "Mais kann man schon bei 2 °C Bodentemperatur säen.",
+       "richtig": false,
+       "erklaerung": "Mais braucht etwa 8 bis 10 °C."
+      }
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "**Jetzt dein Heft:** Übernimm dieses Tafelbild."
+    },
+    {
+     "typ": "tafelbild",
+     "titel": "Luft und Wärme",
+     "ueberschrift": "Was Wurzeln brauchen",
+     "aeste": [
+      "Bodenluft\nin Grobporen,\nO₂ hinein,\nCO₂ hinaus",
+      "Temperatur\nsteuert\nKeimung und\nBodenleben"
+     ],
+     "fuss": "Verdichtung und Nässe: wenig Luft, kalter Boden.",
+     "beschriftung": "Tafelbild: bitte ins Heft übernehmen"
+    },
+    {
+     "typ": "abhaken",
+     "titel": "Tafelbild übernommen?",
+     "punkte": [
+      "Ich habe das Tafelbild in mein Heft geschrieben oder gezeichnet."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 5 · Bodenleben · ca. 9 Min.",
+   "titel": "Bodenfauna und Bodenflora",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Zum **Edaphon** gehören die **Bodenfauna** (z. B. Regenwürmer, Asseln, Springschwänze, Milben, Fadenwürmer, Einzeller) und die **Bodenflora** (Bakterien, Pilze, Algen). In einer Handvoll fruchtbaren Bodens leben mehr Organismen als Menschen auf der Erde."
+    },
+    {
+     "typ": "bild",
+     "datei": "boden/bodenleben.svg",
+     "alt": "Regenwurm, Springschwanz, Assel, Bakterien und Pilzfäden im Boden"
+    },
+    {
+     "typ": "text",
+     "text": "**Leistungen:**"
+    },
+    {
+     "typ": "text",
+     "text": "- **Zerkleinern** und Einmischen von Streu\n- **Mineralisierung:** Nährstoffe werden wieder verfügbar\n- **Humifizierung:** Aufbau von Huminstoffen\n- **Lebendverbauung (Verkittung):** Schleimstoffe und Pilzfäden stabilisieren Krümel\n- **Lockern und Lüften:** Wurmgänge leiten Wasser und Luft\n- Knöllchenbakterien binden Luftstickstoff"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Wer leistet was?",
+     "paare": [
+      [
+       "Regenwurm",
+       "gräbt Gänge und mischt Streu in den Boden"
+      ],
+      [
+       "Pilze",
+       "umspannen Teilchen mit feinen Fäden"
+      ],
+      [
+       "Knöllchenbakterien",
+       "binden Luftstickstoff an Leguminosen"
+      ],
+      [
+       "Springschwänze",
+       "zerkleinern abgestorbene Pflanzenreste"
+      ]
+     ]
+    },
+    {
+     "typ": "frei",
+     "frage": "Wie kann eine Landwirtin das Bodenleben fördern? Nenne drei Maßnahmen und begründe eine davon.",
+     "hinweis": "Antworte in ganzen Sätzen.",
+     "muster": "Zum Beispiel: Zwischenfrüchte und Mulch (Nahrung und Schutz), organische Düngung mit Mist oder Kompost, schonende Bodenbearbeitung (Gänge bleiben erhalten), passender pH-Wert durch Kalkung, Verdichtung vermeiden, vielfältige Fruchtfolge.",
+     "kriterien": [
+      "Ich habe drei Maßnahmen genannt.",
+      "Ich habe eine Maßnahme begründet."
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "**Jetzt dein Heft:** Übernimm dieses Tafelbild."
+    },
+    {
+     "typ": "tafelbild",
+     "titel": "Bodenleben",
+     "ueberschrift": "Edaphon",
+     "aeste": [
+      "Fauna\nRegenwurm,\nAsseln,\nMilben",
+      "Flora\nBakterien,\nPilze,\nAlgen"
+     ],
+     "fuss": "Leistungen: zerkleinern, mineralisieren, humifizieren, Krümel verkitten, lüften",
+     "beschriftung": "Tafelbild: bitte ins Heft übernehmen"
+    },
+    {
+     "typ": "abhaken",
+     "titel": "Tafelbild übernommen?",
+     "punkte": [
+      "Ich habe das Tafelbild in mein Heft geschrieben oder gezeichnet."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 6 · Bewertung · ca. 10 Min.",
+   "titel": "Bodenschätzung",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Die **Bodenschätzung** bewertet die natürliche Ertragsfähigkeit landwirtschaftlicher Flächen, unter anderem als Grundlage für die Besteuerung. Vergleichsmaßstab ist ein Spitzenstandort in der **Magdeburger Börde** mit der Zahl **100**."
+    },
+    {
+     "typ": "tabelle",
+     "kopf": [
+      "Nutzung",
+      "Grundzahl (Boden selbst)",
+      "mit Zu- und Abschlägen"
+     ],
+     "zeilen": [
+      [
+       "Acker",
+       "**Bodenzahl** (7 – 100): Bodenart, Zustandsstufe, Entstehung",
+       "**Ackerzahl**: zusätzlich Klima, Hangneigung, Waldschatten usw."
+      ],
+      [
+       "Grünland",
+       "**Grünlandgrundzahl** (7 – 88): Bodenart, Bodenstufe, Klima, Wasserverhältnisse",
+       "**Grünlandzahl**: zusätzlich z. B. Geländeform"
+      ]
+     ]
+    },
+    {
+     "typ": "situation",
+     "label": "Beispiel",
+     "text": "Auf einer Karte steht für einen Acker: sL 4 D 59/52. Dabei bedeutet: sandiger Lehm, Zustandsstufe 4, Entstehung D (Diluvium, eiszeitlich), Bodenzahl 59, Ackerzahl 52."
+    },
+    {
+     "typ": "mc",
+     "frage": "Was sagt es aus, dass die Ackerzahl (52) kleiner als die Bodenzahl (59) ist?",
+     "optionen": [
+      "Der Boden wurde falsch gemessen.",
+      "Standortbedingungen wie Klima oder Hang mindern den Ertrag.",
+      "Die Fläche ist Grünland."
+     ],
+     "richtig": 1,
+     "erklaerung": "Abschläge berücksichtigen ungünstige Bedingungen am Standort."
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Acker oder Grünland?",
+     "kategorien": [
+      {
+       "name": "Acker",
+       "items": [
+        "Bodenzahl",
+        "Ackerzahl"
+       ]
+      },
+      {
+       "name": "Grünland",
+       "items": [
+        "Grünlandgrundzahl",
+        "Grünlandzahl",
+        "Wasserstufe"
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "**Jetzt dein Heft:** Übernimm dieses Tafelbild."
+    },
+    {
+     "typ": "tafelbild",
+     "titel": "Bodenschätzung",
+     "ueberschrift": "Maßstab: bester Boden = 100",
+     "aeste": [
+      "Acker\nBodenzahl\n↓ Zu-/Abschläge\nAckerzahl",
+      "Grünland\nGrünland-\ngrundzahl\n↓\nGrünlandzahl"
+     ],
+     "fuss": "Je höher die Zahl, desto höher die natürliche Ertragsfähigkeit.",
+     "beschriftung": "Tafelbild: bitte ins Heft übernehmen"
+    },
+    {
+     "typ": "abhaken",
+     "titel": "Tafelbild übernommen?",
+     "punkte": [
+      "Ich habe das Tafelbild in mein Heft geschrieben oder gezeichnet."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 7 · Abschluss · ca. 5 Min.",
+   "titel": "Fallbeispiel",
+   "bloecke": [
+    {
+     "typ": "situation",
+     "label": "Betrieb Huber",
+     "text": "Ein Ackerschlag mit schwach lehmigem Sand: pH 5,2, wenig Humus, im Sommer leidet der Mais oft unter Trockenheit."
+    },
+    {
+     "typ": "frei",
+     "frage": "Beurteile die Fruchtbarkeit des Schlags und schlage Maßnahmen vor.",
+     "hinweis": "Antworte in ganzen Sätzen.",
+     "muster": "Der Boden ist für schwach lehmigen Sand (Ziel etwa 5,8 bis 6,3) zu sauer, er hat wenig Speicher für Wasser und Nährstoffe (niedrige KAK, kleine nFK). Maßnahmen: mit kohlensaurem Kalk in Maßen kalken; Humus aufbauen durch Zwischenfrüchte, Mist, Kompost, Stroh; Dünger in mehreren kleinen Gaben; Mulch gegen Verdunstung; trockenheitsverträglichere Kulturen oder Bewässerung.",
+     "kriterien": [
+      "Ich habe den pH-Wert beurteilt.",
+      "Ich habe Wasser und Nährstoffspeicher beurteilt.",
+      "Ich habe mindestens zwei passende Maßnahmen genannt."
+     ]
+    }
+   ]
+  }
+ ]
+}

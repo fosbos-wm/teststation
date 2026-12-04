@@ -2042,5 +2042,47 @@
    "fpV",
    "Ressourcenorientierung"
   ]
+ },
+ {
+  "id": "kurs-boden-entstehung",
+  "titel": "Bodenentstehung und Bodenbestandteile",
+  "fach": "fpV",
+  "beschreibung": "Selbstlernkurs in Einzelarbeit (ca. 70 Min.): Gesteine, Minerale, Verwitterung, organische Substanz, Humusbilanz. Mit Selbstüberprüfung und Tafelbildern fürs Heft.",
+  "datei": "kurs.html?set=kurs-boden-entstehung",
+  "ergebnis": false,
+  "parameter": [],
+  "thema": "Bodenkunde",
+  "pfad": [
+   "fpV",
+   "Bodenkunde"
+  ]
+ },
+ {
+  "id": "kurs-boden-aufbau",
+  "titel": "Bodenaufbau und Bodengefüge",
+  "fach": "fpV",
+  "beschreibung": "Selbstlernkurs in Einzelarbeit (ca. 70 Min.): Korngrößen, Fingerprobe, Bodenartendreieck, Bodenprofil, Bodentypen, Gefüge. Mit Selbstüberprüfung und Tafelbildern fürs Heft.",
+  "datei": "kurs.html?set=kurs-boden-aufbau",
+  "ergebnis": false,
+  "parameter": [],
+  "thema": "Bodenkunde",
+  "pfad": [
+   "fpV",
+   "Bodenkunde"
+  ]
+ },
+ {
+  "id": "kurs-boden-fruchtbarkeit",
+  "titel": "Bodenfruchtbarkeit und Bodenbewertung",
+  "fach": "fpV",
+  "beschreibung": "Selbstlernkurs in Einzelarbeit (ca. 70 Min.): pH und Kalkung, KAK, Wasser-, Luft- und Wärmehaushalt, Bodenleben, Bodenschätzung. Mit Selbstüberprüfung und Tafelbildern fürs Heft.",
+  "datei": "kurs.html?set=kurs-boden-fruchtbarkeit",
+  "ergebnis": false,
+  "parameter": [],
+  "thema": "Bodenkunde",
+  "pfad": [
+   "fpV",
+   "Bodenkunde"
+  ]
  }
 ]

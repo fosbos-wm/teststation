@@ -1,0 +1,668 @@
+{
+ "titel": "Bodenentstehung und Bodenbestandteile",
+ "einleitung": "Du arbeitest **allein** und in deinem Tempo, plane etwa **70 Minuten** ein. Lege dein Heft bereit: Am Ende jedes Themenblocks übernimmst du ein kurzes Tafelbild. Deine Antworten werden nicht gespeichert, bearbeite den Kurs deshalb in einem Zug.",
+ "abschnitte": [
+  {
+   "kicker": "Seite 1 · Einstieg · ca. 6 Min.",
+   "titel": "Was ist Boden?",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Boden** ist die oberste, belebte Verwitterungsschicht der Erdkruste. Er ist über Jahrtausende entstanden und besteht aus Mineralen, organischer Substanz, Wasser und Luft."
+    },
+    {
+     "typ": "bild",
+     "datei": "boden/bestandteile.svg",
+     "alt": "Kreisdiagramm: mineralische Substanz 45, Luft 25, Wasser 23, organische Substanz 7 Prozent"
+    },
+    {
+     "typ": "text",
+     "text": "**Bodenfunktionen:**"
+    },
+    {
+     "typ": "text",
+     "text": "- **Lebensraum** für Bodenorganismen\n- **Standort** für Pflanzen und damit für unsere Nahrung\n- **Wasserspeicher**\n- **Filter und Puffer** für Schadstoffe und Säuren\n- **Archiv** der Natur- und Kulturgeschichte"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Bodenfunktionen im Alltag",
+     "paare": [
+      [
+       "Lebensraum",
+       "Regenwürmer und Bakterien leben im Boden"
+      ],
+      [
+       "Wasserspeicher",
+       "Nach Starkregen hält der Boden Wasser zurück"
+      ],
+      [
+       "Filter und Puffer",
+       "Schadstoffe werden festgehalten, bevor sie ins Grundwasser gelangen"
+      ],
+      [
+       "Archiv",
+       "Pollen und Scherben erzählen von früher"
+      ],
+      [
+       "Standort",
+       "Weizen wurzelt und wächst auf dem Acker"
+      ]
+     ]
+    },
+    {
+     "typ": "mc",
+     "frage": "Wie groß ist der Porenanteil (Wasser und Luft) eines Bodens ungefähr?",
+     "optionen": [
+      "etwa 10 %",
+      "etwa die Hälfte",
+      "etwa 90 %"
+     ],
+     "richtig": 1,
+     "erklaerung": "Wasser und Luft füllen zusammen ungefähr die Hälfte des Bodenvolumens."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 2 · Gesteine · ca. 12 Min.",
+   "titel": "Vom Magma zum Gestein",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Das **Ausgangsgestein** liefert die mineralischen Teile des Bodens. Nach der Entstehung unterscheidet man drei Gruppen. Gesteine wandeln sich in einem Kreislauf ineinander um."
+    },
+    {
+     "typ": "bild",
+     "datei": "boden/gesteinskreislauf.svg",
+     "alt": "Kreislauf der Gesteine: Magma, Magmatite, Sedimente, Sedimentgesteine, Metamorphite"
+    },
+    {
+     "typ": "tabelle",
+     "kopf": [
+      "Gruppe",
+      "Entstehung",
+      "Beispiele",
+      "Eigenschaften"
+     ],
+     "zeilen": [
+      [
+       "**Magmatite**",
+       "Gesteinsschmelze erstarrt: tief unten langsam (Plutonite) oder an der Oberfläche schnell (Vulkanite)",
+       "Granit (Plutonit), Basalt (Vulkanit)",
+       "meist hart und dicht; Plutonite grobkörnig, Vulkanite feinkörnig"
+      ],
+      [
+       "**Sedimentgesteine**",
+       "Verwitterungsschutt oder Reste von Lebewesen werden abgelagert und verfestigt (Diagenese)",
+       "Sandstein, Kalkstein, Tonstein",
+       "oft geschichtet, häufig mit Fossilien, meist weicher"
+      ],
+      [
+       "**Metamorphite**",
+       "vorhandene Gesteine werden durch Druck und Hitze umgewandelt, ohne ganz zu schmelzen",
+       "Gneis, Marmor, Schiefer",
+       "fest, oft schiefrig oder gebändert"
+      ]
+     ]
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Welche Gesteinsgruppe?",
+     "kategorien": [
+      {
+       "name": "Magmatit",
+       "items": [
+        "Granit",
+        "Basalt",
+        "erstarrte Lava"
+       ]
+      },
+      {
+       "name": "Sediment",
+       "items": [
+        "Sandstein",
+        "Kalkstein",
+        "enthält häufig Fossilien"
+       ]
+      },
+      {
+       "name": "Metamorphit",
+       "items": [
+        "Gneis",
+        "Marmor",
+        "durch Druck und Hitze umgewandelt"
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "mc",
+     "frage": "Warum hat Granit große, Basalt nur sehr kleine Kristalle?",
+     "optionen": [
+      "Granit ist langsam in der Tiefe erstarrt, die Kristalle hatten Zeit zu wachsen.",
+      "Basalt ist älter und hat sich abgenutzt.",
+      "Granit entsteht durch Ablagerung im Meer."
+     ],
+     "richtig": 0,
+     "erklaerung": "Langsame Abkühlung bedeutet große Kristalle."
+    },
+    {
+     "typ": "text",
+     "text": "**Jetzt dein Heft:** Übernimm dieses Tafelbild."
+    },
+    {
+     "typ": "tafelbild",
+     "titel": "Gesteine",
+     "ueberschrift": "Entstehung der Gesteine",
+     "aeste": [
+      "Magmatite\nSchmelze\nerstarrt\nz. B. Granit,\nBasalt",
+      "Sediment-\ngesteine\nAblagerung +\nVerfestigung\nz. B. Kalk-,\nSandstein",
+      "Meta-\nmorphite\nUmwandlung\ndurch Druck\nund Hitze\nz. B. Gneis,\nMarmor"
+     ],
+     "fuss": "Alle Gesteine sind in einem Kreislauf verbunden.",
+     "beschriftung": "Tafelbild: bitte ins Heft übernehmen"
+    },
+    {
+     "typ": "abhaken",
+     "titel": "Tafelbild übernommen?",
+     "punkte": [
+      "Ich habe das Tafelbild in mein Heft geschrieben oder gezeichnet."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 3 · Minerale · ca. 9 Min.",
+   "titel": "Primäre und sekundäre Minerale",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Gesteine bestehen aus **Mineralen**.\n"
+    },
+    {
+     "typ": "text",
+     "text": "- **Primäre Minerale** stammen unverändert aus dem Ausgangsgestein, z. B. **Quarz** (sehr verwitterungsbeständig) und **Silikate** wie Feldspat und Glimmer.\n- **Sekundäre Minerale** entstehen erst bei der Verwitterung neu, vor allem **Tonminerale** und Eisenoxide."
+    },
+    {
+     "typ": "bild",
+     "datei": "boden/tonmineral.svg",
+     "alt": "Schichten eines Tonminerals mit negativen Ladungen und angelagerten Kationen"
+    },
+    {
+     "typ": "merke",
+     "text": "Tonminerale haben eine **sehr große Oberfläche**, sind **negativ geladen** und halten dadurch **Nährstoffe** (Kationen) und **Wasser** fest. Viele **quellen** bei Nässe und **schrumpfen** bei Trockenheit (Risse).",
+     "label": "Eigenschaften der Tonminerale"
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Primär oder sekundär?",
+     "kategorien": [
+      {
+       "name": "primäres Mineral",
+       "items": [
+        "Quarz",
+        "Feldspat",
+        "Glimmer"
+       ]
+      },
+      {
+       "name": "sekundäres Mineral",
+       "items": [
+        "Tonminerale",
+        "Eisenoxide",
+        "entsteht erst bei der Verwitterung"
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "kprim",
+     "stamm": "Tonminerale: Richtig oder falsch?",
+     "aussagen": [
+      {
+       "text": "Sie sind negativ geladen.",
+       "richtig": true,
+       "erklaerung": "Tonminerale sind negativ geladen."
+      },
+      {
+       "text": "Sie stoßen Nährstoff-Kationen wie Kalium ab.",
+       "richtig": false,
+       "erklaerung": "Kationen sind positiv und werden angezogen."
+      },
+      {
+       "text": "Sie können quellen und schrumpfen.",
+       "richtig": true,
+       "erklaerung": "Viele Tonminerale lagern Wasser zwischen ihren Schichten ein."
+      },
+      {
+       "text": "Sie haben eine kleinere Oberfläche als Sandkörner (je Gramm).",
+       "richtig": false,
+       "erklaerung": "Ihre Oberfläche ist um ein Vielfaches größer."
+      }
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "**Jetzt dein Heft:** Übernimm dieses Tafelbild."
+    },
+    {
+     "typ": "tafelbild",
+     "titel": "Minerale",
+     "ueberschrift": "Bausteine der Gesteine",
+     "aeste": [
+      "primär\naus dem\nGestein\nQuarz,\nFeldspat,\nGlimmer",
+      "sekundär\nneu\ngebildet\nTonminerale,\nEisenoxide"
+     ],
+     "fuss": "Tonminerale: große Oberfläche, negativ geladen, speichern Wasser und Nährstoffe.",
+     "beschriftung": "Tafelbild: bitte ins Heft übernehmen"
+    },
+    {
+     "typ": "abhaken",
+     "titel": "Tafelbild übernommen?",
+     "punkte": [
+      "Ich habe das Tafelbild in mein Heft geschrieben oder gezeichnet."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 4 · Verwitterung · ca. 13 Min.",
+   "titel": "Wie aus Gestein Boden wird",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "**Verwitterung** ist die Zerstörung und Veränderung von Gestein an der Erdoberfläche. Die drei Arten wirken meist gleichzeitig."
+    },
+    {
+     "typ": "bild",
+     "datei": "boden/verwitterung.svg",
+     "alt": "Drei Bilder: physikalische, chemische und biologische Verwitterung"
+    },
+    {
+     "typ": "tabelle",
+     "kopf": [
+      "Art",
+      "Was passiert?",
+      "Beispiele"
+     ],
+     "zeilen": [
+      [
+       "**physikalisch**",
+       "Gestein wird zerkleinert, die Stoffe bleiben gleich",
+       "Frostsprengung, Salzsprengung, Temperaturwechsel durch Sonne (Insolation), Druck durch Wurzeln"
+      ],
+      [
+       "**chemisch**",
+       "Minerale werden gelöst oder umgewandelt",
+       "Lösungsverwitterung (Salz, Gips), Säureverwitterung (Kalk), hydrolytische Verwitterung (Feldspat → Tonminerale)"
+      ],
+      [
+       "**biologisch**",
+       "Lebewesen zerkleinern oder lösen Gestein",
+       "Wurzelsprengung, Säuren von Wurzeln, Pilzen, Flechten und Bakterien"
+      ]
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Wärme und Feuchtigkeit beschleunigen die **chemische** Verwitterung. Häufige Frost-Tau-Wechsel fördern die **physikalische** Verwitterung."
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Ordne die Beispiele zu",
+     "kategorien": [
+      {
+       "name": "physikalisch",
+       "items": [
+        "Wasser gefriert in einer Felsspalte",
+        "Gestein heizt sich tags auf und kühlt nachts ab"
+       ]
+      },
+      {
+       "name": "chemisch",
+       "items": [
+        "Kohlensäure löst Kalkstein",
+        "Feldspat wird zu Tonmineralen"
+       ]
+      },
+      {
+       "name": "biologisch",
+       "items": [
+        "Flechten scheiden Säuren aus",
+        "Baumwurzeln weiten einen Riss"
+       ]
+      }
+     ],
+     "hinweis": "Wurzeln zählen hier zur biologischen Verwitterung, auch wenn sie mechanisch sprengen."
+    },
+    {
+     "typ": "mc",
+     "frage": "Um wie viel dehnt sich Wasser beim Gefrieren ungefähr aus?",
+     "optionen": [
+      "um etwa 1 %",
+      "um etwa 9 %",
+      "um etwa 50 %"
+     ],
+     "richtig": 1,
+     "erklaerung": "Rund 9 % mehr Volumen: Das sprengt selbst harten Fels."
+    },
+    {
+     "typ": "frei",
+     "frage": "Ein Findling aus Kalkstein liegt am Waldrand. Erkläre, wie er im Lauf der Zeit zu Boden werden kann.",
+     "hinweis": "Antworte in ganzen Sätzen.",
+     "muster": "Wasser dringt in Risse ein und gefriert: Durch die Ausdehnung zerspringt der Stein (physikalisch). Regenwasser mit Kohlensäure löst den Kalk (chemisch). Flechten, Pilze und Wurzeln scheiden Säuren aus und weiten Risse (biologisch). So entsteht feines Material, in dem sich organische Substanz anreichert.",
+     "kriterien": [
+      "Ich habe ein Beispiel für physikalische Verwitterung.",
+      "Ich habe ein Beispiel für chemische Verwitterung.",
+      "Ich habe ein Beispiel für biologische Verwitterung."
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "**Jetzt dein Heft:** Übernimm dieses Tafelbild."
+    },
+    {
+     "typ": "tafelbild",
+     "titel": "Verwitterung",
+     "ueberschrift": "Aus Gestein wird Boden",
+     "aeste": [
+      "physika-\nlisch\nzerkleinern\nFrost, Salz,\nSonne",
+      "chemisch\nlösen und\numwandeln\nWasser,\nSäuren",
+      "biologisch\ndurch\nLebewesen\nWurzeln,\nFlechten"
+     ],
+     "fuss": "Die Arten wirken zusammen.",
+     "beschriftung": "Tafelbild: bitte ins Heft übernehmen"
+    },
+    {
+     "typ": "abhaken",
+     "titel": "Tafelbild übernommen?",
+     "punkte": [
+      "Ich habe das Tafelbild in mein Heft geschrieben oder gezeichnet."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 5 · Humus · ca. 12 Min.",
+   "titel": "Organische Substanz",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Zur **organischen Substanz** gehören rund 85 % abgestorbene Substanz, etwa 9 % lebende Wurzeln und etwa 6 % Bodenlebewesen (**Edaphon**). Die abgestorbene, umgewandelte Substanz heißt **Humus**. Ackerböden enthalten meist nur wenige Prozent davon."
+    },
+    {
+     "typ": "bild",
+     "datei": "boden/humus.svg",
+     "alt": "Abgestorbene Substanz wird mineralisiert oder humifiziert"
+    },
+    {
+     "typ": "text",
+     "text": "- **Mineralisierung:** Bodenlebewesen bauen die Substanz zu CO₂, Wasser und Nährstoffen ab.\n- **Humifizierung:** Aus Abbauprodukten entstehen neue, dunkle **Huminstoffe**.\n- **Nährhumus:** leicht abbaubar, Futter für das Bodenleben, liefert Nährstoffe.\n- **Dauerhumus:** sehr stabil, speichert Wasser und Nährstoffe, stabilisiert Krümel."
+    },
+    {
+     "typ": "tabelle",
+     "kopf": [
+      "Humusform",
+      "Merkmal"
+     ],
+     "zeilen": [
+      [
+       "**Mull**",
+       "rascher Abbau, viel Bodenleben (v. a. Regenwürmer), gut in den Mineralboden gemischt"
+      ],
+      [
+       "**Moder**",
+       "Abbau gehemmt, Streu bleibt teilweise liegen"
+      ],
+      [
+       "**Rohhumus**",
+       "Abbau sehr langsam, dicke saure Auflage, oft unter Nadelwald"
+      ]
+     ]
+    },
+    {
+     "typ": "lueckentext",
+     "titel": "Humus",
+     "text": "Beim Abbau zu CO₂, Wasser und Nährstoffen spricht man von {{Mineralisierung}}. Entstehen neue dunkle Stoffe, nennt man das {{Humifizierung}}. Leicht abbaubar ist der {{Nährhumus}}, sehr stabil der {{Dauerhumus}}. Unter Nadelwald findet man oft {{Rohhumus}}."
+    },
+    {
+     "typ": "mc",
+     "frage": "Welche Bedingung fördert die biologische Aktivität?",
+     "optionen": [
+      "staunasser, kalter Boden",
+      "warmer, feuchter, durchlüfteter Boden mit passendem pH-Wert",
+      "sehr trockener, saurer Boden"
+     ],
+     "richtig": 1,
+     "erklaerung": "Die Bodenlebewesen brauchen Wärme, Wasser, Sauerstoff und Nahrung."
+    },
+    {
+     "typ": "text",
+     "text": "**Jetzt dein Heft:** Übernimm dieses Tafelbild."
+    },
+    {
+     "typ": "tafelbild",
+     "titel": "Organische Substanz",
+     "ueberschrift": "Abbau durch Bodenleben",
+     "aeste": [
+      "Minerali-\nsierung\n→ CO₂, H₂O,\nNährstoffe",
+      "Humifi-\nzierung\n→ Humin-\nstoffe"
+     ],
+     "fuss": "Wärme, Wasser, Luft und passender pH fördern den Abbau.",
+     "beschriftung": "Tafelbild: bitte ins Heft übernehmen",
+     "zweig2": {
+      "ueberschrift": "Humus",
+      "aeste": [
+       "Nährhumus\nschnell\nabbaubar,\nNahrung",
+       "Dauerhumus\nstabil,\nSpeicher"
+      ]
+     }
+    },
+    {
+     "typ": "abhaken",
+     "titel": "Tafelbild übernommen?",
+     "punkte": [
+      "Ich habe das Tafelbild in mein Heft geschrieben oder gezeichnet."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 6 · Humusbilanz · ca. 13 Min.",
+   "titel": "Anbau bewerten: die Humusbilanz",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Manche Kulturen **zehren** Humus, andere **mehren** ihn. Die **Humusbilanz** rechnet beides gegeneinander (Einheit: kg Humus-Kohlenstoff je Hektar und Jahr)."
+    },
+    {
+     "typ": "tabelle",
+     "kopf": [
+      "Kultur / Maßnahme",
+      "Wert (kg Humus-C je ha)"
+     ],
+     "zeilen": [
+      [
+       "Zuckerrübe",
+       "−760"
+      ],
+      [
+       "Silomais, Körnermais",
+       "−560"
+      ],
+      [
+       "Getreide, Raps",
+       "−280"
+      ],
+      [
+       "Winterzwischenfrucht",
+       "+120"
+      ],
+      [
+       "Klee, Kleegras (je Anbaujahr)",
+       "+600"
+      ],
+      [
+       "Stroh bleibt auf dem Feld (je Tonne)",
+       "+100"
+      ]
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "Richtwerte nach der VDLUFA-Methode (untere Werte), gerundet für den Unterricht."
+    },
+    {
+     "typ": "tabelle",
+     "kopf": [
+      "Saldo im Mittel je Jahr",
+      "Bewertung"
+     ],
+     "zeilen": [
+      [
+       "unter −75",
+       "zu niedrig: Humus wird abgebaut"
+      ],
+      [
+       "−75 bis +100",
+       "**optimal**"
+      ],
+      [
+       "über +100",
+       "hoch; bei sehr großen Überschüssen Gefahr von Nährstoffverlusten"
+      ]
+     ]
+    },
+    {
+     "typ": "situation",
+     "label": "Betrieb A",
+     "text": "Fruchtfolge über 3 Jahre: Silomais, Winterweizen, Winterraps. Das gesamte Stroh wird abgefahren, keine organische Düngung."
+    },
+    {
+     "typ": "zahlen",
+     "titel": "Betrieb A berechnen",
+     "text": "Addiere die drei Werte und teile durch die Zahl der Jahre.",
+     "felder": [
+      {
+       "label": "Summe in 3 Jahren",
+       "soll": -1120,
+       "einheit": "kg",
+       "tol": 0
+      },
+      {
+       "label": "Saldo je Jahr (gerundet)",
+       "soll": -373,
+       "einheit": "kg",
+       "tol": 0
+      }
+     ],
+     "erklaerung": "−560 − 280 − 280 = −1120; geteilt durch 3 ≈ −373. Das ist deutlich zu niedrig."
+    },
+    {
+     "typ": "situation",
+     "label": "Betrieb B",
+     "text": "Fruchtfolge über 3 Jahre: Kleegras, Winterweizen (5 t Stroh bleiben auf dem Feld), Silomais mit Winterzwischenfrucht davor."
+    },
+    {
+     "typ": "zahlen",
+     "titel": "Betrieb B berechnen",
+     "text": "Denke an Stroh und Zwischenfrucht.",
+     "felder": [
+      {
+       "label": "Summe in 3 Jahren",
+       "soll": 380,
+       "einheit": "kg",
+       "tol": 0
+      },
+      {
+       "label": "Saldo je Jahr (gerundet)",
+       "soll": 127,
+       "einheit": "kg",
+       "tol": 0
+      }
+     ],
+     "erklaerung": "+600 − 280 + 500 − 560 + 120 = +380; je Jahr ≈ +127. Der Humusvorrat wird gut versorgt."
+    },
+    {
+     "typ": "frei",
+     "frage": "Bewerte die beiden Anbaukonzepte und mache Betrieb A zwei Verbesserungsvorschläge.",
+     "hinweis": "Antworte in ganzen Sätzen.",
+     "muster": "Betrieb A hat mit etwa −373 kg je Jahr eine zu niedrige Bilanz: Der Humus nimmt ab, der Boden speichert schlechter Wasser und Nährstoffe und verschlämmt leichter. Betrieb B liegt mit etwa +127 kg leicht über dem optimalen Bereich und versorgt den Boden gut. Betrieb A kann Stroh auf dem Feld lassen, Zwischenfrüchte anbauen, Kleegras in die Fruchtfolge aufnehmen oder Mist, Gülle oder Kompost ausbringen.",
+     "kriterien": [
+      "Ich habe beide Salden bewertet.",
+      "Ich habe eine Folge für den Boden genannt.",
+      "Ich habe zwei passende Vorschläge gemacht."
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "**Jetzt dein Heft:** Übernimm dieses Tafelbild."
+    },
+    {
+     "typ": "tafelbild",
+     "titel": "Humusbilanz",
+     "ueberschrift": "Zehren oder mehren?",
+     "aeste": [
+      "zehrend (−)\nZuckerrübe,\nMais,\nGetreide",
+      "mehrend (+)\nKleegras,\nZwischen-\nfrucht, Stroh,\nMist"
+     ],
+     "fuss": "Ziel: ausgeglichene Bilanz (−75 bis +100 kg C je ha und Jahr)",
+     "beschriftung": "Tafelbild: bitte ins Heft übernehmen"
+    },
+    {
+     "typ": "abhaken",
+     "titel": "Tafelbild übernommen?",
+     "punkte": [
+      "Ich habe das Tafelbild in mein Heft geschrieben oder gezeichnet."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 7 · Abschluss · ca. 5 Min.",
+   "titel": "Teste dich",
+   "bloecke": [
+    {
+     "typ": "kprim",
+     "stamm": "Bodenentstehung: Richtig oder falsch?",
+     "aussagen": [
+      {
+       "text": "Gneis ist ein Metamorphit.",
+       "richtig": true,
+       "erklaerung": "Gneis entsteht durch Umwandlung."
+      },
+      {
+       "text": "Quarz ist ein sekundäres Mineral.",
+       "richtig": false,
+       "erklaerung": "Quarz ist ein primäres Mineral."
+      },
+      {
+       "text": "Frostsprengung verändert die chemische Zusammensetzung.",
+       "richtig": false,
+       "erklaerung": "Sie zerkleinert nur."
+      },
+      {
+       "text": "Dauerhumus verbessert die Speicherfähigkeit des Bodens.",
+       "richtig": true,
+       "erklaerung": "Er speichert Wasser und Nährstoffe."
+      }
+     ]
+    },
+    {
+     "typ": "reihenfolge",
+     "titel": "Vom Fels zum fruchtbaren Boden",
+     "hinweis": "Bringe die Schritte der Bodenentstehung in die richtige Reihenfolge.",
+     "absaetze": [
+      "Fels liegt an der Oberfläche.",
+      "Verwitterung zerkleinert und verändert das Gestein.",
+      "Erste Pflanzen und Kleinlebewesen siedeln sich an.",
+      "Abgestorbene Reste werden zu Humus umgewandelt.",
+      "Es bilden sich deutlich unterscheidbare Bodenschichten (Horizonte)."
+     ],
+     "okText": "✓ Richtig! So entsteht Boden über sehr lange Zeit.",
+     "noText": "Noch nicht ganz. Verschiebe die rot markierten Schritte und prüfe erneut.",
+     "loesungText": "So sieht die richtige Reihenfolge aus."
+    }
+   ]
+  }
+ ]
+}

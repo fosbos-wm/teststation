@@ -146,6 +146,27 @@ textarea{width:100%;min-height:130px}
 .tafel .fuss{margin-top:16px;padding-top:0;border:0;color:#f3f1e7;font-weight:700;font-size:clamp(.85rem,2.9vw,1.05rem)}
 .tafel .fuss:before{content:"\2192  "}
 .tafel .zl2{margin-top:12px;font-size:clamp(.8rem,2.7vw,1rem);color:#d9e4dd}
+
+/* ---- Bodenkunde: Bilder, Tabellen, Bodenartendreieck, Fingerprobe ---- */
+.bild{margin:14px 0;text-align:center}
+.bild img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:12px;background:#fff}
+.bild figcaption{font-size:.85rem;color:var(--muted);margin-top:4px}
+.tabwrap{overflow-x:auto;margin:12px 0}
+table.tab{border-collapse:collapse;width:100%;background:#fff;font-size:.93rem}
+.tab th,.tab td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+.tab th{background:#eef5fb}
+input.zahl{font:inherit;color:inherit;width:90px;border:1.5px solid var(--line);border-radius:9px;padding:5px 8px;background:#fff}
+svg.dreieck{display:block;width:100%;height:auto;max-width:640px;margin:8px auto;touch-action:manipulation}
+.regler{flex:1;min-width:160px;font-size:.92rem}
+.regler input{display:block;width:100%}
+.barow{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:8px 0;border-bottom:1px solid #eef2f5}
+.fp b{display:inline;text-decoration:none;margin:0}
+.fp-frage>b:first-child{display:block}
+.dwrap{overflow-x:auto}
+@media(max-width:560px){.dwrap svg.dreieck{min-width:520px}.tab{font-size:.82rem}.tab th,.tab td{padding:5px 6px}}
+.fp-alt{font-size:.9rem;color:var(--muted);padding:2px 0}
+.fp-frage{background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:10px;padding:10px 12px;margin:6px 0}
+.fp-erg{background:#eef5fb;border-radius:10px;padding:10px 12px;margin:6px 0}
 </style>
 </head>
 <body>
@@ -442,16 +463,16 @@ function taskReihenfolge(t,key){
       var richtig=order.filter(function(o,i){return o.soll===i;}).length;
       if(richtig===order.length){
         fertig=true;zeichne(true);check.disabled=true;
-        fb.className='fb ok';fb.textContent='✓ Richtig! So ist der Fachaufsatz aufgebaut. Auf der nächsten Seite siehst du, welche Bausteine dahinterstecken.';
+        fb.className='fb ok';fb.textContent=t.okText||'✓ Richtig! So ist der Fachaufsatz aufgebaut. Auf der nächsten Seite siehst du, welche Bausteine dahinterstecken.';
         finish(true);return;
       }
       fehlversuche++;zeichne(true);
       fb.className='fb no';
-      fb.textContent='Noch nicht ganz: '+richtig+' von '+order.length+' Absätzen stehen an der richtigen Stelle. Überlege noch einmal grundlegend, wie ein Fachaufsatz zu diesem Thema aufgebaut sein sollte: Was braucht der Leser zuerst, und was baut worauf auf? Verschiebe die rot markierten Absätze und prüfe erneut.';
+      fb.textContent=t.noText||'Noch nicht ganz: '+richtig+' von '+order.length+' Absätzen stehen an der richtigen Stelle. Überlege noch einmal grundlegend, wie ein Fachaufsatz zu diesem Thema aufgebaut sein sollte: Was braucht der Leser zuerst, und was baut worauf auf? Verschiebe die rot markierten Absätze und prüfe erneut.';
       if(fehlversuche>=2&&!tools.querySelector('.los')){
         tools.append(h('button',{class:'btn ghost small los',type:'button',onclick:function(){
           order=items.slice();fertig=true;zeichne(true);check.disabled=true;
-          fb.className='fb info';fb.textContent='So sieht die richtige Reihenfolge aus. Schau dir an, warum jeder Absatz an seiner Stelle steht, die Auflösung auf der nächsten Seite hilft dir dabei.';
+          fb.className='fb info';fb.textContent=t.loesungText||'So sieht die richtige Reihenfolge aus. Schau dir an, warum jeder Absatz an seiner Stelle steht, die Auflösung auf der nächsten Seite hilft dir dabei.';
           finish(false);
         }},'Lösung anzeigen'));
       }
@@ -581,7 +602,7 @@ function tafelAeste(ae){
     var tr=document.createElementNS(svgNS,'polygon');
     tr.setAttribute('points',(x-5)+',28 '+(x+5)+',28 '+x+',40');tr.setAttribute('fill','#f3f1e7');svg.append(tr);
   }
-  return[svg,h('div',{class:'aeste'},ae.map(function(a){return h('div',null,a);}))];
+  return[svg,h('div',{class:'aeste',style:'grid-template-columns:repeat('+n+',1fr)'},ae.map(function(a){return h('div',null,a);}))];
 }
 function bTafel(b){
   var ae=b.aeste||[],z=b.zweig2||null;
@@ -601,6 +622,243 @@ function bTafel(b){
   return out;
 }
 var BLOECKE={tafelbild:bTafel,text:bText,merke:bMerke,zitat:bZitat,situation:bSituation,notizen:bNotizen,schema:bSchema,fussnote:bFuss,aufbau:bAufbau};
+
+/* ---------- Bildblock und Tabelle ---------- */
+BLOECKE.bild=function(b){
+  var d=String(b.datei||'');
+  if(!/^[a-z0-9-]+(\/[a-z0-9-]+)*\.(svg|png|jpg|webp)$/.test(d))return h('div');
+  return h('figure',{class:'bild'},h('img',{src:'../bilder/'+d,alt:b.alt||''}),b.beschriftung?h('figcaption',null,b.beschriftung):null);
+};
+BLOECKE.tabelle=function(b){
+  return h('div',{class:'tabwrap'},h('table',{class:'tab'},
+    b.kopf?h('thead',null,h('tr',null,b.kopf.map(function(x){return h('th',null,x);}))):null,
+    h('tbody',null,(b.zeilen||[]).map(function(z){return h('tr',null,z.map(function(x){return h('td',null,md(h('span'),x));}));}))));
+};
+
+/* ---------- Rechenaufgabe mit Zahlenfeldern ---------- */
+TYPEN.zahlen=function(t,key){
+  return shell(t,key,function(box,finish){
+    box.append(h('div',{class:'q'},t.titel||'Rechnen'));
+    if(t.text)String(t.text).split('\n\n').forEach(function(p){box.append(para(p));});
+    var felder=(t.felder||[]).map(function(f){
+      var inp=h('input',{type:'text',inputmode:'text',class:'zahl','aria-label':f.label});
+      box.append(h('div',{class:'row'},h('div',{class:'t'},f.label),inp,h('span',null,f.einheit||'')));
+      return{f:f,inp:inp};
+    });
+    var fb=h('div');
+    function lies(v){v=String(v).replace(/\s/g,'').replace(/−/g,'-').replace(/^\+/,'').replace(',','.');return v===''?NaN:Number(v);}
+    var btn=h('button',{class:'btn',type:'button',onclick:function(){
+      if(felder.some(function(x){return isNaN(lies(x.inp.value));})){fb.className='fb info';fb.textContent='Bitte trage in jedes Feld eine Zahl ein (Minus als „-“).';return;}
+      var ok=true;
+      felder.forEach(function(x){var r=Math.abs(lies(x.inp.value)-x.f.soll)<=(x.f.tol||0);x.inp.classList.add(r?'mark-ok':'mark-no');x.inp.disabled=true;if(!r)ok=false;});
+      btn.disabled=true;
+      fb.className='fb '+(ok?'ok':'no');
+      fb.textContent=ok?'✓ Richtig gerechnet.':'✗ Richtig ist: '+felder.map(function(x){return x.f.label+' = '+String(x.f.soll).replace('.',',')+' '+(x.f.einheit||'');}).join(' · ');
+      finish(ok);
+    }},'Überprüfen');
+    box.append(btn,fb);
+  });
+};
+
+/* ---------- Bodenartendreieck (Grenzen nach Bodenkundlicher Kartieranleitung KA5) ---------- */
+/* Kürzel: [Name, Ton von, Ton bis, Schluff von, Schluff bis, Hauptgruppe] – Sand = 100 − Ton − Schluff */
+var BA={
+ Ss:['reiner Sand',0,5,0,10,'S'],Su2:['schwach schluffiger Sand',0,5,10,25,'S'],Sl2:['schwach lehmiger Sand',5,8,10,25,'S'],
+ Su3:['mittel schluffiger Sand',0,8,25,40,'S'],Su4:['stark schluffiger Sand',0,8,40,50,'S'],St2:['schwach toniger Sand',5,17,0,10,'S'],
+ Sl3:['mittel lehmiger Sand',8,12,10,40,'S'],Sl4:['stark lehmiger Sand',12,17,10,40,'L'],Slu:['schluffig-lehmiger Sand',8,17,40,50,'L'],
+ St3:['mittel toniger Sand',17,25,0,15,'L'],Ls4:['stark sandiger Lehm',17,25,15,30,'L'],Ls3:['mittel sandiger Lehm',17,25,30,40,'L'],
+ Ls2:['schwach sandiger Lehm',17,25,40,50,'L'],Lt2:['schwach toniger Lehm',25,35,30,50,'L'],Lts:['sandig-toniger Lehm',25,45,15,30,'L'],
+ Ts4:['stark sandiger Ton',25,35,0,15,'L'],Ts3:['mittel sandiger Ton',35,45,0,15,'L'],
+ Uu:['reiner Schluff',0,8,80,100,'U'],Us:['sandiger Schluff',0,8,50,80,'U'],Ut2:['schwach toniger Schluff',8,12,65,100,'U'],
+ Ut3:['mittel toniger Schluff',12,17,65,100,'U'],Uls:['sandig-lehmiger Schluff',8,17,50,65,'U'],Ut4:['stark toniger Schluff',17,25,65,100,'U'],
+ Lu:['schluffiger Lehm',17,30,50,65,'U'],
+ Lt3:['mittel toniger Lehm',35,45,30,50,'T'],Tu3:['mittel schluffiger Ton',30,45,50,65,'T'],Tu4:['stark schluffiger Ton',25,35,65,100,'T'],
+ Ts2:['schwach sandiger Ton',45,65,0,15,'T'],Tl:['lehmiger Ton',45,65,15,30,'T'],Tu2:['schwach schluffiger Ton',45,65,30,100,'T'],
+ Tt:['reiner Ton',65,101,0,100,'T']
+};
+var BA_GRUPPE={S:['Sande','#f8e3a1'],L:['Lehme','#e9bd8d'],U:['Schluffe','#d5e4bd'],T:['Tone','#cbb5da']};
+var BA_ALT={Ls2:'Lsu',Tu3:'Ltu'};
+function baKlasse(t,u){
+  var k=Object.keys(BA);
+  for(var i=0;i<k.length;i++){var c=BA[k[i]];
+    if(t>=c[1]&&t<c[2]&&u>=c[3]&&(u<c[4]||(c[4]>=100&&u<=100)))return k[i];}
+  return (t===35&&u===65)?'Tu3':'';
+}
+/* An einer Grenzlinie sind beide Nachbarn richtig. */
+function baErlaubt(t,u){
+  var out=[];
+  [[0,0],[-.1,0],[.1,0],[0,-.1],[0,.1]].forEach(function(d){
+    var a=t+d[0],b=u+d[1];if(a<0||b<0||a+b>100.05)return;
+    var k=baKlasse(a,b);if(k&&out.indexOf(k)<0)out.push(k);
+  });
+  return out;
+}
+function baText(k){return k+' – '+BA[k][0];}
+function sv(tag,attrs,text){
+  var el=document.createElementNS('http://www.w3.org/2000/svg',tag);
+  for(var a in attrs)el.setAttribute(a,attrs[a]);
+  if(text!==undefined)el.textContent=text;
+  return el;
+}
+function baXY(t,u){return[50+5*(u+t/2),470-4.3301*t];}
+function baSchneide(p){ /* Rechteck an der Linie Ton+Schluff=100 abschneiden; p = [[t,u],…] */
+  var out=[];
+  p.forEach(function(a,i){
+    var b=p[(i+1)%p.length],fa=a[0]+a[1]-100,fb=b[0]+b[1]-100;
+    if(fa<=0)out.push(a);
+    if(fa*fb<0){var s=fa/(fa-fb);out.push([a[0]+(b[0]-a[0])*s,a[1]+(b[1]-a[1])*s]);}
+  });
+  return out;
+}
+function baDreieck(){
+  var svg=sv('svg',{viewBox:'0 0 600 540',class:'dreieck',role:'img','aria-label':'Bodenartendreieck: unten Prozent Schluff, rechts Prozent Ton, links Prozent Sand'});
+  Object.keys(BA).forEach(function(k){
+    var c=BA[k],hi=Math.min(c[2],100);
+    var p=baSchneide([[c[1],c[3]],[c[1],c[4]],[hi,c[4]],[hi,c[3]]]);
+    if(p.length<3)return;
+    svg.append(sv('polygon',{points:p.map(function(q){return baXY(q[0],q[1]).join(',');}).join(' '),fill:BA_GRUPPE[c[5]][1],stroke:'#5b4a3a','stroke-width':'1'}));
+  });
+  function linie(a,b,attrs){var A=baXY(a[0],a[1]),B=baXY(b[0],b[1]);attrs.x1=A[0];attrs.y1=A[1];attrs.x2=B[0];attrs.y2=B[1];return sv('line',attrs);}
+  function txt(x,y,s,anchor,size,extra){var a={x:x,y:y,'text-anchor':anchor||'middle','font-size':size||14,fill:'#17384f'};for(var k in extra||{})a[k]=extra[k];return sv('text',a,s);}
+  for(var i=10;i<100;i+=10){
+    var g={stroke:'#5b4a3a','stroke-width':'.6','stroke-dasharray':'3 4',opacity:'.55'};
+    svg.append(linie([i,0],[i,100-i],Object.assign({},g)),linie([0,i],[100-i,i],Object.assign({},g)),linie([0,100-i],[100-i,0],Object.assign({},g)));
+  }
+  for(var j=0;j<=100;j+=10){
+    var u=baXY(0,j),t=baXY(j,100-j),s=baXY(100-j,0);
+    svg.append(txt(u[0],u[1]+18,String(j),'middle',13,{fill:'#2f6b3a'}),
+      txt(t[0]+9,t[1]+4,String(j),'start',13,{fill:'#7b3f98'}),
+      txt(s[0]-9,s[1]+4,String(j),'end',13,{fill:'#a4660a'}));
+  }
+  svg.append(txt(300,520,'% Schluff →','middle',16,{fill:'#2f6b3a','font-weight':'700'}),
+    txt(500,230,'% Ton','middle',16,{fill:'#7b3f98','font-weight':'700',transform:'rotate(60 500 230)'}),
+    txt(100,230,'% Sand','middle',16,{fill:'#a4660a','font-weight':'700',transform:'rotate(-60 100 230)'}));
+  Object.keys(BA).forEach(function(k){
+    var c=BA[k],tm=(c[1]+Math.min(c[2],100))/2,um=(c[3]+Math.min(c[4],100-tm))/2;
+    if(k==='Tt'){tm=77;um=11;}if(k==='Uu'){tm=3.5;um=88;}if(k==='Tu2'){tm=52;um=39;}if(k==='Tu3'){tm=37;um=56;}
+    if(k==='Tu4'){tm=29;um=68.5;}if(k==='Ut2'){tm=10;um=76;}if(k==='Ut3'){tm=14.5;um=74;}if(k==='Ut4'){tm=21;um=71;}
+    var m=baXY(tm,um),klein=(c[2]-c[1])<6;
+    svg.append(txt(m[0],m[1]+4,k,'middle',klein?10:13,{'font-weight':'700'}));
+  });
+  var marke=sv('g',{});svg.append(marke);
+  svg.zeige=function(t,u){
+    marke.replaceChildren(
+      linie([t,u],[t,100-t],{stroke:'#7b3f98','stroke-width':'3'}),
+      linie([t,u],[100-(100-t-u),0],{stroke:'#a4660a','stroke-width':'3'}),
+      linie([t,u],[0,u],{stroke:'#2f6b3a','stroke-width':'3'}));
+    var p=baXY(t,u);marke.append(sv('circle',{cx:p[0],cy:p[1],r:7,fill:'#c0392b',stroke:'#fff','stroke-width':'2'}));
+  };
+  return svg;
+}
+function baLegende(){return h('div',{class:'legende'},Object.keys(BA_GRUPPE).map(function(g){return h('span',{style:'background:'+BA_GRUPPE[g][1]},BA_GRUPPE[g][0]);}));}
+BLOECKE.dreieck=function(b){
+  var svg=baDreieck(),T=20,U=45;
+  var rt=h('input',{type:'range',min:'0',max:'100',step:'1','aria-label':'Tongehalt in Prozent'}),
+      ru=h('input',{type:'range',min:'0',max:'100',step:'1','aria-label':'Schluffgehalt in Prozent'});
+  var vt=h('b'),vu=h('b'),vs=h('b'),erg=h('div',{class:'fb info','aria-live':'polite'});
+  function zeichne(){
+    rt.value=T;ru.value=U;vt.textContent=T+' %';vu.textContent=U+' %';vs.textContent=(100-T-U)+' %';
+    svg.zeige(T,U);
+    var k=baKlasse(T,U);
+    erg.textContent=k?'Bodenart: '+baText(k)+' (Hauptgruppe '+BA_GRUPPE[BA[k][5]][0]+(BA_ALT[k]?', auf manchen Arbeitsblättern „'+BA_ALT[k]+'“':'')+')'+(baErlaubt(T,U).length>1?' · Der Punkt liegt auf einer Grenzlinie.':''):'';
+  }
+  rt.addEventListener('input',function(){T=+rt.value;if(T+U>100)U=100-T;zeichne();});
+  ru.addEventListener('input',function(){U=+ru.value;if(T+U>100)T=100-U;zeichne();});
+  svg.addEventListener('click',function(ev){
+    var r=svg.getBoundingClientRect(),x=(ev.clientX-r.left)*600/r.width,y=(ev.clientY-r.top)*540/r.height;
+    var t=Math.round((470-y)/4.3301),u=Math.round((x-50)/5-t/2);
+    if(t<0||u<0||t+u>100)return;T=t;U=u;zeichne();
+  });
+  zeichne();
+  return h('div',{class:'card'},h('div',{class:'q'},b.titel||'Probiere das Bodenartendreieck aus'),
+    h('div',{class:'sub'},'Verschiebe die Regler oder tippe in das Dreieck.'),
+    h('div',{class:'row'},h('div',{class:'regler',style:'color:#7b3f98'},'Ton ',vt,rt),h('div',{class:'regler',style:'color:#2f6b3a'},'Schluff ',vu,ru),h('div',{class:'regler',style:'color:#a4660a'},'Sand ',vs,h('small',null,' = Rest auf 100 %'))),
+    h('div',{class:'dwrap'},svg),erg,baLegende());
+};
+TYPEN.dreieckaufgabe=function(t,key){
+  return shell(t,key,function(box,finish){
+    box.append(h('div',{class:'q'},t.titel||'Bodenart bestimmen'),h('div',{class:'sub'},'Berechne den fehlenden Anteil (zusammen 100 %), suche den Schnittpunkt im Dreieck und wähle die Bodenart. Lies zuerst selbst ab, ohne das Regler-Dreieck zu benutzen.'),h('div',{class:'dwrap'},baDreieck()),baLegende());
+    var namen={s:'Sand',u:'Schluff',t:'Ton'};
+    var rows=(t.zeilen||[]).map(function(z,i){
+      var fehlt=['s','u','t'].filter(function(k){return z[k]===null||z[k]===undefined;})[0];
+      var voll={s:z.s,u:z.u,t:z.t};voll[fehlt]=100-['s','u','t'].reduce(function(a,k){return a+(k===fehlt?0:z[k]);},0);
+      var inp=h('input',{type:'text',inputmode:'numeric',class:'zahl','aria-label':'Anteil '+namen[fehlt]+' in Zeile '+(i+1)});
+      var sel=h('select',{'aria-label':'Bodenart in Zeile '+(i+1)},h('option',{value:''},'– Bodenart –'),Object.keys(BA).map(function(k){return h('option',{value:k},baText(k));}));
+      var angabe=['s','u','t'].filter(function(k){return k!==fehlt;}).map(function(k){return namen[k]+' '+z[k]+' %';}).join(', ');
+      box.append(h('div',{class:'barow'},h('b',null,(i+1)+') '+angabe),h('span',null,namen[fehlt]+': ',inp,' %'),sel));
+      return{voll:voll,fehlt:fehlt,inp:inp,sel:sel};
+    });
+    var fb=h('div');
+    var btn=h('button',{class:'btn',type:'button',onclick:function(){
+      if(rows.some(function(r){return !r.inp.value.trim()||!r.sel.value;})){fb.className='fb info';fb.textContent='Bitte fülle alle Zeilen aus.';return;}
+      var ok=true,loes=[];
+      rows.forEach(function(r,i){
+        var a=Number(r.inp.value.replace('%','').replace(',','.'))===r.voll[r.fehlt],erlaubt=baErlaubt(r.voll.t,r.voll.u),b=erlaubt.indexOf(r.sel.value)>=0;
+        r.inp.classList.add(a?'mark-ok':'mark-no');r.sel.classList.add(b?'mark-ok':'mark-no');r.inp.disabled=true;r.sel.disabled=true;
+        if(!a||!b){ok=false;loes.push((i+1)+') '+namen[r.fehlt]+' '+r.voll[r.fehlt]+' %, '+erlaubt.map(baText).join(' oder '));}
+      });
+      btn.disabled=true;
+      fb.className='fb '+(ok?'ok':'no');
+      fb.textContent=ok?'✓ Alle Zeilen stimmen.':'✗ Richtig wäre: '+loes.join(' · ');
+      finish(ok);
+    }},'Überprüfen');
+    box.append(btn,fb);
+  });
+};
+
+/* ---------- Fingerprobe als Entscheidungsweg ---------- */
+var FP={
+ a:{test:'1. Formprobe',frage:'Nimm eine feuchte Bodenprobe und knete sie. Lässt sie sich formen?',o:[['ja, formbar (eher lehmiger Boden)','b'],['nein, nicht formbar (eher sandiger Boden)','f']]},
+ b:{test:'2. Rollprobe',frage:'Rolle die Probe zwischen den Handflächen aus. Lässt sie sich bleistiftdick ausrollen?',o:[['ja','c'],['nein (weiter wie beim sandigen Boden)','f']]},
+ c:{test:'3. Halbe Bleistiftstärke',frage:'Lässt sie sich auf halbe Bleistiftstärke ausrollen?',o:[['ja','d'],['nein','=stark sandiger Lehm']]},
+ d:{test:'4. Hörprobe',frage:'Reibe die Probe nah am Ohr zwischen Daumen und Zeigefinger. Was hörst du?',o:[['starkes Knirschen','=sandiger Lehm'],['schwaches oder kein Knirschen','e']]},
+ e:{test:'5. Glanzprobe',frage:'Sieh dir die Oberfläche der Reibfläche an. Wie sieht sie aus?',o:[['glänzend','=Ton'],['stumpf (matt)','=Lehm']]},
+ f:{test:'Bindigkeit',frage:'Ist die Probe bindig, haften die Teilchen also aneinander?',o:[['ja, bindig','=lehmiger Sand'],['nein, nicht bindig','g']]},
+ g:{test:'Handlinienprobe',frage:'Bleibt feines Material in den Handlinien haften?',o:[['ja','=lehmiger Sand'],['nein','=Sand']]}
+};
+function fpWeg(onEnde){
+  var box=h('div',{class:'fp'}),weg=[],pos='a',aus=false;
+  function draw(){
+    box.replaceChildren();
+    weg.forEach(function(w){box.append(h('div',{class:'fp-alt'},h('b',null,FP[w.k].test+': '),w.antwort));});
+    if(pos.charAt(0)==='='){box.append(h('div',{class:'fp-erg'},'Ergebnis: ',h('b',null,pos.slice(1))));}
+    else{
+      var n=FP[pos];
+      box.append(h('div',{class:'fp-frage'},h('b',null,n.test),h('div',null,n.frage),h('div',{class:'row'},n.o.map(function(o){
+        return h('button',{class:'btn ghost small',type:'button',onclick:function(){weg.push({k:pos,antwort:o[0]});pos=o[1];draw();if(pos.charAt(0)==='='&&onEnde)onEnde(pos.slice(1));}},o[0]);
+      }))));
+    }
+    if(weg.length&&!aus)box.append(h('button',{class:'btn ghost small',type:'button',onclick:function(){weg=[];pos='a';draw();if(onEnde)onEnde('');}},'↺ Von vorne'));
+  }
+  box.sperre=function(){aus=true;draw();box.querySelectorAll('button').forEach(function(x){x.disabled=true;});};
+  draw();
+  return box;
+}
+BLOECKE.fingerprobe=function(b){
+  return h('div',{class:'card'},h('div',{class:'q'},b.titel||'Fingerprobe: Schritt für Schritt'),h('div',{class:'sub'},b.hinweis||'Beantworte die Fragen. So kommst du zur Bodenart.'),fpWeg());
+};
+TYPEN.fingeraufgabe=function(t,key){
+  return shell(t,key,function(box,finish){
+    box.append(h('div',{class:'q'},t.titel||'Bodenproben bestimmen'),h('div',{class:'sub'},'Lies, was du beim Prüfen bemerkst, und gehe den Entscheidungsweg für jede Probe durch.'));
+    var proben=(t.proben||[]).map(function(p){
+      var o={p:p,erg:''};
+      o.weg=fpWeg(function(e){o.erg=e;});
+      o.fb=h('div');
+      box.append(h('div',{class:'aufgabe'},h('b',null,p.name),h('div',null,p.beschreibung),o.weg,o.fb));
+      return o;
+    });
+    var fb=h('div');
+    var btn=h('button',{class:'btn',type:'button',onclick:function(){
+      if(proben.some(function(o){return !o.erg;})){fb.className='fb info';fb.textContent='Bitte bestimme zuerst jede Probe bis zum Ergebnis.';return;}
+      var n=0;
+      proben.forEach(function(o){var r=o.erg===o.p.ziel;if(r)n++;o.weg.sperre();o.fb.className='fb '+(r?'ok':'no');o.fb.textContent=r?'✓ Richtig: '+o.p.ziel+'.':'✗ Richtig ist: '+o.p.ziel+'.';});
+      btn.disabled=true;
+      fb.className='fb '+(n===proben.length?'ok':'no');fb.textContent=n+' von '+proben.length+' Proben richtig bestimmt.';
+      finish(n===proben.length);
+    }},'Überprüfen');
+    box.append(btn,fb);
+  });
+};
 // Ältere Dateien (text/merke/aufgaben je Abschnitt) laufen weiter.
 function blocksOf(s){
   if(Array.isArray(s.bloecke))return s.bloecke;

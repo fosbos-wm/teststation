@@ -1,0 +1,593 @@
+{
+ "titel": "Bodenaufbau und Bodengefüge",
+ "einleitung": "Du arbeitest **allein** und in deinem Tempo, plane etwa **70 Minuten** ein. Lege dein Heft bereit: Am Ende jedes Themenblocks übernimmst du ein kurzes Tafelbild. Deine Antworten werden nicht gespeichert, bearbeite den Kurs deshalb in einem Zug.",
+ "abschnitte": [
+  {
+   "kicker": "Seite 1 · Korngrößen · ca. 9 Min.",
+   "titel": "Das Bodengerüst",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Die mineralischen Teilchen bilden das **Bodengerüst**. Alles über 2 mm heißt **Bodenskelett**, alles darunter **Feinboden**. Der Feinboden besteht aus **Sand (S)**, **Schluff (U)** und **Ton (T)**. Eine Mischung aus allen drei in nennenswerten Anteilen heißt **Lehm (L)**."
+    },
+    {
+     "typ": "bild",
+     "datei": "boden/korngroessen.svg",
+     "alt": "Größenvergleich Sand, Schluff und Ton"
+    },
+    {
+     "typ": "merke",
+     "text": "Je **kleiner** die Teilchen, desto **größer** ist die gesamte Oberfläche je Gramm Boden. An Oberflächen werden Wasser und Nährstoffe festgehalten. Tonboden hat je Gramm ein Vielfaches der Oberfläche von Sandboden."
+    },
+    {
+     "typ": "lueckentext",
+     "titel": "Korngrößen",
+     "text": "Teilchen über 2 mm bilden das {{Bodenskelett}}. Zwischen 2 und 0,063 mm liegt der {{Sand}}, darunter der {{Schluff}}. Teilchen unter 0,002 mm sind {{Ton}}."
+    },
+    {
+     "typ": "mc",
+     "frage": "Welcher Boden hat je Gramm die größte Oberfläche?",
+     "optionen": [
+      "Sandboden",
+      "Schluffboden",
+      "Tonboden"
+     ],
+     "richtig": 2,
+     "erklaerung": "Die kleinsten Teilchen ergeben zusammen die größte Oberfläche."
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 2 · Eigenschaften · ca. 11 Min.",
+   "titel": "Was Sand, Schluff und Ton können",
+   "bloecke": [
+    {
+     "typ": "tabelle",
+     "kopf": [
+      "Eigenschaft",
+      "Sand (leicht)",
+      "Schluff / Lehm (mittel)",
+      "Ton (schwer)"
+     ],
+     "zeilen": [
+      [
+       "Wasser",
+       "versickert rasch",
+       "gut speicherfähig",
+       "viel, aber oft fest gebunden; Staunässe"
+      ],
+      [
+       "Luft",
+       "gut durchlüftet",
+       "mittel",
+       "schlecht durchlüftet"
+      ],
+      [
+       "Nährstoffe",
+       "wenig, Auswaschung",
+       "gut",
+       "hoch"
+      ],
+      [
+       "Wärme",
+       "erwärmt sich schnell",
+       "mittel",
+       "erwärmt sich langsam („kalter Boden“)"
+      ],
+      [
+       "Bearbeitung",
+       "leicht",
+       "gut, wenn nicht zu nass",
+       "schwer"
+      ],
+      [
+       "Gefahren",
+       "Winderosion, Versauerung, rascher Humusabbau",
+       "Verschlämmung, Wassererosion, Verdichtung (v. a. Schluff)",
+       "Verdichtung, Staunässe"
+      ]
+     ]
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Welcher Boden ist gemeint?",
+     "kategorien": [
+      {
+       "name": "Sand",
+       "items": [
+        "trocknet im Sommer schnell aus",
+        "Wind trägt ihn leicht fort",
+        "im Frühjahr früh warm"
+       ]
+      },
+      {
+       "name": "Schluff",
+       "items": [
+        "verschlämmt nach Starkregen leicht",
+        "wird bei Regen vom Hang gespült"
+       ]
+      },
+      {
+       "name": "Ton",
+       "items": [
+        "bildet bei Trockenheit tiefe Risse",
+        "schwer zu pflügen, schmiert bei Nässe",
+        "hält sehr viele Nährstoffe"
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "frei",
+     "frage": "Ein Gemüsebetrieb will sehr früh im Jahr säen. Welcher Boden eignet sich dafür und welchen Nachteil muss er beachten?",
+     "hinweis": "Antworte in ganzen Sätzen.",
+     "muster": "Ein sandiger Boden erwärmt sich im Frühjahr schnell, ist gut durchlüftet und leicht zu bearbeiten, daher eignet er sich für frühe Saaten. Nachteil: Er speichert wenig Wasser und Nährstoffe. Der Betrieb muss bewässern, Nährstoffe in kleinen Gaben düngen und für Humus sorgen.",
+     "kriterien": [
+      "Ich habe den Sandboden gewählt und begründet.",
+      "Ich habe einen Nachteil genannt.",
+      "Ich habe eine Maßnahme dazu genannt."
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "**Jetzt dein Heft:** Übernimm dieses Tafelbild."
+    },
+    {
+     "typ": "tafelbild",
+     "titel": "Korngrößen",
+     "ueberschrift": "Feinboden unter 2 mm",
+     "aeste": [
+      "Sand\n2 – 0,063 mm\nluftig, warm,\nwenig\nSpeicher",
+      "Schluff\n0,063 –\n0,002 mm\nverschlämmt\nleicht",
+      "Ton\nunter\n0,002 mm\nspeichert\nviel, schwer,\nkalt"
+     ],
+     "fuss": "Je kleiner die Teilchen, desto größer die Oberfläche. Lehm = Gemisch.",
+     "beschriftung": "Tafelbild: bitte ins Heft übernehmen"
+    },
+    {
+     "typ": "abhaken",
+     "titel": "Tafelbild übernommen?",
+     "punkte": [
+      "Ich habe das Tafelbild in mein Heft geschrieben oder gezeichnet."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 3 · Fingerprobe · ca. 14 Min.",
+   "titel": "Bodenart im Gelände bestimmen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Im Labor trennt man die Korngrößen genau. Einen ersten Eindruck liefert die **Abschlämmprobe**: Boden mit Wasser in einem Glas schütteln und stehen lassen."
+    },
+    {
+     "typ": "bild",
+     "datei": "boden/abschlaemmprobe.svg",
+     "alt": "Glas mit abgesetzten Schichten Sand, Schluff und Ton"
+    },
+    {
+     "typ": "text",
+     "text": "Im Gelände nutzt man die **Fingerprobe** mit einer **feuchten** Probe:"
+    },
+    {
+     "typ": "bild",
+     "datei": "boden/fingerprobe-griffe.svg",
+     "alt": "Vier Handgriffe: formen, ausrollen, hören, Glanz prüfen"
+    },
+    {
+     "typ": "fingerprobe",
+     "titel": "Probiere den Entscheidungsweg aus"
+    },
+    {
+     "typ": "merke",
+     "text": "Wenn möglich, mache die Fingerprobe auch mit echtem Boden: etwa walnussgroße Probe nehmen, anfeuchten, Steine und Wurzeln entfernen.",
+     "label": "Praxis-Tipp"
+    },
+    {
+     "typ": "fingeraufgabe",
+     "titel": "Drei Proben aus der Praxis",
+     "proben": [
+      {
+       "name": "Probe A",
+       "beschreibung": "Die Probe lässt sich nicht formen und zerfällt. Sie klebt nicht zusammen, und in den Handlinien bleibt nichts haften.",
+       "ziel": "Sand"
+      },
+      {
+       "name": "Probe B",
+       "beschreibung": "Die Probe ist formbar und lässt sich bis auf halbe Bleistiftstärke ausrollen. Am Ohr hörst du kaum etwas. Die Reibfläche glänzt.",
+       "ziel": "Ton"
+      },
+      {
+       "name": "Probe C",
+       "beschreibung": "Die Probe ist formbar und lässt sich bleistiftdick ausrollen. Beim dünneren Ausrollen bricht sie auseinander.",
+       "ziel": "stark sandiger Lehm"
+      }
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "**Jetzt dein Heft:** Übernimm dieses Tafelbild."
+    },
+    {
+     "typ": "tafelbild",
+     "titel": "Fingerprobe",
+     "ueberschrift": "feuchte Probe prüfen",
+     "aeste": [
+      "formen\nnicht\nformbar:\neher sandig",
+      "ausrollen\nhalbe Stift-\nstärke nein:\nstark sand.\nLehm",
+      "hören\nstarkes\nKnirschen:\nsandiger\nLehm",
+      "Glanz\nglänzend:\nTon\nstumpf:\nLehm"
+     ],
+     "fuss": "Sandig: bindig oder haftet → lehmiger Sand, sonst Sand.",
+     "beschriftung": "Tafelbild: bitte ins Heft übernehmen"
+    },
+    {
+     "typ": "abhaken",
+     "titel": "Tafelbild übernommen?",
+     "punkte": [
+      "Ich habe das Tafelbild in mein Heft geschrieben oder gezeichnet."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 4 · Dreieck · ca. 13 Min.",
+   "titel": "Das Bodenartendreieck",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Liegen die Anteile aus dem Labor vor, liest man die Bodenart im **Bodenartendreieck** ab. Sand + Schluff + Ton ergeben immer **100 %**."
+    },
+    {
+     "typ": "text",
+     "text": "- **waagrechte** Linien: gleicher **Tongehalt**\n- Linien von **links oben nach rechts unten**: gleicher **Sandgehalt**\n- Linien von **links unten nach rechts oben**: gleicher **Schluffgehalt**"
+    },
+    {
+     "typ": "merke",
+     "text": "**Großbuchstabe** = Hauptbestandteil (S Sand, U Schluff, T Ton, L Lehm). **Kleinbuchstabe** = Beimengung (s sandig, u schluffig, t tonig, l lehmig). Die Zahl gibt die Stärke an: 2 schwach, 3 mittel, 4 stark. Beispiel: **Sl2** = schwach lehmiger Sand.",
+     "label": "Kürzel lesen"
+    },
+    {
+     "typ": "dreieck"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Kürzel übersetzen",
+     "paare": [
+      [
+       "Su3",
+       "mittel schluffiger Sand"
+      ],
+      [
+       "Ls4",
+       "stark sandiger Lehm"
+      ],
+      [
+       "Ut2",
+       "schwach toniger Schluff"
+      ],
+      [
+       "Tl",
+       "lehmiger Ton"
+      ],
+      [
+       "Uls",
+       "sandig-lehmiger Schluff"
+      ]
+     ]
+    },
+    {
+     "typ": "dreieckaufgabe",
+     "titel": "Vervollständige die Tabelle",
+     "zeilen": [
+      {
+       "s": 40,
+       "u": 20,
+       "t": null
+      },
+      {
+       "s": null,
+       "u": 10,
+       "t": 70
+      },
+      {
+       "s": 10,
+       "u": 60,
+       "t": null
+      },
+      {
+       "s": null,
+       "u": 75,
+       "t": 5
+      },
+      {
+       "s": 30,
+       "u": null,
+       "t": 30
+      },
+      {
+       "s": null,
+       "u": 45,
+       "t": 20
+      }
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "**Jetzt dein Heft:** Übernimm dieses Tafelbild."
+    },
+    {
+     "typ": "tafelbild",
+     "titel": "Bodenartendreieck",
+     "ueberschrift": "Sand + Schluff + Ton = 100 %",
+     "aeste": [
+      "waagrecht\n= gleicher\nTongehalt",
+      "links oben →\nrechts unten\n= gleicher\nSandgehalt",
+      "links unten →\nrechts oben\n= gleicher\nSchluffgehalt"
+     ],
+     "fuss": "Großbuchstabe = Hauptanteil, Kleinbuchstabe = Beimengung",
+     "beschriftung": "Tafelbild: bitte ins Heft übernehmen"
+    },
+    {
+     "typ": "abhaken",
+     "titel": "Tafelbild übernommen?",
+     "punkte": [
+      "Ich habe das Tafelbild in mein Heft geschrieben oder gezeichnet."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 5 · Profil · ca. 13 Min.",
+   "titel": "Bodenprofil und Bodentypen",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Ein senkrechter Schnitt durch den Boden heißt **Bodenprofil**. Die Schichten heißen **Horizonte**. **A** = Oberboden (mit h: humos), **B** = Unterboden, **C** = Ausgangsgestein."
+    },
+    {
+     "typ": "bild",
+     "datei": "boden/bodenprofil.svg",
+     "alt": "Bodenprofil mit den Horizonten Ah, Bv und C"
+    },
+    {
+     "typ": "text",
+     "text": "Wasser und Bewirtschaftung prägen das Profil:"
+    },
+    {
+     "typ": "text",
+     "text": "- **Stauwasser:** Regenwasser staut sich über einer dichten Schicht (Sw, Sd) → marmorierte Flecken\n- **Grundwasser:** oben rostfleckig (Go), unten dauernd nass und graublau (Gr)\n- **Pflug:** durchmischter, scharf abgegrenzter Pflughorizont (Ap); darunter kann eine verdichtete Pflugsohle entstehen"
+    },
+    {
+     "typ": "bild",
+     "datei": "boden/bodentypen.svg",
+     "alt": "Sechs Bodentypen im Vergleich"
+    },
+    {
+     "typ": "tabelle",
+     "kopf": [
+      "Bodentyp",
+      "Eignung",
+      "mögliche Nutzung"
+     ],
+     "zeilen": [
+      [
+       "Rendzina",
+       "flachgründig, trocken, steinig",
+       "Grünland, Wald, Naturschutzfläche"
+      ],
+      [
+       "Braunerde",
+       "je nach Gestein mittel bis gut",
+       "Acker und Grünland"
+      ],
+      [
+       "Parabraunerde",
+       "meist sehr fruchtbar",
+       "anspruchsvolle Ackerkulturen"
+      ],
+      [
+       "Pseudogley",
+       "zeitweise staunass",
+       "eher Grünland oder Wald"
+      ],
+      [
+       "Gley",
+       "nass durch Grundwasser",
+       "Grünland"
+      ],
+      [
+       "Niedermoor",
+       "nass, trittempfindlich, Kohlenstoffspeicher",
+       "extensives Grünland, Wiedervernässung"
+      ]
+     ]
+    },
+    {
+     "typ": "merke",
+     "text": "Im Alpenvorland um Weilheim prägen Eiszeitablagerungen die Böden: Braunerden und Parabraunerden, in Senken Gleye und Moore. Bei hohen Niederschlägen überwiegt vielerorts Grünland. Flächen mit geringem Ertrag oder hohem Schutzwert eignen sich eher für **Stilllegung** oder extensive Nutzung.",
+     "label": "Region"
+    },
+    {
+     "typ": "zuordnung",
+     "titel": "Merkmal und Bodentyp",
+     "paare": [
+      [
+       "Gley",
+       "Grundwasser prägt den Unterboden"
+      ],
+      [
+       "Pseudogley",
+       "Stauwasser, marmorierter Boden"
+      ],
+      [
+       "Parabraunerde",
+       "Ton wurde nach unten verlagert"
+      ],
+      [
+       "Rendzina",
+       "dünner Oberboden direkt auf Kalkgestein"
+      ],
+      [
+       "Braunerde",
+       "verbraunter Bv-Horizont"
+      ]
+     ]
+    },
+    {
+     "typ": "frei",
+     "frage": "Ein Landwirt hat eine nasse Senke mit Gley und eine ebene Fläche mit Parabraunerde. Wie sollte er sie nutzen? Begründe.",
+     "hinweis": "Antworte in ganzen Sätzen.",
+     "muster": "Die Parabraunerde eignet sich für anspruchsvolle Ackerkulturen, weil sie viel pflanzenverfügbares Wasser und Nährstoffe speichert. Der Gley ist durch Grundwasser oft nass, schlecht durchlüftet und verdichtungsgefährdet: Er eignet sich als Grünland oder zur Stilllegung bzw. als Biotopfläche.",
+     "kriterien": [
+      "Ich habe beiden Flächen eine Nutzung zugeordnet.",
+      "Ich habe mit Wasser oder Luft im Boden begründet."
+     ]
+    },
+    {
+     "typ": "text",
+     "text": "**Jetzt dein Heft:** Übernimm dieses Tafelbild."
+    },
+    {
+     "typ": "tafelbild",
+     "titel": "Bodenprofil",
+     "ueberschrift": "Horizonte",
+     "aeste": [
+      "A\nOberboden\nhumos,\nbelebt",
+      "B\nUnterboden\nverwittert,\nverbraunt",
+      "C\nAusgangs-\ngestein"
+     ],
+     "fuss": "Wasser und Pflug verändern das Profil.",
+     "beschriftung": "Tafelbild: bitte ins Heft übernehmen",
+     "zweig2": {
+      "ueberschrift": "Wasser prägt",
+      "aeste": [
+       "Stauwasser\n→ Pseudogley",
+       "Grundwasser\n→ Gley"
+      ]
+     }
+    },
+    {
+     "typ": "abhaken",
+     "titel": "Tafelbild übernommen?",
+     "punkte": [
+      "Ich habe das Tafelbild in mein Heft geschrieben oder gezeichnet."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 6 · Gefüge · ca. 7 Min.",
+   "titel": "Bodengefüge",
+   "bloecke": [
+    {
+     "typ": "text",
+     "text": "Das **Bodengefüge** beschreibt, wie die Teilchen angeordnet sind. Davon hängt ab, wie viele Hohlräume (Poren) für Wasser, Luft und Wurzeln da sind."
+    },
+    {
+     "typ": "bild",
+     "datei": "boden/gefuege.svg",
+     "alt": "Einzelkorngefüge, Kohärentgefüge und Aggregatgefüge"
+    },
+    {
+     "typ": "merke",
+     "text": "**Kolloide** sind winzige Teilchen (v. a. Tonminerale und Huminstoffe). Zusammen mit **Calcium** verkitten sie Teilchen zu stabilen **Krümeln**. Auch Regenwürmer, Pilzfäden und Wurzeln helfen mit. Das Aggregatgefüge (Krümelgefüge) ist ideal: Es verschlämmt, verdichtet und erodiert weniger."
+    },
+    {
+     "typ": "sortieren",
+     "titel": "Welches Gefüge?",
+     "kategorien": [
+      {
+       "name": "Einzelkorn",
+       "items": [
+        "lose Sandkörner",
+        "zerrieselt in der Hand"
+       ]
+      },
+      {
+       "name": "Kohärent",
+       "items": [
+        "zusammenhängende dichte Masse",
+        "kaum Grobporen"
+       ]
+      },
+      {
+       "name": "Aggregat",
+       "items": [
+        "runde, poröse Krümel",
+        "Ziel guter Bewirtschaftung"
+       ]
+      }
+     ]
+    },
+    {
+     "typ": "mc",
+     "frage": "Was schadet dem Krümelgefüge am meisten?",
+     "optionen": [
+      "Zwischenfrüchte anbauen",
+      "mit schweren Maschinen auf nassem Boden fahren",
+      "Kalk und Stallmist ausbringen"
+     ],
+     "richtig": 1,
+     "erklaerung": "Druck auf nassen Boden zerstört die Poren: Verdichtung."
+    },
+    {
+     "typ": "text",
+     "text": "**Jetzt dein Heft:** Übernimm dieses Tafelbild."
+    },
+    {
+     "typ": "tafelbild",
+     "titel": "Bodengefüge",
+     "ueberschrift": "Anordnung der Teilchen",
+     "aeste": [
+      "Einzelkorn\nlose\n(Sand)",
+      "Kohärent\ndichte\nMasse",
+      "Aggregat\nKrümel\n(ideal)"
+     ],
+     "fuss": "Kolloide, Kalk und Bodenleben bauen Krümel auf.",
+     "beschriftung": "Tafelbild: bitte ins Heft übernehmen"
+    },
+    {
+     "typ": "abhaken",
+     "titel": "Tafelbild übernommen?",
+     "punkte": [
+      "Ich habe das Tafelbild in mein Heft geschrieben oder gezeichnet."
+     ]
+    }
+   ]
+  },
+  {
+   "kicker": "Seite 7 · Abschluss · ca. 3 Min.",
+   "titel": "Teste dich",
+   "bloecke": [
+    {
+     "typ": "kprim",
+     "stamm": "Bodenaufbau: Richtig oder falsch?",
+     "aussagen": [
+      {
+       "text": "Lehm ist eine eigene Korngröße.",
+       "richtig": false,
+       "erklaerung": "Lehm ist ein Gemisch."
+      },
+      {
+       "text": "Der C-Horizont ist das Ausgangsgestein.",
+       "richtig": true,
+       "erklaerung": "C steht für das Ausgangsgestein."
+      },
+      {
+       "text": "Schluffreiche Böden neigen zur Verschlämmung.",
+       "richtig": true,
+       "erklaerung": "Ihre Krümel zerfallen bei Regen leicht."
+      },
+      {
+       "text": "Sand speichert mehr Nährstoffe als Ton.",
+       "richtig": false,
+       "erklaerung": "Ton speichert deutlich mehr."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
