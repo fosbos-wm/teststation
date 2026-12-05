@@ -170,6 +170,82 @@ function wicht(m){
 }
 const stimmung=n=>n>=21?4:n>=15?3:n>=9?2:n>=4?1:0;
 
+/* ---------- Schülerinnen und Schüler: kommen vom linken Rand und gehen in die FOSBOS (Haus mit der Fahne) ----------
+   Eigene Zeichnung, Gruppengröße, Abstand, Aussehen und Tempo sind zufällig. ?schueler=oft zum Testen, ?schueler=aus schaltet ab. */
+const SCHUL_X=15+5*200+85,SCHUL_Y=650; /* Mitte und Unterkante der Schultür */
+const SCHUELER_SVG=`<defs><clipPath id="sclip"><rect width="1230" height="860"/></clipPath></defs>
+<g id="tuerAuf" style="opacity:0;transition:opacity .5s"><rect x="${SCHUL_X-21}" y="${SCHUL_Y-52}" width="42" height="52" rx="5" fill="#ffe39a"/><path d="M${SCHUL_X-21} ${SCHUL_Y}L${SCHUL_X-32} ${SCHUL_Y+16}H${SCHUL_X+32}L${SCHUL_X+21} ${SCHUL_Y}Z" fill="#ffd36b" opacity=".45"/><path d="M${SCHUL_X-21} ${SCHUL_Y-50}l9 5v43l-9 2z" fill="#4a3550"/></g>
+<g id="schueler" clip-path="url(#sclip)" aria-hidden="true"><g></g><g></g><g></g></g>`;
+function schuelerStart(){
+  const modus=q.get("schueler");if(modus==="aus")return;
+  const oft=modus==="oft",NS="http://www.w3.org/2000/svg";
+  const lagen=[...document.querySelectorAll("#schueler > g")],tuer=document.getElementById("tuerAuf");
+  const zufall=(a,b)=>a+Math.random()*(b-a),aus=a=>a[Math.floor(Math.random()*a.length)];
+  const JACKE=["#e0524f","#3f8fd8","#3fb68b","#f0a63a","#9b6fd6","#e873b4","#2fa7a0","#c9d14a","#46506e","#f2efe6"];
+  const HOSE=["#26304f","#3a3f4d","#4a6491","#5a4636","#1d1d28"],HAUT=["#f6d3b3","#eab98f","#c98f65","#9a6844","#6e4a32"];
+  const HAAR=["#2a1a12","#6b4226","#c28b45","#e8c46a","#a8442a","#14141a"];
+  const leute=[];
+  function figur(){
+    const j=aus(JACKE),h=aus(HOSE),haut=aus(HAUT),haar=aus(HAAR),frisur=aus(["kurz","lang","zopf","locken","muetze","muetze"]),mf=aus(JACKE),ranzen=aus(JACKE.filter(c=>c!==j));
+    const bein=k=>`<g class="${k}"><path d="M0 -16V-2" stroke="${h}" stroke-width="5" stroke-linecap="round"/><path d="M-1 -1.5H4" stroke="#14141f" stroke-width="3.6" stroke-linecap="round"/></g>`;
+    const arm=k=>`<g class="${k}"><path d="M0 -31V-19" stroke="${j}" stroke-width="4.4" stroke-linecap="round"/><circle cy="-18" r="2.2" fill="${haut}"/></g>`;
+    const hinten=frisur==="lang"?`<path d="M-8 -42Q-11 -28 -6 -28H3V-42Z" fill="${haar}"/>`:frisur==="zopf"?`<path d="M-5 -45Q-15 -44 -12 -30Q-8 -36 -4 -39Z" fill="${haar}"/>`:"";
+    const oben=frisur==="muetze"?`<path d="M-7.6 -43Q-7 -53 0 -53Q7 -53 7.6 -43Z" fill="${mf}"/><rect x="-8" y="-45" width="16" height="3.4" rx="1.7" fill="#fff"/><circle cy="-54" r="3" fill="#fff"/>`
+      :frisur==="locken"?[[-6,-44],[-4,-48],[0,-50],[4,-48],[-7,-40]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="3.8" fill="${haar}"/>`).join("")
+      :`<path d="M-7.4 -40Q-9 -50 0 -49.5Q8 -49 7.2 -43Q1 -45 -2 -43Q-4 -40 -7.4 -40Z" fill="${haar}"/>`;
+    const g=document.createElementNS(NS,"g");
+    g.innerHTML=`<ellipse cy="1" rx="10" ry="2.6" fill="#1d2b66" opacity=".22"/>${arm("a2")}${bein("b2")}${bein("b1")}
+      <g class="rumpf">${hinten}<rect class="rs" x="-12" y="-33" width="9" height="15" rx="4" fill="${ranzen}"/>
+      <path d="M-7 -15L-6 -30Q-5 -35 0 -35Q6 -35 7 -30L8 -15Z" fill="${j}"/>
+      <circle cy="-41" r="7.4" fill="${haut}"/><g class="gesicht"><circle cx="3.6" cy="-41.5" r="1.1" fill="#1d1208"/><path d="M2.6 -37.6Q4.4 -36.6 5.8 -38" stroke="#7a3b32" stroke-width=".9" fill="none"/></g>
+      <circle class="hk" cy="-41" r="7.4" fill="${haar}" style="display:none"/>${oben}
+      <path d="M-5 -34Q1 -31 6 -34" stroke="${aus(JACKE)}" stroke-width="3.4" fill="none" stroke-linecap="round"/></g>${arm("a1")}`;
+    const w=s=>g.querySelector(s);
+    return {g,b1:w(".b1"),b2:w(".b2"),a1:w(".a1"),a2:w(".a2"),rumpf:w(".rumpf"),rs:w(".rs"),gesicht:w(".gesicht"),hk:w(".hk")};
+  }
+  /* Eine Ankunft: meist wenige, manchmal ein ganzer Schwung (wie nach dem Bus oder Zug) */
+  function ankunft(){
+    const r=Math.random(),n=r<.35?1:r<.6?2:r<.85?3+Math.floor(Math.random()*2):6+Math.floor(Math.random()*5);
+    const tempo=zufall(48,82);let x=-18;
+    for(let i=0;i<n&&leute.length<30;i++){
+      const f=figur(),lage=Math.floor(Math.random()*3);
+      Object.assign(f,{x,y:[655,662,669][lage]+zufall(-2,2),v:tempo+zufall(-4,4),s:zufall(.92,1.14),phase:zufall(0,6.28),rein:0});
+      f.g.setAttribute("transform",`translate(${x} ${f.y})`);lagen[lage].appendChild(f.g);leute.push(f);
+      x-=zufall(14,38);
+    }
+  }
+  let warten=oft?.5:zufall(1,6),last=0;
+  const pause=()=>{if(oft)return zufall(1.5,4);const r=Math.random();return r<.5?zufall(4,12):r<.85?zufall(12,35):zufall(35,90)};
+  const dreh=(el,w,y)=>el.setAttribute("transform",`rotate(${w.toFixed(1)} 0 ${y})`);
+  function frame(ts){
+    const dt=Math.min(.05,(ts-last)/1000||0);last=ts;
+    if(!document.hidden){
+      warten-=dt;if(warten<=0){ankunft();warten=pause()}
+      let anTuer=false;
+      for(let i=leute.length-1;i>=0;i--){
+        const f=leute[i];let x=f.x,y=f.y,s=f.s,o=1;
+        f.phase+=dt*f.v*.13;
+        if(!f.rein){f.x+=f.v*dt;x=f.x;if(f.x>=SCHUL_X-4){
+            f.rein=.001;f.x0=f.x;f.gesicht.style.display="none";f.hk.style.display="";f.rs.setAttribute("x","-4.5");f.rumpf.appendChild(f.rs);}}
+        else{ /* abbiegen und von hinten gesehen durch die Tür gehen */
+          f.rein+=dt/1.2;const t=Math.min(1,f.rein);
+          x=f.x0+(SCHUL_X-f.x0)*t;y=f.y+(SCHUL_Y-1-f.y)*t;s=f.s*(1-.18*t);o=t<.7?1:1-(t-.7)/.3;
+          if(t>=1){f.g.remove();leute.splice(i,1);continue}
+        }
+        if(f.x>SCHUL_X-60)anTuer=true;
+        const p=Math.sin(f.phase),hub=-Math.abs(Math.cos(f.phase))*1.6;
+        dreh(f.b1,p*28,-16);dreh(f.b2,-p*28,-16);dreh(f.a1,-p*24,-31);dreh(f.a2,p*24,-31);
+        f.rumpf.setAttribute("transform",`translate(0 ${hub.toFixed(2)})`);
+        f.g.setAttribute("transform",`translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${s.toFixed(3)})`);
+        f.g.style.opacity=o;
+      }
+      tuer.style.opacity=anTuer?1:0;
+    }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+}
+
 /* ---------- Weihnachtsmann mit Rentieren (eigene Zeichnung): Schleifen, Geschenkwurf oder Landung mit Kamin-Besuch ---------- */
 function deerSvg(x){
   const leg=(lx,b)=>`<line x1="${lx}" y1="8" x2="${lx}" y2="32" stroke="#6f4528" stroke-width="5" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" values="-26 ${lx} 8;26 ${lx} 8;-26 ${lx} 8" dur=".5s" begin="${b}s" repeatCount="indefinite"/></line>`;
@@ -418,6 +494,7 @@ function aula(){
   s+=`<g><rect x="1020" y="690" width="9" height="56" fill="#4a2f1d"/><rect x="1172" y="690" width="9" height="56" fill="#4a2f1d"/>
    <rect x="978" y="668" width="244" height="46" rx="8" fill="#5b3a24" stroke="#f2c14e" stroke-width="3"/><path d="M974 670 Q1100 656 1226 670 Q1220 676 1210 674 Q1100 664 990 674 Q980 676 974 670 Z" fill="#fff"/>
    <text x="1100" y="700" text-anchor="middle" font-family="Georgia,serif" font-weight="800" font-size="22" textLength="206" lengthAdjust="spacingAndGlyphs" fill="#fff6d8">FOSBOS Weilheim</text></g>`;
+  s+=SCHUELER_SVG;
   s+=SANTA_SVG;
   for(let i=0;i<45;i++)s+=`<circle class="flocke" cx="${rnd()*1230}" cy="${-20}" r="${1.5+rnd()*2.6}" fill="#fff" opacity=".85" style="animation-duration:${7+rnd()*9}s;animation-delay:${-rnd()*14}s"/>`;
   // Muffelwicht + Sprechblase
@@ -427,7 +504,7 @@ function aula(){
   s+=`<g id="wichtG" transform="translate(150 752) scale(1.5)">${wicht(m)}</g>`;
   s+=`<g><rect x="252" y="${704-(L.length-1)*17}" width="620" height="${34+L.length*34}" rx="20" fill="#fff"/><path d="M254 745 l-34 22 l6 -40z" fill="#fff"/>
   ${L.map((l,i)=>`<text x="278" y="${738-(L.length-1)*17+i*34}" font-size="28" fill="#26305a" font-family="Georgia,serif" font-style="italic">${esc(l)}</text>`).join("")}</g>`;
-  $("dorf").innerHTML=s;document.querySelectorAll("#dorf .fenster").forEach(fensterStil);santaStart(CH);
+  $("dorf").innerHTML=s;document.querySelectorAll("#dorf .fenster").forEach(fensterStil);santaStart(CH);schuelerStart();
   // Heute-Karte
   const url=new URL(location.href);url.search="";url.hash="";url.searchParams.set("rolle","tag");if(t)url.searchParams.set("tag",t.nr);if(demo)url.searchParams.set("heute",demo);
   const box=$("heute");
