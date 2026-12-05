@@ -141,7 +141,7 @@ const lichtZahl=()=>T.reduce((s,t)=>s+hell(t.nr),0);
 const zf=n=>new Intl.NumberFormat("de-DE",{maximumFractionDigits:1}).format(n);
 const mixc=h=>{const e=Math.pow(h,.65),a=[26,31,64],b=[255,238,160];return "rgb("+a.map((v,i)=>Math.round(v+(b[i]-v)*e)).join(",")+")"};
 function fensterStil(g){
-  const nr=+g.dataset.nr,tt=T[nr-1],h=hell(nr),auf=tt.datum<=HEUTE,sc=g.querySelector(".scheibe"),tx=g.querySelector("text");
+  const nr=+g.dataset.nr,tt=T[nr-1],h=hell(nr)*(+tt.leuchtstaerke>0?Math.min(1,+tt.leuchtstaerke):1),/* JSON beim Türchen "leuchtstaerke": 0.7 dämpft nur das Aussehen, nicht den Lichterzähler */auf=tt.datum<=HEUTE,sc=g.querySelector(".scheibe"),tx=g.querySelector("text");
   g.classList.toggle("zu",!auf);g.classList.toggle("offen",auf&&h===0);g.classList.toggle("licht",auf&&h>0);
   g.style.setProperty("--h",h.toFixed(2));
   sc.style.fill=auf&&h>0?mixc(h):"";tx.style.fill=auf&&h>0?(h<.55?"#eef0ff":"#3b2600"):"";
