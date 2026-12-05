@@ -74,7 +74,7 @@
   },
   {
    "nr": 5,
-   "leuchtstaerke": 0.7,
+   "leuchtstaerke": 0.4,
    "datum": "2026-12-05",
    "wochentag": "Sa",
    "kalender": "2026-12-05",
@@ -87,6 +87,7 @@
   },
   {
    "nr": 6,
+   "leuchtstaerke": 0.5,
    "datum": "2026-12-06",
    "wochentag": "So",
    "kalender": "2026-12-06",
