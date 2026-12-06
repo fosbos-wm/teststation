@@ -6,7 +6,7 @@
   var HASH="081a6a657e2129b63a68a7afdffd4e53319e3304990fbf699d439b2e541a8f80",KEY="ts-gate-ok";
   /* Ohne Code erreichbar: diese Ordner und die Kurse darin. Alles andere bleibt geschützt.
      Neuer Kurs in einem freien Ordner: seine id (aus stationen/katalog.json) bei FREIE_KURSE ergänzen. */
-  var FREIER_ORDNER="fpV/Bodenkunde",FREIE_KURSE=["kurs-boden-entstehung","kurs-boden-aufbau","kurs-boden-fruchtbarkeit","pp-bfi10"];
+  var FREIER_ORDNER="fpV/Bodenkunde",FREIE_KURSE=["kurs-boden-entstehung","kurs-boden-aufbau","kurs-boden-fruchtbarkeit","pp-bfi10","pp-barnum"];
   var BASIS=new URL("../",document.currentScript.src);
   var seite=location.pathname.indexOf(BASIS.pathname)===0?location.pathname.slice(BASIS.pathname.length):"",p=new URLSearchParams(location.search);
   if((seite===""||seite==="index.html")&&p.get("ordner")===FREIER_ORDNER&&!p.get("auswahl"))return;

@@ -2086,6 +2086,20 @@
   ]
  },
  {
+  "id": "pp-barnum",
+  "titel": "Dein persönliches Profil",
+  "fach": "Pädagogik/Psychologie",
+  "beschreibung": "Einstieg zu Testverfahren (Barnum-Effekt): Die Schüler geben Vorname und Geburtsmonat an, beantworten vier Kurzfragen und bewerten ihr „persönliches“ Profil. Auf Knopfdruck folgt die Auflösung: Der Text war für alle gleich. Einzelübung, nichts wird gespeichert. Ohne Zugangscode erreichbar. Titel bewusst neutral, damit der Effekt nicht verraten wird.",
+  "datei": "barnum.html",
+  "ergebnis": false,
+  "parameter": [],
+  "thema": "Persönlichkeit und Testverfahren",
+  "pfad": [
+   "Pädagogik/Psychologie",
+   "Persönlichkeit und Testverfahren"
+  ]
+ },
+ {
   "id": "pp-bfi10",
   "titel": "Big-Five-Test (BFI-10)",
   "fach": "Pädagogik/Psychologie",

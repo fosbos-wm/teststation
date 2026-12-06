@@ -65,3 +65,9 @@ Der QR-Code eines Ordners steht im aufgeklappten Ordner (Link: `index.html?ordne
 - **Ohne Zugangscode:** Die Seite lädt `js/gate.js` nicht. Direkter Link: `…/stationen/bfi10.html`. Der Link über die Leiste (`…/station.html?s=pp-bfi10`) ist ebenfalls offen, weil die Id in `js/gate.js` bei `FREIE_KURSE` steht. Die Startseite und der Ordner bleiben hinter dem Code.
 - **Auswertung:** Dimension = Mittelwert aus zwei Aussagen; die umgekehrt formulierten Aussagen (1, 3, 4, 5, 7) werden mit 6 minus Antwort umgepolt. Stufen nur beschreibend (bis 2,0 eher niedrig, 2,5 bis 3,5 mittel, ab 4,0 eher hoch), es gibt keine Normwerte.
 - **Anpassen:** Aussagen, Zuordnung zu den Dimensionen und Beschreibungen stehen oben im Skript (`ITEMS`, `DIM`).
+
+## Pädagogik/Psychologie: Barnum-Einstieg „Dein persönliches Profil“
+`stationen/barnum.html` (Katalog-Id `pp-barnum`, derselbe Ordner wie der BFI-10, ohne Ergebniscode). Einstieg zu den Testverfahren: Die Schüler geben Vorname und Geburtsmonat an, beantworten vier Kurzfragen (ohne Wirkung) und bekommen nach einer kurzen „Auswertung“ ein „persönliches Profil“, das für alle gleich ist (nur der Vorname wird eingesetzt). Sie bewerten es von 1 bis 10. Danach erscheint die Schaltfläche „Auflösung anzeigen“ mit Erklärung des Barnum-Effekts und Bezug zur Validität. Nichts wird gespeichert oder gesendet.
+- **Ohne Zugangscode:** wie der BFI-10 (kein `js/gate.js` in der Datei, Id `pp-barnum` in `FREIE_KURSE`). Für die Schüler den direkten Link `…/stationen/barnum.html` geben, denn der Link über `station.html` zeigt den Titel in der Leiste.
+- **Titel bewusst neutral**, damit der Effekt nicht verraten wird. Die Beschreibung im Katalog (nur auf der Startseite hinter dem Code sichtbar) nennt den Hintergrund.
+- **Anpassen:** Profiltext (`PROFIL`) und Kurzfragen (`FRAGEN`) stehen oben im Skript.

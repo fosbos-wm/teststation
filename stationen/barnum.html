@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!-- Absichtlich OHNE js/gate.js: direkt per Link und QR-Code ohne Zugangscode erreichbar. -->
+<title>Dein persönliches Profil – Teststation</title>
+<style>
+:root{--bg:#f2f5f7;--panel:#fff;--fg:#14222c;--muted:#566872;--line:#d3dde3;--pri:#0e5a77;--pri-ink:#fff;--pri-soft:#dcedf4;--ok:#1b7f4b;--bad:#b3261e;--bad-soft:#f9dedc;
+ --hero1:#0e5a77;--hero2:#2a8f8a;--paper:#fffaf0;--paper-line:#ead9ad}
+@media (prefers-color-scheme:dark){:root{--bg:#0f171c;--panel:#17232a;--fg:#e6eff3;--muted:#9bb0ba;--line:#2a3b44;--pri:#5fb8d9;--pri-ink:#062029;--pri-soft:#173845;--ok:#6fd49b;--bad:#ff9a92;--bad-soft:#40201e;
+ --hero1:#164b62;--hero2:#1f6f6c;--paper:#2a2a20;--paper-line:#5a5236;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1200px 500px at 50% -120px,color-mix(in srgb,var(--pri) 14%,transparent),transparent),var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:14px max(14px,env(safe-area-inset-left,0px)) 40px}
+main{max-width:680px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+h1{font-size:1.35rem;margin:0}h2{font-size:1.2rem;margin:0}
+p{margin:0}.muted{color:var(--muted)}.small{font-size:.88rem}
+[hidden]{display:none!important}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:18px 20px;box-shadow:0 8px 28px rgba(10,40,60,.08);display:flex;flex-direction:column;gap:14px}
+button{font:600 .98rem system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;border-radius:12px;border:1px solid var(--pri);background:linear-gradient(160deg,var(--pri),color-mix(in srgb,var(--pri) 72%,#000));color:var(--pri-ink);padding:11px 20px;cursor:pointer;box-shadow:0 2px 8px color-mix(in srgb,var(--pri) 35%,transparent)}
+button:hover:not(:disabled){transform:translateY(-1px)}
+button.alt{background:var(--panel);color:var(--fg);border-color:var(--line);box-shadow:none}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.hero{margin:-18px -20px 2px;padding:26px 22px 22px;border-radius:20px 20px 0 0;color:#fff;background:radial-gradient(circle at 85% 20%,rgba(255,255,255,.22),transparent 40%),linear-gradient(135deg,var(--hero1),var(--hero2))}
+.hero h1{font-size:1.6rem;line-height:1.2}.hero p{opacity:.93;margin-top:6px}
+.msg{padding:10px 14px;border-radius:10px;background:var(--pri-soft)}
+label.f{display:flex;flex-direction:column;gap:5px;font-weight:700;font-size:.95rem}
+input[type=text],select{font:1rem system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);width:100%}
+fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+legend{font-weight:700;font-size:.95rem;padding:0;margin-bottom:6px}
+.zwei{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.opt{position:relative;display:block}
+.opt input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer;width:100%;height:100%}
+.opt span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:50px;padding:8px 10px;border-radius:12px;border:2px solid var(--line);background:var(--panel);font-weight:600;font-size:.95rem}
+.opt:hover span{background:var(--pri-soft)}
+.opt input:checked+span{background:var(--pri);border-color:var(--pri);color:var(--pri-ink)}
+.opt input:focus-visible+span{outline:3px solid var(--pri);outline-offset:2px}
+.skala{display:grid;grid-template-columns:repeat(10,1fr);gap:5px}
+.skala .opt span{min-height:44px;padding:0;font-size:1.02rem;font-weight:700}
+.enden{display:flex;justify-content:space-between;font-size:.8rem;color:var(--muted)}
+.bar{height:10px;background:var(--line);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--pri)}
+.profil{background:var(--paper);border:1px solid var(--paper-line);border-radius:14px;padding:18px 20px;font-size:1.04rem;line-height:1.6}
+.profil b.gruss{display:block;margin-bottom:8px;font-size:1.1rem}
+ul.l{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:6px}
+.stempel{font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+@media (max-width:520px){.panel{padding:16px 14px}.hero{margin:-16px -14px 2px}.skala{gap:3px}.skala .opt span{min-height:40px;font-size:.95rem}}
+</style></head>
+<body><main>
+
+<!-- 1 · Angaben -->
+<section class="panel" id="eingabe">
+  <div class="hero">
+    <h1>Dein persönliches Profil</h1>
+    <p>Mache ein paar Angaben und beantworte vier Kurzfragen. Daraus wird dein Profil erstellt.</p>
+  </div>
+  <form id="form" autocomplete="off" novalidate>
+    <label class="f">Dein Vorname
+      <input type="text" id="vorname" maxlength="20" autocomplete="off" autocapitalize="words" spellcheck="false">
+    </label>
+    <label class="f" style="margin-top:12px">Dein Geburtsmonat
+      <select id="monat"><option value="">bitte wählen</option></select>
+    </label>
+    <div id="fragen" style="display:flex;flex-direction:column;gap:14px;margin-top:14px"></div>
+  </form>
+  <p class="msg small"><b>Datenschutz:</b> Deine Angaben bleiben auf deinem Gerät. Es wird nichts gespeichert oder gesendet.</p>
+  <div class="row"><button type="button" id="erstellen" disabled>Profil erstellen</button></div>
+</section>
+
+<!-- 2 · Auswertung läuft -->
+<section class="panel" id="laden" hidden>
+  <h2>Deine Angaben werden ausgewertet …</h2>
+  <div class="bar" aria-hidden="true"><i id="ladebar"></i></div>
+  <p class="muted small" id="ladetext" aria-live="polite">Angaben werden gelesen</p>
+</section>
+
+<!-- 3 · Profil und Bewertung -->
+<section class="panel" id="profilSeite" hidden>
+  <div class="stempel">Persönliches Profil</div>
+  <div class="profil" id="profilText"></div>
+  <form id="bewForm" style="display:flex;flex-direction:column;gap:8px">
+    <fieldset>
+      <legend>Wie genau trifft das Profil auf dich zu?</legend>
+      <div class="skala" id="skala"></div>
+      <div class="enden"><span>1 = trifft gar nicht zu</span><span>10 = trifft genau zu</span></div>
+    </fieldset>
+  </form>
+  <div class="row"><button type="button" id="abgeben" disabled>Bewertung abgeben</button></div>
+  <div class="msg" id="warte" hidden>
+    <p><b>Danke!</b> Bitte noch nicht mit anderen sprechen und nicht vergleichen. Warte, bis deine Lehrkraft dich zur Auflösung auffordert.</p>
+    <div class="row" style="margin-top:10px"><button type="button" id="aufloesen">Auflösung anzeigen</button></div>
+  </div>
+</section>
+
+<!-- 4 · Auflösung -->
+<section id="aufl" hidden style="display:flex;flex-direction:column;gap:14px">
+  <div class="panel">
+    <div class="hero">
+      <h1>Auflösung: Das Profil war für alle gleich</h1>
+      <p>Dein Text war nicht auf dich zugeschnitten, und trotzdem hast du <b id="meineBew"></b> von 10 Punkten vergeben.</p>
+    </div>
+    <p>Deine Angaben (Vorname, Geburtsmonat und die vier Antworten) haben das Profil nicht verändert. Jede Person hat denselben Text bekommen, nur der Vorname war eingesetzt. Gespeichert oder gesendet wurde nichts.</p>
+    <p>Dieses Phänomen heißt <b>Barnum-Effekt</b> (auch Forer-Effekt). Der Psychologe Bertram Forer ließ 1949 Studierende ein „persönliches“ Profil bewerten, das für alle gleich war. Die meisten hielten es für sehr treffend.</p>
+  </div>
+  <div class="panel">
+    <h2>Warum fühlt sich so ein Profil trotzdem passend an?</h2>
+    <ul class="l">
+      <li><b>Sehr allgemein:</b> Fast jeder Mensch möchte Anerkennung, ist manchmal selbstkritisch und hat ungenutzte Fähigkeiten.</li>
+      <li><b>Zwei Seiten in einem Satz:</b> „Nach außen gelassen, innerlich besorgt“ lässt sich fast immer irgendwo wiederfinden.</li>
+      <li><b>Überwiegend schmeichelhaft:</b> Was freundlich klingt, nehmen wir gern als richtig an.</li>
+      <li><b>Wir suchen Passendes:</b> Wir bemerken, was zu uns passt, und überlesen, was nicht passt.</li>
+      <li><b>Glaube an die persönliche Anfertigung:</b> Wer erwartet, dass ein Text für ihn geschrieben wurde, liest ihn so.</li>
+    </ul>
+  </div>
+  <div class="panel">
+    <h2>Was heißt das für Tests?</h2>
+    <p>Ein Test, dessen Ergebnis auf fast jeden passt, kann nicht zwischen Menschen unterscheiden. Dass sich ein Ergebnis treffend <i>anfühlt</i>, belegt deshalb nicht, dass der Test das misst, was er verspricht (Validität).</p>
+    <h2 style="margin-top:6px">Zum Nachdenken</h2>
+    <ul class="l">
+      <li>Wo begegnen dir solche Profile im Alltag (Horoskop, Quiz in sozialen Netzwerken)?</li>
+      <li>Wie könntest du prüfen, ob ein Profil wirklich zu dir gehört und nicht zu allen?</li>
+    </ul>
+    <div class="row"><button type="button" class="alt" id="neu">Noch einmal von vorn</button></div>
+  </div>
+</section>
+
+</main>
+<script>
+(function(){
+"use strict";
+/* Das Profil: für alle gleich (Barnum-/Forer-Effekt). Hier bei Bedarf anpassen. */
+var PROFIL="Du legst Wert darauf, dass andere dich mögen, und wünschst dir mehr Anerkennung, als du bekommst. Manchmal gehst du mit dir selbst kritisch um. Du hast Fähigkeiten, die du noch nicht voll ausschöpfst. Nach außen wirkst du gelassen, innerlich machst du dir aber manchmal Sorgen. Du magst Abwechslung und fühlst dich eingeengt, wenn dir zu viele Vorschriften gemacht werden. Du bist offen für andere, brauchst aber auch Zeiten, in denen du für dich bist. Manche deiner Wünsche sind ziemlich unrealistisch. Wenn es darauf ankommt, kannst du dich auf deine Stärken verlassen.";
+/* Die Kurzfragen dienen nur dem Anschein einer Auswertung; ihre Antworten verändern nichts. */
+var FRAGEN=[
+ ["Was passt eher zu dir?","Ich plane gern voraus","Ich lasse es auf mich zukommen"],
+ ["Du hast einen freien Nachmittag.","Ich unternehme etwas mit anderen","Ich tue etwas für mich allein"],
+ ["Wenn etwas schiefgeht …","suche ich den Fehler zuerst bei mir","suche ich ihn zuerst in den Umständen"],
+ ["Du bist eher …","ein Kopfmensch","ein Bauchmensch"]
+];
+var MONATE=["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
+var LADE=["Angaben werden gelesen","Antworten werden verglichen","Profil wird zusammengestellt"];
+function $(id){return document.getElementById(id)}
+function show(id){["eingabe","laden","profilSeite","aufl"].forEach(function(x){$(x).hidden=(x!==id)});window.scrollTo(0,0)}
+
+/* Eingabe aufbauen */
+MONATE.forEach(function(m,i){var o=document.createElement("option");o.value=i+1;o.textContent=m;$("monat").appendChild(o)});
+function bauFragen(){
+  var c=$("fragen");c.innerHTML="";
+  FRAGEN.forEach(function(f,i){
+    var fs=document.createElement("fieldset"),lg=document.createElement("legend");
+    lg.textContent=f[0];fs.appendChild(lg);
+    var z=document.createElement("div");z.className="zwei";
+    [1,2].forEach(function(k){
+      var l=document.createElement("label");l.className="opt";
+      var inp=document.createElement("input");inp.type="radio";inp.name="f"+i;inp.value=k;
+      inp.addEventListener("change",pruefe);
+      var sp=document.createElement("span");sp.textContent=f[k];
+      l.appendChild(inp);l.appendChild(sp);z.appendChild(l);
+    });
+    fs.appendChild(z);c.appendChild(fs);
+  });
+}
+function pruefe(){
+  var ok=$("vorname").value.trim().length>0&&$("monat").value!=="";
+  for(var i=0;i<FRAGEN.length;i++){if(!document.querySelector('input[name="f'+i+'"]:checked'))ok=false}
+  $("erstellen").disabled=!ok;
+}
+$("vorname").addEventListener("input",pruefe);
+$("monat").addEventListener("change",pruefe);
+$("form").addEventListener("submit",function(e){e.preventDefault()});
+
+/* Bewertungsskala */
+(function(){
+  var s=$("skala");
+  for(var k=1;k<=10;k++){
+    var l=document.createElement("label");l.className="opt";
+    var inp=document.createElement("input");inp.type="radio";inp.name="bew";inp.value=k;
+    inp.setAttribute("aria-label",k+" von 10");
+    inp.addEventListener("change",function(){$("abgeben").disabled=false});
+    var sp=document.createElement("span");sp.textContent=k;sp.setAttribute("aria-hidden","true");
+    l.appendChild(inp);l.appendChild(sp);s.appendChild(l);
+  }
+})();
+
+var vorname="",bewertung=0,timer=null;
+$("erstellen").addEventListener("click",function(){
+  vorname=$("vorname").value.trim().replace(/\s+/g," ").slice(0,20);
+  show("laden");
+  var n=0,bar=$("ladebar");bar.style.width="0";$("ladetext").textContent=LADE[0];
+  clearInterval(timer);
+  timer=setInterval(function(){
+    n++;bar.style.width=Math.min(100,n*34)+"%";
+    if(n<=2)$("ladetext").textContent=LADE[n];
+    if(n>=3){
+      clearInterval(timer);
+      setTimeout(function(){
+        var p=$("profilText");p.innerHTML="";
+        var g=document.createElement("b");g.className="gruss";g.textContent="Hallo "+vorname+",";
+        var t=document.createElement("span");t.textContent=PROFIL;
+        p.appendChild(g);p.appendChild(t);
+        show("profilSeite");
+      },500);
+    }
+  },900);
+});
+$("abgeben").addEventListener("click",function(){
+  var c=document.querySelector('input[name="bew"]:checked');if(!c)return;
+  bewertung=+c.value;
+  document.querySelectorAll('input[name="bew"]').forEach(function(i){i.disabled=true});
+  $("abgeben").hidden=true;$("warte").hidden=false;
+  $("warte").scrollIntoView({behavior:"smooth",block:"center"});
+});
+$("aufloesen").addEventListener("click",function(){$("meineBew").textContent=bewertung;show("aufl")});
+$("neu").addEventListener("click",function(){
+  vorname="";bewertung=0;$("form").reset();$("vorname").value="";
+  document.querySelectorAll('input[name="bew"]').forEach(function(i){i.checked=false;i.disabled=false});
+  $("abgeben").hidden=false;$("abgeben").disabled=true;$("warte").hidden=true;
+  pruefe();show("eingabe");
+});
+bauFragen();pruefe();
+})();
+</script>
+</body></html>
