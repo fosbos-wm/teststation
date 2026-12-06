@@ -59,3 +59,9 @@ Der QR-Code eines Ordners steht im aufgeklappten Ordner (Link: `index.html?ordne
 - **Erwartungshorizonte:** Direktlink `…/stationen/beziehungsgeflecht.html?set=deutsch-furor-beziehungsgeflecht&lk=1` zeigt bei Teil D die Erwartungen für die Lehrkraft (der Link über `station.html` blendet sie nicht ein).
 - **Anpassen:** Figuren (mit Position im Geflecht), Zuordnungen, Beziehungen mit je drei Aussagen (`r` = Index der richtigen), Aufgaben und Erwartungen stehen in der JSON-Datei.
 - Die Inhaltsangaben beruhen auf Programmheften zweier Theater, nicht auf dem Reclam-Text; Aussagen und Erwartungen bitte einmal gegen die eigene Ausgabe prüfen.
+
+## Pädagogik/Psychologie: Big-Five-Test (BFI-10)
+`stationen/bfi10.html` (Katalog-Id `pp-bfi10`, Ordner **Pädagogik/Psychologie > Persönlichkeit und Testverfahren**, ohne Ergebniscode). Der Kurztest mit 10 Aussagen wird im Browser ausgewertet und zeigt das Profil als waagerechtes Balkenprofil mit Dimensionskarten (kein Netzdiagramm) (Wert 1 bis 5, Beschreibung ohne Wertung). Es wird nichts gespeichert oder gesendet. Am Ende erzeugt die Seite einen 10-stelligen Code aus den eigenen Antworten; mit dem Code einer anderen Person lässt sich ein zweites Profil darüberlegen (Partnervergleich oder Fremdbild).
+- **Ohne Zugangscode:** Die Seite lädt `js/gate.js` nicht. Direkter Link: `…/stationen/bfi10.html`. Der Link über die Leiste (`…/station.html?s=pp-bfi10`) ist ebenfalls offen, weil die Id in `js/gate.js` bei `FREIE_KURSE` steht. Die Startseite und der Ordner bleiben hinter dem Code.
+- **Auswertung:** Dimension = Mittelwert aus zwei Aussagen; die umgekehrt formulierten Aussagen (1, 3, 4, 5, 7) werden mit 6 minus Antwort umgepolt. Stufen nur beschreibend (bis 2,0 eher niedrig, 2,5 bis 3,5 mittel, ab 4,0 eher hoch), es gibt keine Normwerte.
+- **Anpassen:** Aussagen, Zuordnung zu den Dimensionen und Beschreibungen stehen oben im Skript (`ITEMS`, `DIM`).

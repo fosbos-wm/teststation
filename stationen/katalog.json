@@ -2084,5 +2084,19 @@
    "fpV",
    "Bodenkunde"
   ]
+ },
+ {
+  "id": "pp-bfi10",
+  "titel": "Big-Five-Test (BFI-10)",
+  "fach": "Pädagogik/Psychologie",
+  "beschreibung": "Kurztest mit 10 Aussagen: automatische Auswertung und Profil-Grafik zu den fünf Persönlichkeitsdimensionen, mit Vergleich zweier Profile. Einzelübung, ohne Punkte, nichts wird gespeichert. Ohne Zugangscode erreichbar.",
+  "datei": "bfi10.html",
+  "ergebnis": false,
+  "parameter": [],
+  "thema": "Persönlichkeit und Testverfahren",
+  "pfad": [
+   "Pädagogik/Psychologie",
+   "Persönlichkeit und Testverfahren"
+  ]
  }
 ]
