@@ -2112,5 +2112,19 @@
    "Pädagogik/Psychologie",
    "Persönlichkeit und Testverfahren"
   ]
+ },
+ {
+  "id": "pp-bfi2s",
+  "titel": "Big-Five-Test (BFI-2-S)",
+  "fach": "Pädagogik/Psychologie",
+  "beschreibung": "Ausführlicherer Big-Five-Test mit 30 Aussagen (BFI-2-S): automatische Auswertung und Profil-Grafik zu den fünf Dimensionen mit je drei Facetten, mit Vergleich zweier Profile. Einzelübung, ohne Punkte, nichts wird gespeichert. Ohne Zugangscode erreichbar.",
+  "datei": "bfi2s.html",
+  "ergebnis": false,
+  "parameter": [],
+  "thema": "Persönlichkeit und Testverfahren",
+  "pfad": [
+   "Pädagogik/Psychologie",
+   "Persönlichkeit und Testverfahren"
+  ]
  }
 ]

@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!-- BFI-2-S: Items © Danner, Rammstedt, Bluemke, Lechner, Berres, Knopf, Soto &amp; John (deutsche Version); BFI-2 items © 2015 Oliver P. John &amp; Christopher J. Soto; für nichtkommerzielle Forschung frei verfügbar. -->
+<!-- Absichtlich OHNE js/gate.js: Diese Seite ist direkt per Link und QR-Code ohne Zugangscode erreichbar. -->
+<title>Big-Five-Test (BFI-2-S) – Teststation</title>
+<style>
+:root{--bg:#f2f5f7;--panel:#fff;--fg:#14222c;--muted:#566872;--line:#d3dde3;--pri:#0e5a77;--pri-ink:#fff;--pri-soft:#dcedf4;--ok:#1b7f4b;--bad:#b3261e;--bad-soft:#f9dedc;
+ --hero1:#0e5a77;--hero2:#2a8f8a;
+ --dO:#6a3fb5;--dC:#1b7f4b;--dE:#b3541e;--dA:#0e5a77;--dN:#b8325f}
+@media (prefers-color-scheme:dark){:root{--bg:#0f171c;--panel:#17232a;--fg:#e6eff3;--muted:#9bb0ba;--line:#2a3b44;--pri:#5fb8d9;--pri-ink:#062029;--pri-soft:#173845;--ok:#6fd49b;--bad:#ff9a92;--bad-soft:#40201e;
+ --hero1:#164b62;--hero2:#1f6f6c;--dO:#b9a0ee;--dC:#6fd49b;--dE:#f0a070;--dA:#7cc4e0;--dN:#f08cae;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1200px 500px at 50% -120px,color-mix(in srgb,var(--pri) 14%,transparent),transparent),var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:14px max(14px,env(safe-area-inset-left,0px)) 40px}
+main{max-width:780px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+h1{font-size:1.35rem;margin:0}h2{font-size:1.2rem;margin:0}h3{font-size:1rem;margin:0}
+p{margin:0}.muted{color:var(--muted)}.small{font-size:.88rem}
+[hidden]{display:none!important}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:18px 20px;box-shadow:0 8px 28px rgba(10,40,60,.08);display:flex;flex-direction:column;gap:12px}
+button{font:600 .98rem system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;border-radius:12px;border:1px solid var(--pri);background:linear-gradient(160deg,var(--pri),color-mix(in srgb,var(--pri) 72%,#000));color:var(--pri-ink);padding:11px 20px;cursor:pointer;box-shadow:0 2px 8px color-mix(in srgb,var(--pri) 35%,transparent)}
+button:hover:not(:disabled){transform:translateY(-1px)}
+button.alt{background:var(--panel);color:var(--fg);border-color:var(--line);box-shadow:none}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.grow{flex:1}
+.hero{margin:-18px -20px 4px;padding:26px 22px 22px;border-radius:20px 20px 0 0;color:#fff;background:radial-gradient(circle at 85% 20%,rgba(255,255,255,.22),transparent 40%),linear-gradient(135deg,var(--hero1),var(--hero2))}
+.hero h1{font-size:1.65rem;line-height:1.2}.hero p{opacity:.93;margin-top:6px}
+.hero .dots{display:flex;gap:8px;margin-top:14px}.hero .dots i{width:14px;height:14px;border-radius:50%;background:rgba(255,255,255,.85)}
+.hero .dots i:nth-child(2){opacity:.8}.hero .dots i:nth-child(3){opacity:.65}.hero .dots i:nth-child(4){opacity:.5}.hero .dots i:nth-child(5){opacity:.35}
+.msg{padding:10px 14px;border-radius:10px;background:var(--pri-soft)}
+.fehler{padding:10px 14px;border-radius:10px;background:var(--bad-soft);color:var(--bad);font-weight:600}
+ul.l{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:5px}
+/* Fragebogen */
+.prog{position:sticky;top:0;z-index:3;background:var(--panel);padding:8px 0 10px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:6px;margin-top:-8px}
+.bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:var(--pri);transition:width .2s}
+.item{border:1px solid var(--line);border-radius:14px;padding:12px 14px 10px;margin:0;display:flex;flex-direction:column;gap:10px;background:var(--panel)}
+.item.fehl{border-color:var(--bad);box-shadow:0 0 0 3px color-mix(in srgb,var(--bad) 22%,transparent)}
+.item .frage{font-weight:600;display:flex;gap:10px;align-items:flex-start}
+.num{display:inline-flex;width:24px;height:24px;border-radius:50%;background:var(--pri);color:var(--pri-ink);font-weight:700;font-size:.8rem;align-items:center;justify-content:center;flex:none;margin-top:1px}
+.skala{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.pill{position:relative;display:block}
+.pill input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer;width:100%;height:100%}
+.pill span{display:flex;align-items:center;justify-content:center;height:46px;border-radius:12px;border:2px solid var(--line);background:var(--panel);font-weight:700;font-size:1.1rem}
+.pill:hover span{background:var(--pri-soft)}
+.pill input:checked+span{background:var(--pri);border-color:var(--pri);color:var(--pri-ink);box-shadow:0 2px 8px color-mix(in srgb,var(--pri) 40%,transparent)}
+.pill input:focus-visible+span{outline:3px solid var(--pri);outline-offset:2px}
+.enden{display:flex;justify-content:space-between;gap:10px;font-size:.8rem;color:var(--muted)}
+.enden span:last-child{text-align:right}
+/* Ergebnis */
+.chartbox{display:flex;flex-direction:column;align-items:center;gap:6px}
+.chartbox #profil{width:100%;max-width:700px}.chartbox svg{width:100%;height:auto;display:block}
+.legende{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;font-size:.86rem;color:var(--muted)}
+.legende i{display:inline-block;width:26px;height:10px;border-radius:5px;background:var(--pri);vertical-align:middle;margin-right:6px}
+.legende i.v{background:var(--muted);opacity:.75}
+.dim{border:1px solid var(--line);border-left:6px solid var(--c);border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:8px;background:var(--panel)}
+.dim .kopf{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.dim .kopf b{font-size:1.05rem}
+.dim .wert{font-weight:800;font-size:1.15rem;color:var(--c)}
+.stufe{display:inline-block;font-size:.78rem;font-weight:700;border-radius:99px;padding:2px 10px;background:var(--c);color:var(--bg)}
+.code{font:700 1.4rem/1.2 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.14em;text-align:center;background:var(--bg);color:var(--fg);border:2px solid var(--line);border-radius:12px;padding:10px;width:100%}
+.code.klein,#meinCode{font-size:.82rem;letter-spacing:.01em;padding:10px 4px}
+.fac{display:flex;flex-wrap:wrap;gap:6px}.fac span{font-size:.8rem;border:1px solid var(--line);border-radius:99px;padding:2px 10px;background:var(--bg)}.fac b{color:var(--c)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:520px){.panel{padding:16px 14px}.hero{margin:-16px -14px 4px}.pill span{height:42px}}
+@media print{
+ body{background:#fff;color:#000;padding:0}
+ .noprint{display:none!important}
+ .panel{box-shadow:none;border-color:#999;break-inside:avoid}
+ .hero{background:#fff!important;color:#000;border-bottom:2px solid #000;margin:0 0 6px;padding:0 0 8px}
+ .dim{break-inside:avoid}
+}
+</style></head>
+<body><main>
+
+<!-- 1 · Einstieg -->
+<section class="panel" id="intro">
+  <div class="hero">
+    <h1>Big-Five-Test (BFI-2-S)</h1>
+    <p>Dreißig Aussagen, ein Persönlichkeitsprofil: Du beantwortest den Test und siehst sofort deine Auswertung.</p>
+    <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+  <h2>So geht es</h2>
+  <ul class="l">
+    <li>Du bekommst <b>30 Aussagen</b>. Gib jeweils an, <b>wie sehr du ihnen zustimmst</b> (1 = Stimme überhaupt nicht zu, 5 = Stimme voll und ganz zu).</li>
+    <li>Antworte spontan und ehrlich. Es gibt keine richtigen oder falschen Antworten. Das dauert etwa fünf Minuten.</li>
+    <li>Danach siehst du dein Profil in <b>fünf Dimensionen</b>: Offenheit, Gewissenhaftigkeit, Extraversion, Verträglichkeit und Negative Emotionalität (Neurotizismus). Jede Dimension besteht aus drei Facetten.</li>
+  </ul>
+  <p class="msg small"><b>Datenschutz:</b> Deine Antworten bleiben auf deinem Gerät. Es wird nichts gesendet, gespeichert oder mitgezählt. Wenn du das Fenster schließt, ist alles weg. Dein Ergebnis musst du niemandem zeigen.</p>
+  <div class="row"><button type="button" id="start">Test starten</button></div>
+</section>
+
+<!-- 2 · Fragebogen -->
+<section class="panel" id="test" hidden>
+  <h2>Inwieweit stimmst du den folgenden Aussagen zu?</h2>
+  <div class="prog" aria-live="polite">
+    <div class="small muted" id="progText">0 von 30 beantwortet</div>
+    <div class="bar" aria-hidden="true"><i id="progBar" style="width:0"></i></div>
+  </div>
+  <form id="form" autocomplete="off" novalidate></form>
+  <div class="fehler" id="fehl" role="alert" hidden></div>
+  <div class="row">
+    <button type="button" id="auswerten">Auswerten</button>
+    <button type="button" class="alt" id="zurueck">Abbrechen</button>
+  </div>
+</section>
+
+<!-- 3 · Ergebnis -->
+<section id="ergebnis" hidden style="display:flex;flex-direction:column;gap:14px">
+  <div class="panel">
+    <div class="hero">
+      <h1>Dein Persönlichkeitsprofil</h1>
+      <p>Die fünf Dimensionen nach dem Big-Five-Modell, ermittelt mit dem BFI-2-S.</p>
+    </div>
+    <div class="chartbox">
+      <div id="profil"></div>
+      <div class="legende" id="legende"></div>
+    </div>
+  </div>
+
+  <div class="panel" id="dims"></div>
+
+  <div class="panel noprint" id="vergleich">
+    <h2>Mit einer anderen Person vergleichen</h2>
+    <p class="small muted">Jede Person bekommt am Ende einen kurzen Code aus den eigenen Antworten. Wenn ihr eure Codes tauscht, siehst du beide Profile übereinander. Das geht auch als Fremdbild: Beantworte den Test so, wie du glaubst, dass eine andere Person antworten würde, und vergleiche mit deren echtem Ergebnis. Den Code gibst du nur weiter, wenn du es möchtest.</p>
+    <div class="row">
+      <div class="grow" style="min-width:220px">
+        <div class="small muted">Dein Code</div>
+        <input class="code" id="meinCode" readonly aria-label="Dein Code">
+      </div>
+      <button type="button" class="alt" id="kopieren">Code kopieren</button>
+    </div>
+    <div class="row">
+      <div class="grow" style="min-width:220px">
+        <label class="small muted" for="fremdCode">Code der anderen Person (30 Ziffern)</label>
+        <input class="code klein" id="fremdCode" inputmode="numeric" maxlength="36" placeholder="drei Blöcke mit je 10 Ziffern" autocomplete="off" spellcheck="false">
+      </div>
+      <button type="button" id="vergl">Vergleichen</button>
+      <button type="button" class="alt" id="vglWeg" hidden>Vergleich entfernen</button>
+    </div>
+    <div class="fehler" id="vglFehl" role="alert" hidden></div>
+  </div>
+
+  <div class="panel">
+    <h2>So liest du dein Profil</h2>
+    <ul class="l small">
+      <li><b>Wie die Werte entstehen:</b> Jede Dimension wird mit sechs Aussagen erfasst, je zwei für jede ihrer drei Facetten. Der Wert (1 bis 5) ist der Mittelwert der Antworten. Etwa die Hälfte der Aussagen ist umgekehrt formuliert (zum Beispiel „Ich bin eher ruhig“ bei Extraversion); sie wird für die Auswertung umgepolt.</li>
+      <li><b>Keine Vergleichsgruppe:</b> Hier gibt es keine Normwerte. Dein Wert sagt nur, wie du dich selbst auf der Skala eingeschätzt hast, nicht, wie du im Vergleich zu anderen stehst.</li>
+      <li><b>Kurzskala:</b> Der BFI-2-S ist die 30-Item-Kurzform des BFI-2 (60 Items). Er gibt ein gutes, aber grobes Bild. Das Profil ist kein Gutachten und keine Bewertung von dir.</li>
+      <li><b>Facetten:</b> Jede Facette besteht nur aus zwei Aussagen und ist daher wenig zuverlässig. Sie sind ein Denkanstoß für Gespräche, kein Messwert, auf den du dich verlassen solltest.</li>
+      <li><b>Selbstauskunft:</b> Stimmung, Tagesform und der Wunsch, gut dazustehen, können die Antworten beeinflussen.</li>
+    </ul>
+  </div>
+
+  <div class="panel">
+    <h2>Zum Nachdenken</h2>
+    <ul class="l">
+      <li>Welche Dimension passt zu deinem Selbstbild, welche überrascht dich? Woran liegt das?</li>
+      <li>Würdest du morgen oder in einer Woche ähnlich antworten? Was spricht dafür oder dagegen? (Reliabilität)</li>
+      <li>Welche Facette überrascht dich innerhalb einer Dimension, und warum sind Facetten aus nur zwei Aussagen mit Vorsicht zu lesen?</li>
+      <li>Wo könnten dich andere Personen anders einschätzen als du dich selbst? Vergleiche mit einem Fremdbild.</li>
+      <li>Welche Gütekriterien kannst du an diesem Test beurteilen (Objektivität, Reliabilität, Validität) und welche nicht?</li>
+    </ul>
+  </div>
+
+  <div class="row noprint">
+    <button type="button" id="drucken">Drucken / als PDF sichern</button>
+    <button type="button" class="alt" id="neu">Test neu starten</button>
+  </div>
+
+  <p class="small muted">Quellen: Rammstedt, B., Danner, D., Soto, C. J. &amp; John, O. P. (2020). Validation of the short and extra-short forms of the Big Five Inventory-2 (BFI-2) and their German adaptations. <i>European Journal of Psychological Assessment, 36</i>, 149–161. · Soto, C. J. &amp; John, O. P. (2017). Short and extra-short forms of the Big Five Inventory–2: The BFI-2-S and BFI-2-XS. <i>Journal of Research in Personality, 68</i>, 69–81. · Danner, D., Rammstedt, B., Bluemke, M., Lechner, C., Berres, S., Knopf, T., Soto, C. J. &amp; John, O. P. Die deutsche Version des Big Five Inventory 2 (BFI-2). Zusammenstellung sozialwissenschaftlicher Items und Skalen (ZIS), GESIS. · Items: BFI-2 © 2015 Oliver P. John &amp; Christopher J. Soto; deutsche Version © Danner et al., für nichtkommerzielle Forschung frei verfügbar.</p>
+</section>
+
+</main>
+<script>
+(function(){
+"use strict";
+/* ---------- Inhalte (hier bei Bedarf anpassen) ---------- */
+/* d = Domäne, f = Facette, r = true: negativ gepolt (wird bei der Auswertung umgepolt). Reihenfolge = Originalnummern 1 bis 30. */
+var ITEMS=[
+ {t:"Ich bin eher ruhig.",d:"E",r:true,f:"Geselligkeit"},
+ {t:"Ich bin einfühlsam, warmherzig.",d:"A",r:false,f:"Mitgefühl"},
+ {t:"Ich bin eher unordentlich.",d:"C",r:true,f:"Ordnungsliebe"},
+ {t:"Ich mache mir oft Sorgen.",d:"N",r:false,f:"Ängstlichkeit"},
+ {t:"Ich kann mich für Kunst, Musik und Literatur begeistern.",d:"O",r:false,f:"Ästhetisches Empfinden"},
+ {t:"Ich neige dazu, die Führung zu übernehmen.",d:"E",r:false,f:"Durchsetzungsfähigkeit"},
+ {t:"Ich bin manchmal unhöflich und schroff.",d:"A",r:true,f:"Höflichkeit"},
+ {t:"Ich neige dazu, Aufgaben vor mir herzuschieben.",d:"C",r:true,f:"Fleiß"},
+ {t:"Ich bin oft deprimiert, niedergeschlagen.",d:"N",r:false,f:"Niedergeschlagenheit"},
+ {t:"Mich interessieren abstrakte Überlegungen wenig.",d:"O",r:true,f:"Intellektuelle Neugierde"},
+ {t:"Ich bin voller Energie und Tatendrang.",d:"E",r:false,f:"Aktivität"},
+ {t:"Ich schenke anderen leicht Vertrauen, glaube an das Gute im Menschen.",d:"A",r:false,f:"Vertrauen"},
+ {t:"Ich bin verlässlich, auf mich kann man zählen.",d:"C",r:false,f:"Verlässlichkeit"},
+ {t:"Ich bin ausgeglichen, nicht leicht aus der Ruhe zu bringen.",d:"N",r:true,f:"Unbeständigkeit der Gefühle"},
+ {t:"Ich bin originell, entwickle neue Ideen.",d:"O",r:false,f:"Kreativer Einfallsreichtum"},
+ {t:"Ich gehe aus mir heraus, bin gesellig.",d:"E",r:false,f:"Geselligkeit"},
+ {t:"Andere sind mir eher gleichgültig, egal.",d:"A",r:true,f:"Mitgefühl"},
+ {t:"Ich mag es sauber und aufgeräumt.",d:"C",r:false,f:"Ordnungsliebe"},
+ {t:"Ich bleibe auch in stressigen Situationen gelassen.",d:"N",r:true,f:"Ängstlichkeit"},
+ {t:"Ich bin nicht sonderlich kunstinteressiert.",d:"O",r:true,f:"Ästhetisches Empfinden"},
+ {t:"In einer Gruppe überlasse ich lieber anderen die Entscheidung.",d:"E",r:true,f:"Durchsetzungsfähigkeit"},
+ {t:"Ich begegne anderen mit Respekt.",d:"A",r:false,f:"Höflichkeit"},
+ {t:"Ich bleibe an einer Aufgabe dran, bis sie erledigt ist.",d:"C",r:false,f:"Fleiß"},
+ {t:"Ich bin selbstsicher, mit mir zufrieden.",d:"N",r:true,f:"Niedergeschlagenheit"},
+ {t:"Es macht mir Spaß, gründlich über komplexe Dinge nachzudenken und sie zu verstehen.",d:"O",r:false,f:"Intellektuelle Neugierde"},
+ {t:"Ich bin weniger aktiv und unternehmungslustig als andere.",d:"E",r:true,f:"Aktivität"},
+ {t:"Ich neige dazu, andere zu kritisieren.",d:"A",r:true,f:"Vertrauen"},
+ {t:"Ich bin manchmal ziemlich nachlässig.",d:"C",r:true,f:"Verlässlichkeit"},
+ {t:"Ich reagiere schnell gereizt oder genervt.",d:"N",r:false,f:"Unbeständigkeit der Gefühle"},
+ {t:"Ich bin nicht besonders einfallsreich.",d:"O",r:true,f:"Kreativer Einfallsreichtum"}
+];
+var ORDER=["O","C","E","A","N"];
+var FACETTEN={"E": ["Geselligkeit", "Durchsetzungsfähigkeit", "Aktivität"], "A": ["Mitgefühl", "Höflichkeit", "Vertrauen"], "C": ["Ordnungsliebe", "Fleiß", "Verlässlichkeit"], "N": ["Ängstlichkeit", "Niedergeschlagenheit", "Unbeständigkeit der Gefühle"], "O": ["Ästhetisches Empfinden", "Intellektuelle Neugierde", "Kreativer Einfallsreichtum"]};
+var DIM={
+ O:{name:"Offenheit",sub:"Offenheit für Erfahrungen",was:"Interesse an Kunst, Neugier auf Ideen und Einfallsreichtum.",
+    lo:"Du beschreibst dich eher als nüchtern und praktisch: Kunst, abstrakte Überlegungen und neue Ideen stehen für dich weniger im Vordergrund.",
+    mi:"Du beschreibst dich in diesem Bereich als ausgewogen: Manches Künstlerische und Gedankliche spricht dich an, anderes weniger.",
+    hi:"Du beschreibst dich als kunstinteressiert und neugierig. Du denkst gern gründlich über komplexe Dinge nach und entwickelst neue Ideen."},
+ C:{name:"Gewissenhaftigkeit",sub:"Sorgfalt und Selbstorganisation",was:"Ordnung, Ausdauer bei Aufgaben und Verlässlichkeit.",
+    lo:"Du beschreibst dich eher als locker und spontan. Ordnung, Dranbleiben und Verlässlichkeit stehen für dich weniger im Vordergrund.",
+    mi:"Du beschreibst dich in diesem Bereich als ausgewogen: Mal gehst du Aufgaben konsequent an, mal eher locker.",
+    hi:"Du beschreibst dich als ordentlich, ausdauernd und verlässlich. Aufgaben bringst du konsequent zu Ende."},
+ E:{name:"Extraversion",sub:"Geselligkeit und Tatendrang",was:"Geselligkeit, Führungsbereitschaft und Aktivität.",
+    lo:"Du beschreibst dich eher als ruhig und zurückhaltend. Die Führung überlässt du öfter anderen, und du bist weniger unternehmungslustig.",
+    mi:"Du beschreibst dich in diesem Bereich als ausgewogen: In manchen Situationen gehst du aus dir heraus, in anderen hältst du dich zurück.",
+    hi:"Du beschreibst dich als gesellig und voller Energie. Du übernimmst gern die Führung."},
+ A:{name:"Verträglichkeit",sub:"Mitgefühl, Respekt und Vertrauen",was:"Einfühlungsvermögen, respektvoller Umgang und Vertrauen in andere.",
+    lo:"Du beschreibst dich eher als kritisch und direkt. Mitgefühl, Vertrauen und Höflichkeit stehen für dich weniger im Vordergrund.",
+    mi:"Du beschreibst dich in diesem Bereich als ausgewogen: Einfühlsamkeit und Kritik halten sich bei dir die Waage.",
+    hi:"Du beschreibst dich als einfühlsam, respektvoll und vertrauensvoll. Du glaubst an das Gute im Menschen."},
+ N:{name:"Negative Emotionalität",sub:"Neurotizismus: Anspannung und emotionale Stabilität",was:"Wie häufig jemand Sorgen, Niedergeschlagenheit oder schnelle Gereiztheit bei sich erlebt.",
+    lo:"Du beschreibst dich als ausgeglichen und gelassen, auch in stressigen Situationen. Du bist mit dir meist zufrieden.",
+    mi:"Du beschreibst dich in diesem Bereich als ausgewogen: Manchmal belasten dich Sorgen oder Stimmungsschwankungen, oft bleibst du aber gelassen.",
+    hi:"Du beschreibst dich als empfindsam: Du machst dir öfter Sorgen, fühlst dich niedergeschlagen oder reagierst schnell gereizt."}
+};
+var STUFE={lo:"eher niedrig ausgeprägt",mi:"mittel ausgeprägt",hi:"eher hoch ausgeprägt"};
+
+/* ---------- Hilfsfunktionen ---------- */
+function $(id){return document.getElementById(id)}
+function fmt(v){return v.toFixed(1).replace(".",",")}
+function stufe(v){return v<=2?"lo":(v>=4?"hi":"mi")}
+function scores(a){
+  var s={},sum={},n={};
+  ORDER.forEach(function(d){sum[d]=0;n[d]=0});
+  ITEMS.forEach(function(it,i){sum[it.d]+=it.r?6-a[i]:a[i];n[it.d]++});
+  ORDER.forEach(function(d){s[d]=sum[d]/n[d]});
+  return s;
+}
+function facScores(a){
+  var r={};
+  ITEMS.forEach(function(it,i){var k=it.d+"|"+it.f;r[k]=(r[k]||0)+(it.r?6-a[i]:a[i])});
+  Object.keys(r).forEach(function(k){r[k]/=2});
+  return r;
+}
+function show(which){
+  ["intro","test","ergebnis"].forEach(function(id){$(id).hidden=(id!==which)});
+  window.scrollTo(0,0);
+}
+var A=new Array(ITEMS.length).fill(0);   /* eigene Antworten */
+var B=null;                              /* Antworten der Vergleichsperson */
+
+/* ---------- Fragebogen aufbauen ---------- */
+var LAB=["Stimme überhaupt nicht zu","Stimme eher nicht zu","Teils, teils","Stimme eher zu","Stimme voll und ganz zu"];
+function baue(){
+  var f=$("form");f.innerHTML="";
+  ITEMS.forEach(function(it,i){
+    var fs=document.createElement("div");fs.className="item";fs.id="item"+i;
+    fs.setAttribute("role","group");fs.setAttribute("aria-labelledby","fq"+i);
+    var lg=document.createElement("div");lg.className="frage";lg.id="fq"+i;
+    lg.innerHTML='<span class="num">'+(i+1)+'</span><span></span>';
+    lg.lastChild.textContent=it.t;
+    fs.appendChild(lg);
+    var sk=document.createElement("div");sk.className="skala";
+    for(var k=1;k<=5;k++){
+      var lb=document.createElement("label");lb.className="pill";
+      var inp=document.createElement("input");inp.type="radio";inp.name="q"+i;inp.value=k;
+      inp.setAttribute("aria-label",k+" – "+LAB[k-1]);
+      (function(i,k){inp.addEventListener("change",function(){A[i]=k;$("item"+i).classList.remove("fehl");fortschritt()})})(i,k);
+      var sp=document.createElement("span");sp.textContent=k;sp.setAttribute("aria-hidden","true");
+      lb.appendChild(inp);lb.appendChild(sp);sk.appendChild(lb);
+    }
+    fs.appendChild(sk);
+    var en=document.createElement("div");en.className="enden";
+    en.innerHTML="<span>Stimme überhaupt nicht zu</span><span>Stimme voll und ganz zu</span>";
+    fs.appendChild(en);
+    f.appendChild(fs);
+  });
+}
+function fortschritt(){
+  var n=A.filter(function(x){return x>0}).length;
+  $("progText").textContent=n+" von "+ITEMS.length+" beantwortet";
+  $("progBar").style.width=(n/ITEMS.length*100)+"%";
+  if(n===ITEMS.length){$("fehl").hidden=true}
+}
+
+/* ---------- Profil-Grafik (waagerechte Balken) ---------- */
+function profil(S,V){
+  var W=680,L=252,R=596,top=36,rowH=V?74:58,H=top+5*rowH+8;
+  function x(v){return L+(v-1)/4*(R-L)}
+  var g='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Balkenprofil: ';
+  g+=ORDER.map(function(d){return DIM[d].name+" "+fmt(S[d])+(V?" (Vergleich "+fmt(V[d])+")":"")}).join(", ")+'">';
+  for(var v=1;v<=5;v++){
+    g+='<line x1="'+x(v)+'" y1="'+(top-8)+'" x2="'+x(v)+'" y2="'+(H-6)+'" style="stroke:var(--line)" stroke-width="1.5"/>';
+    g+='<text x="'+x(v)+'" y="'+(top-16)+'" text-anchor="middle" font-size="14" style="fill:var(--muted)">'+v+'</text>';
+  }
+  ORDER.forEach(function(d,i){
+    var ry=top+i*rowH, by=ry+(V?8:14), bh=24;
+    g+='<text x="0" y="'+(by+18)+'" font-size="18" font-weight="700" style="fill:var(--fg)">'+DIM[d].name+'</text>';
+    g+='<rect x="'+L+'" y="'+by+'" width="'+(R-L)+'" height="'+bh+'" rx="12" style="fill:var(--line)" fill-opacity=".55"/>';
+    g+='<rect x="'+L+'" y="'+by+'" width="'+Math.max(x(S[d])-L,12).toFixed(1)+'" height="'+bh+'" rx="12" style="fill:var(--d'+d+')"/>';
+    g+='<text x="'+(R+16)+'" y="'+(by+19)+'" font-size="21" font-weight="800" style="fill:var(--d'+d+')">'+fmt(S[d])+'</text>';
+    if(V){
+      var cy=by+bh+6;
+      g+='<rect x="'+L+'" y="'+cy+'" width="'+Math.max(x(V[d])-L,10).toFixed(1)+'" height="12" rx="6" style="fill:var(--muted)" fill-opacity=".75"/>';
+      g+='<text x="'+(R+16)+'" y="'+(cy+11)+'" font-size="15" font-weight="700" style="fill:var(--muted)">'+fmt(V[d])+'</text>';
+    }
+  });
+  return g+'</svg>';
+}
+
+/* ---------- Ergebnis darstellen ---------- */
+function zeige(){
+  var S=scores(A),V=B?scores(B):null,FS=facScores(A),FV=B?facScores(B):null;
+  $("profil").innerHTML=profil(S,V);
+  $("legende").innerHTML=V?'<span><i></i>farbig: dein Ergebnis</span><span><i class="v"></i>grau: Vergleich</span>':'<span>Skala von 1 bis 5</span>';
+  var h='<h2>Deine fünf Dimensionen</h2><p class="small muted">Die Beschreibungen geben nur wieder, wie du dich in den sechs Aussagen der Dimension eingeschätzt hast. Die Facetten (je zwei Aussagen) sind nur ein grober Denkanstoß.</p>';
+  ORDER.forEach(function(d){
+    var v=S[d],st=stufe(v);
+    h+='<div class="dim" style="--c:var(--d'+d+')">'
+     +'<div class="kopf"><div><b>'+DIM[d].name+'</b> <span class="small muted">· '+DIM[d].sub+'</span></div>'
+     +'<div class="wert">'+fmt(v)+' <span class="small muted" style="font-weight:500">von 5</span></div></div>'
+     +'<div><span class="stufe">'+STUFE[st]+'</span></div>'
+     
+     +'<div class="fac">'+FACETTEN[d].map(function(f){var k=d+"|"+f;return '<span>'+f+': <b>'+fmt(FS[k])+'</b>'+(FV?' <span style="border:0;padding:0;background:none" class="muted">(Vergleich '+fmt(FV[k])+')</span>':'')+'</span>'}).join('')+'</div>'
+     +'<p class="small"><span class="muted">'+DIM[d].was+'</span><br>'+DIM[d][st]+'</p>'
+     +(V?'<p class="small muted">Vergleich: '+fmt(V[d])+' von 5 · Unterschied: '+fmt(Math.abs(v-V[d]))+' Punkte</p>':'')
+     +'</div>';
+  });
+  $("dims").innerHTML=h;
+  var code=A.join("");
+  $("meinCode").value=code.slice(0,10)+" "+code.slice(10,20)+" "+code.slice(20);
+  $("vglWeg").hidden=!B;
+}
+
+/* ---------- Ereignisse ---------- */
+$("start").addEventListener("click",function(){show("test")});
+$("zurueck").addEventListener("click",function(){show("intro")});
+$("auswerten").addEventListener("click",function(){
+  var erste=-1;
+  A.forEach(function(x,i){if(!x){$("item"+i).classList.add("fehl");if(erste<0)erste=i}});
+  if(erste>=0){
+    var f=$("fehl");f.textContent="Bitte beantworte alle Aussagen. Es fehlen noch "+A.filter(function(x){return!x}).length+".";f.hidden=false;
+    $("item"+erste).scrollIntoView({behavior:"smooth",block:"center"});
+    return;
+  }
+  $("fehl").hidden=true;B=null;$("fremdCode").value="";$("vglFehl").hidden=true;
+  zeige();show("ergebnis");
+});
+$("vergl").addEventListener("click",function(){
+  var z=$("fremdCode").value.replace(/\D/g,""),fe=$("vglFehl");
+  if(z.length!==ITEMS.length||/[06-9]/.test(z)){fe.textContent="Der Code muss aus genau 30 Ziffern zwischen 1 und 5 bestehen.";fe.hidden=false;return}
+  fe.hidden=true;B=z.split("").map(Number);zeige();
+  $("profil").scrollIntoView({behavior:"smooth",block:"start"});
+});
+$("fremdCode").addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();$("vergl").click()}});
+$("vglWeg").addEventListener("click",function(){B=null;$("fremdCode").value="";$("vglFehl").hidden=true;zeige()});
+$("kopieren").addEventListener("click",function(){
+  var i=$("meinCode"),b=$("kopieren"),ok=function(){b.textContent="Kopiert";setTimeout(function(){b.textContent="Code kopieren"},1600)};
+  i.focus();i.select();
+  try{if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(i.value).then(ok,function(){if(document.execCommand("copy"))ok()});return}}catch(e){}
+  try{if(document.execCommand("copy"))ok()}catch(e){}
+});
+$("drucken").addEventListener("click",function(){window.print()});
+$("neu").addEventListener("click",function(){
+  A=new Array(ITEMS.length).fill(0);B=null;baue();fortschritt();show("intro");
+});
+baue();fortschritt();
+})();
+</script>
+</body></html>
