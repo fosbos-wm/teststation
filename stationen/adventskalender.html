@@ -143,8 +143,10 @@ const mixc=h=>{const e=Math.pow(h,.65),a=[170,135,70],b=[255,238,160];return "rg
 function fensterStil(g){
   const nr=+g.dataset.nr,tt=T[nr-1],h=hell(nr)*(+tt.leuchtstaerke>0?Math.min(1,+tt.leuchtstaerke):1),/* JSON beim Türchen "leuchtstaerke": 0.7 dämpft nur das Aussehen, nicht den Lichterzähler */auf=tt.datum<=HEUTE,sc=g.querySelector(".scheibe"),tx=g.querySelector("text");
   g.classList.toggle("zu",!auf);g.classList.toggle("offen",auf&&h===0);g.classList.toggle("licht",auf&&h>0);
-  const hv=h>0?Math.min(1,.45+.55*h):0; /* dunkle Lichter aufgehellt: ein leuchtendes Fenster ist nie dunkler als 45 % (Zähler und Stimmung bleiben unverändert) */
+  const jr=(Math.sin(nr*12.9898)*43758.5453)%1,jit=.58+.42*Math.abs(jr); /* jedes Fenster hat seine eigene feste Helligkeit (58 bis 100 %) */
+  const hv=h>0?Math.min(1,(.4+.6*h)*jit):0; /* dunkle Lichter aufgehellt: ein leuchtendes Fenster ist nie dunkler als 45 % (Zähler und Stimmung bleiben unverändert) */
   g.style.setProperty("--h",hv.toFixed(2));
+  sc.style.animationDuration=(2.1+Math.abs((Math.sin(nr*78.233)*12345.678)%1)*2.4).toFixed(2)+"s";sc.style.animationDelay=(-Math.abs((Math.sin(nr*39.346)*9876.543)%1)*4).toFixed(2)+"s"; /* eigener Flacker-Rhythmus je Fenster */
   sc.style.fill=auf&&hv>0?mixc(hv):"";tx.style.fill=auf&&hv>0?"#3b2600":"";
 }
 const heuteTuer=()=>{let t=null;T.forEach(x=>{if(x.datum<=HEUTE)t=x});return t};
