@@ -101,7 +101,7 @@ function draw(){
     if(H>D.ende)return;
     const fmt=(s,o)=>new Intl.DateTimeFormat("de-DE",o).format(new Date(s+"T12:00:00"));
     let t=null;D.tuerchen.forEach(x=>{if(x.datum<=H)t=x});
-    const zeile=!t?"Los geht es am "+fmt(D.start,{weekday:"long",day:"numeric",month:"long"})+".":(t.titel&&!t.wochenende)?"Heute: Türchen "+t.nr+" – "+t.titel:"Am Wochenende gehen die Lichter von allein an.";
+    const zeile=!t?"Los geht es am "+fmt(D.start,{weekday:"long",day:"numeric",month:"long"})+".":(t.titel&&!t.wochenende)?"Heute: Türchen "+t.nr+" ist offen. Die Aufgabe steht im Türchen.":"Am Wochenende gehen die Lichter von allein an.";
     const a=$("advent");if(dm)a.href+="&heute="+dm;
     a.innerHTML=`<span class="lampe" aria-hidden="true"></span><span class="txt"><b>Adventskalender: Je mehr mitmachen, desto heller leuchtet das Dorf</b><span class="z">Jeden Schultag öffnet sich ein Türchen mit einer kleinen Aufgabe. Jedes Fenster im Winterdorf in der Aula leuchtet heller, je mehr Leute dabei mitmachen.</span><span class="z"><b style="font-size:inherit;color:#fff">${esc(zeile)}</b></span></span><span class="go">Zum Türchen →</span>`;
     a.hidden=false;

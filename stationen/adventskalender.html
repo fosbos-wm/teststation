@@ -586,8 +586,7 @@ function aula(){
   const zae=q.get("zaehler")==="1"&&!t.wochenende&&gefuellt(t); /* ?zaehler=1 am Aula-Rechner: Beteiligung heute zählen */
   const mit=T.filter(x=>x.datum===t.datum&&x.nr!==t.nr);
   box.innerHTML=`<span class="nr">Türchen ${t.nr} · ${esc(fmt(t.datum))}</span>${t.art?`<span class="chip" style="align-self:flex-start">${esc(t.art)}${t.dauer?" · "+t.dauer+" Min.":""}</span>`:""}
-  <h2>${esc(gefuellt(t)?t.titel:"Dieses Türchen gestaltet die SMV")}</h2>
-  <div class="txt">${esc(gefuellt(t)?t.text:"Hier erscheint die Aufgabe des Tages.")}</div>
+  ${t.wochenende?`<h2>${esc(t.titel)}</h2><div class="txt">${esc(t.text)}</div>`:gefuellt(t)?`<h2>Deine Aufgabe wartet auf dem Handy</h2><div class="txt">Scanne den QR-Code. Dort steht, was heute zu tun ist.</div>`:`<h2>Dieses Türchen gestaltet die SMV</h2><div class="txt">Hier erscheint die Aufgabe des Tages.</div>`}
   ${mit.length?`<div class="scan" style="color:#ffd36b">Heute auch offen: Türchen ${mit.map(x=>x.nr).join(" und ")}${t.nr===24?"":""}</div>`:""}
   ${t.wochenende?`<div class="scan" style="color:#ffd36b">Keine Aufgabe: Am Wochenende gehen die Lichter von allein an.</div>`:`<div class="qr" id="qrb"></div><div class="scan">Scannen und mitmachen – ohne Anmeldung</div>`}
   ${!t.wochenende&&gefuellt(t)?`<div class="scan beteil" id="beteil"></div>`:""}
